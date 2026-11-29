@@ -262,9 +262,9 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Qualitätskontrolle & Werkzeugschutz für Serienzulieferer in Deutschland',
           paragraphs: [
-            'Deutsche und europäische Automobilzulieferer sowie Kosmetikabfüller verlangen lückenlose Chargenrückverfolgbarkeit: Bei STANIAX wird jedes ABS-Planetenlos nach Gitterschnitt DIN EN ISO 2409, Spektralphotometer-Farbmessung und Klimawechselprüfung dokumentiert freigegeben.',
+            'Deutsche und europäische Automobilzulieferer sowie Kosmetikabfüller verlangen lückenlose Chargenrückverfolgbarkeit: Bei STANIAX wird jedes ABS-Planetenlos nach Gitterschnitt DIN EN ISO 2409 sowie auf Glanz- und Farbtonkonstanz dokumentiert freigegeben.',
             'Maßgeschneiderte Aufnahmedorne und hitzebeständige Silikonstopfen schützen präzise Passbohrungen oder Schweißrippen während beider Beschichtungsstufen.',
-            'Darüber hinaus testen wir Referenzmuster jeder Spritzgusscharge auf Temperaturwechsel zwischen -30 °C und +85 °C sowie auf Beständigkeit gegen Handschweiß, Kosmetikalkohole und Innenraumreiniger. So erhalten Tier-1- und Tier-2-Abnehmer langlebige Chrom-, Titan-, Gold- und Klavierlack-Oberflächen ohne Verzug an dünnwandigen Schnapphaken oder feinen Rastgeometrien im Serienbetrieb. Technische Zeichnungen im STEP- oder IGES-Format werten unsere Ingenieure binnen 24 Stunden für eine präzise Gestell- und Maskierungsauslegung aus.',
+            'Darüber hinaus prüfen wir Referenzmuster jeder Spritzgusscharge nach DIN EN ISO 2409 sowie auf Beständigkeit gegen Handschweiß, Kosmetikalkohole und übliche Reinigungsmittel. So erhalten Serienabnehmer langlebige Chrom-, Titan-, Gold- und Klavierlack-Effekte ohne Verzug an dünnwandigen Schnapphaken oder feinen Rastgeometrien. Technische Zeichnungen im STEP- oder IGES-Format werten unsere Ingenieure binnen 24 Stunden für eine präzise Gestell- und Maskierungsauslegung aus.',
           ],
         },
       ],
@@ -326,8 +326,8 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Higroskopijność poliwęglanu a stabilność lustra PVD w optyce i oświetleniu',
           paragraphs: [
-            'Poliwęglan (PC) oraz wysokotemperaturowy poliwęglan PC-HT i PEI są standardem w produkcji opraw oświetleniowych LED, ramek wokół diod Matrix, odbłyśników halogenowych i lotniczych elementów osłonowych. Naturalną cechą PC jest wiązanie wilgoci z otoczenia oraz wydzielanie mikrogazów w wysokiej próżni.',
-            'Bez precyzyjnej procedury dosuszania i dopasowanego podkładu barierowego naparowywane aluminium staje się mętne („spalenie próżniowe” lub mleczna poświata wokół punktów wtrysku). Nasze receptury opracowywane od 1993 roku całkowicie eliminują tę wadę nawet na skomplikowanych kasetonach świetlnych.',
+            'Poliwęglan (PC) oraz wysokotemperaturowy poliwęglan PC-HT i PEI są standardem w produkcji opraw oświetleniowych LED, ramek wokół diod Matrix, odbłyśników halogenowych i precyzyjnych osłon technicznych. Naturalną cechą PC jest wiązanie wilgoci z otoczenia oraz wydzielanie mikrogazów w wysokiej próżni.',
+            'Bez precyzyjnej procedury dosuszania i dopasowanego podkładu barierowego naparowywane aluminium staje się mętne („spalenie próżniowe” lub mleczna poświata wokół punktów wtrysku). Nasze receptury, kontynuujące tradycję zakładu z Józefowa (od 1993 r.), skutecznie eliminują tę wadę nawet na skomplikowanych kasetonach świetlnych.',
           ],
           bullets: [
             'Powłoki o wysokiej czystości bez kraterów w strefie wlewu i żeber usztywniających',
@@ -344,14 +344,14 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       ],
       applications: [
         'Odbłyśniki i maskownice lamp samochodowych LED, Bi-Xenon, Matrix oraz H7',
-        'Komponenty lotnicze z Ultem PEI - zgodnie ze studium wdrożenia aerospace STANIAX',
+        'Wysokotemperaturowe osłony techniczne i optyczne z PC-HT oraz Ultem PEI',
         'Odbłyśniki przemysłowych opraw oświetleniowych LED, halogenowych i stadionowych',
         'Wizjery, klosze i pokrywy poliwęglanowe chronione twardym lakierem UV',
       ],
       faq: [
         {
-          q: 'Czy metalizujecie części z Ultem PEI oraz PEEK dla przemysłu lub lotnictwa?',
-          a: 'Tak, wysokotemperaturowe żywice PEI i PC-HT pokrywamy czystym aluminium próżniowym z zachowaniem parametrów odgazowania oraz stabilności cieplnej.',
+          q: 'Czy metalizujecie części z Ultem PEI oraz PC-HT dla wymagających aplikacji przemysłowych?',
+          a: 'Tak, wysokotemperaturowe żywice PEI i PC-HT pokrywamy czystym aluminium próżniowym po próbie technologicznej z kontrolą odgazowania oraz stabilności cieplnej.',
         },
         {
           q: 'Jak unikacie zjawiska rozpuszczenia poliwęglanu przez lakier bazowy?',
@@ -367,7 +367,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
       ],
       relatedLinks: [
-        { label: 'Studium lotnicze: Metalizacja materiałów technicznych', path: '/news/partnerstwo-z-wiodacym-producentem-lotniczym' },
+        { label: 'Poradnik: Wydajność materiałów technicznych po PVD', path: '/news/partnerstwo-z-wiodacym-producentem-lotniczym' },
         { label: 'Usługa: Regeneracja odbłyśników', path: '/regeneracja-reflektorow' },
         { label: 'Usługa: Metalizacja próżniowa', path: '/metalizacja-prozniowa' },
         { label: 'Porównanie: Polerowanie kloszy vs PVD', path: '/porownanie/polerowanie-kloszy-vs-regeneracja-wnetrza-pvd' },
@@ -382,7 +382,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       polymerCode: 'PC / PC-HT / Ultem PEI',
       h1: 'Vacuum Metallization & UV Coating of Polycarbonate (PC) & PEI',
       subtitle:
-        'Outgassing-controlled aluminum PVD for automotive lighting optics, aerospace cabins, LED luminaires, and UV-protected lenses.',
+        'Outgassing-controlled aluminum PVD for automotive lighting optics, technical polymer housings, LED luminaires, and UV-protected lenses.',
       directAnswerQuestion: 'How is polycarbonate (PC) and Ultem PEI metallized without vacuum hazing or solvent crazing?',
       directAnswer:
         'Polycarbonate and high-temp Ultem PEI absorb ambient moisture that causes cloudy aluminum bloom inside a vacuum chamber. STANIAX performs pre-conditioning degassing, applies non-aggressive UV or high-temp barrier primers (up to 220 °C on PEI/BMC), deposits 99.99% aluminum (>92% reflectance), and seals optics with a protective topcoat.',
@@ -395,10 +395,10 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       ],
       sections: [
         {
-          heading: 'Moisture Desorption & Solvent Compatibility on Optical PC & Aerospace PEI',
+          heading: 'Moisture Desorption & Solvent Compatibility on Optical PC & High-Temp PEI',
           paragraphs: [
             'Polycarbonate and polyetherimide (Ultem) remain sensitive both to stress-cracking solvents and dissolved atmospheric water vapor during pump-down to 10⁻⁴ mbar. Uncontrolled runs yield iridescent rainbow bloom around injection gates.',
-            'Drawing on 30+ years of optics metallization, STANIAX validates moisture pre-drying schedules and solvent-safe barrier basecoats engineered specifically for PC-HT, Matrix LED light bezels, and Ultem aerospace covers.',
+            'Continuing 25+ years of optics metallization practice in Józefów (since 1993), STANIAX validates moisture pre-drying schedules and solvent-safe barrier basecoats engineered specifically for PC-HT, Matrix LED light bezels, and high-temp PEI covers.',
           ],
           bullets: [
             'Clean optical gates without silvery burn around ribs and bosses',
@@ -416,14 +416,14 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       ],
       applications: [
         'Bi-Xenon, Matrix LED, and commercial lighting reflector bowls & bezels',
-        'Aerospace interior assemblies and Ultem PEI shrouds',
+        'High-temperature technical enclosures and Ultem PEI optical shrouds',
         'Architectural LED street and stadium aluminum-plastic optical cups',
         'UV hard-coated transparent polycarbonate lenses & instrument shields',
       ],
       faq: [
         {
-          q: 'Do you metallize Ultem PEI parts for aerospace or medical instrumentation?',
-          a: 'Yes - see our aerospace partnership case detailing vacuum metallization of PEI structural skins for weight reduction and shielding.',
+          q: 'Do you metallize Ultem PEI parts for demanding technical instrumentation?',
+          a: 'Yes - following a pre-production trial, we vacuum-metallize high-temp PEI and PC-HT components for optical reflectance and lightweight polymer assemblies.',
         },
         {
           q: 'Why can conventional primers melt or craze polycarbonate?',
@@ -439,7 +439,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
       ],
       relatedLinks: [
-        { label: 'Case Study: Aerospace Material Metallization', path: '/en/news/how-does-metallization-affect-material-performance' },
+        { label: 'Technical Guide: Material Performance & PVD', path: '/en/news/how-does-metallization-affect-material-performance' },
         { label: 'Service: Reflector Restoration', path: '/en/headlight-reflector-restoration' },
         { label: 'Service: PVD Vacuum Metallization', path: '/en/vacuum-metallisation' },
         { label: 'Compare: Lens Polishing vs PVD', path: '/en/compare/lens-polishing-vs-internal-pvd-restoration' },
@@ -454,7 +454,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       polymerCode: 'PC / PC-HT / Ultem PEI',
       h1: 'PVD-Metallisierung von Polycarbonat (PC), Ultem PEI und BMC',
       subtitle:
-        'Kontrollierte Entgasung und Reinaluminium-PVD für Fahrzeugscheinwerfer, LED-Optik, Luftfahrtkomponenten und UV-Hartlacke.',
+        'Kontrollierte Entgasung und Reinaluminium-PVD für Fahrzeugscheinwerfer, LED-Optik, technische Gehäuse und UV-Hartlacke.',
       directAnswerQuestion: 'Wie werden Polycarbonat (PC) und Ultem PEI ohne Ausgasungsschleier vakuummetallisiert?',
       directAnswer:
         'Da PC und Ultem PEI Feuchtigkeit aufnehmen, entstehen im Vakuum schnell Regenbogen- oder Milchschleier. STANIAX vortrocknet gezielt, appliziert spannungsfreie Sperrprimer (bis 220 °C auf PEI/BMC), bedampft 99,99 % Reinaluminium (>92 % Reflexion) und versiegelt die Spiegelschicht mit einer dünnen Schutzschicht.',
@@ -470,7 +470,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Feuchtekontrolle und Rissfreiheit bei PC- und Ultem-Optikteilen',
           paragraphs: [
             'Polycarbonat reagiert im Spritzguss empfindlich auf scharfe Lösemittel und Restfeuchte beim Evakuieren auf 10⁻⁴ mbar. Unangepasste Lacke führen sofort zu Spannungsrissen rund um Anspritzpunkte.',
-            'Mit über drei Jahrzehnten Erfahrung stimmt STANIAX Vorwärmzyklen und milde Sperrgrundierungen präzise auf PC-HT-Blenden, Scheinwerferrahmen sowie Luftfahrtbauteile aus PEI ab.',
+            'In Fortführung über 25-jähriger Werkserfahrung in Józefów (seit 1993) stimmt STANIAX Vorwärmzyklen und milde Sperrgrundierungen präzise auf PC-HT-Blenden, Scheinwerferrahmen sowie hochtemperaturfeste PEI-Bauteile ab.',
           ],
           bullets: [
             'Schlierenfreie Spiegelqualität bis in tiefe Reflektor-Geometrien',
@@ -486,7 +486,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           ],
         },
         {
-          heading: 'Hochvakuum-Prozessführung für optische LED- und Luftfahrtteile',
+          heading: 'Hochvakuum-Prozessführung für optische LED- und Hochtemperaturteile',
           paragraphs: [
             'Bei stark thermisch belasteten Bauteilen aus PEI Ultem oder duroplastischem BMC überwachen wir die Vakuumkammerkurve elektronisch auf Restdruck und Verdampfungsrate des 99,99 %-Reinaluminiums. Dadurch entsteht eine extrem dichte, korrosionsstabile Spiegelschicht ohne lokale Überhitzung am Spritzgusskörper.',
             'Anschließend wird eine transparente Schutzschicht aufgetragen, welche die hochreflektierende Aluminiumoberfläche vor Kondenswasser, Schwefelverbindungen und Reinigungschemikalien schützt. So erreichen Scheinwerferreflektoren, Kollimatoren und optische Sensoren dauerhaft über 92 Prozent gerichtete Lichtreflexion ohne Mikrorisse oder Delamination im Dauerbetrieb. Jedes Bauteil wird vor dem Verpacken im Prüffeld unter gerichtetem Prüflightspektrum auf makellose Spiegelhomogenität, saubere Kantenabdeckung und Maßhaltigkeit an den Aufnahmepunkten kontrolliert. Für Serienabrufe stellen wir auf Wunsch komplette Erstmusterdokumentationen bereit.',
@@ -495,14 +495,14 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       ],
       applications: [
         'Bi-Xenon-, LED-Matrix- und Halogenscheinwerfer-Reflektoren samt Sichtblenden',
-        'Luftfahrt-Innenverkleidungen aus schwer entflammbarem Ultem PEI',
+        'Hochtemperatur-Industriebauteile und Gehäuseblenden aus Ultem PEI',
         'Optiken für Industrie-, Straßen- und Hallen-LED-Strahler',
         'UV-hartlackierte Polycarbonat-Abdeckungen und Instrumentengläser',
       ],
       faq: [
         {
           q: 'Beschichten Sie auch Ultem PEI oder BMC-Duroplastteile?',
-          a: 'Ja, sowohl hitzefestes Duroplast-BMC (Reflektoren) als auch Luftfahrt-PEI gehören zu unseren Standard-Materialien im Werk Józefów.',
+          a: 'Ja, hitzefestes Duroplast-BMC (Reflektoren) sowie technisches PEI verarbeiten wir nach Bemusterung im Werk Józefów.',
         },
         {
           q: 'Warum bilden manche Lacke auf Polycarbonat trübe Stellen?',
@@ -518,7 +518,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
       ],
       relatedLinks: [
-        { label: 'Luftfahrt-Studie: Werkstoffmetallisierung', path: '/de/news/wie-beeinflusst-metallisierung-die-materialleistung' },
+        { label: 'Fachartikel: Werkstoffmetallisierung & PVD', path: '/de/news/wie-beeinflusst-metallisierung-die-materialleistung' },
         { label: 'Leistung: Reflektor neu bedampfen', path: '/de/scheinwerfer-reflektor-aufbereitung' },
         { label: 'Leistung: Vakuummetallisierung', path: '/de/vakuummetallisierung' },
         { label: 'Vergleich: Polieren vs. PVD', path: '/de/vergleich/streuscheibe-polieren-vs-pvd-innensanierung' },
@@ -531,7 +531,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     pl: {
       metaTitle: 'Lakierowanie i metalizacja polipropylenu PP | STANIAX',
       metaDesc:
-        'Skuteczne lakierowanie i PVD polipropylenu PP, PE oraz EPDM: aktywacja plazmowa lub płomieniowa, podkład adhezyjny i ISO 2409 klasa 0 bez łuszczenia powłoki.',
+        'Skuteczne lakierowanie i PVD polipropylenu PP, PE oraz EPDM: aktywacja płomieniowa lub fizykochemiczna, podkład adhezyjny i ISO 2409 klasa 0 bez łuszczenia powłoki.',
       badge: 'Matryca materiałów: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Lakierowanie i metalizacja PVD polipropylenu (PP / PP+EPDM)',
@@ -539,11 +539,11 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Przemysłowe przezwyciężanie niskiej energii powierzchniowej poliolefin - od nakrętek i elementów AGD po zderzaki oraz obudowy techniczne.',
       directAnswerQuestion: 'Jak uzyskać przyczepność powłoki klasy 0 ISO 2409 na polipropylenie (PP) i polietylenie (PE)?',
       directAnswer:
-        'Surowy polipropylen (PP) ma energię powierzchniową ok. 29-31 mN/m, przez co farba i metal spływają lub odpadają płatami. W STANIAX podnosimy energię powierzchniową powyżej 44 mN/m metodą aktywacji płomieniowej lub plazmowej, nakładamy specjalny primer chlorowany/poliolefinowy, a następnie system 2K PU lub PVD z lakierem UV (ISO 2409 klasa 0).',
+        'Surowy polipropylen (PP) ma energię powierzchniową ok. 29-31 mN/m, przez co farba i metal spływają lub odpadają płatami. W STANIAX podnosimy energię powierzchniową powyżej 44 mN/m metodą aktywacji płomieniowej lub fizykochemicznej, nakładamy specjalny primer chlorowany/poliolefinowy, a następnie system 2K PU lub PVD z lakierem UV (ISO 2409 klasa 0).',
       specs: [
         { parameter: 'Energia przed aktywacją', value: 'Niska (niepolarna): ~29-31 mN/m - brak zwilżalności' },
         { parameter: 'Energia po aktywacji STANIAX', value: '≥44-48 mN/m (weryfikacja tuszami testowymi Dyne)' },
-        { parameter: 'Metody przygotowania', value: 'Aktywacja płomieniowa 3D, plazma atmosferyczna, primer CPO' },
+        { parameter: 'Metody przygotowania', value: 'Aktywacja płomieniowa / fizykochemiczna, primer poliolefinowy CPO' },
         { parameter: 'Odporność testowa', value: 'ISO 2409 Gt 0 · zginanie bez łuszczenia na cienkich zawiasach' },
         { parameter: 'Wykończenia końcowe', value: 'Mat satyna, głęboki połysk 2K, Soft-Touch, metalizacja PVD chrom/złoto' },
       ],
@@ -576,7 +576,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       faq: [
         {
           q: 'Czy polipropylen można metalizować próżniowo na lustrzany chrom i złoto?',
-          a: 'Tak. Po aktywacji powierzchniowej (płomień/plazma) i nałożeniu podkładu adhezyjnego UV polipropylen zachowuje w komorze PVD jakość lustra identyczną z ABS.',
+          a: 'Tak. Po aktywacji powierzchniowej (płomieniowej / fizykochemicznej) i nałożeniu podkładu adhezyjnego UV polipropylen zachowuje w komorze PVD jakość lustra identyczną z ABS.',
         },
         {
           q: 'Jak sprawdzacie skuteczność aktywacji przed lakierowaniem serii?',
@@ -602,7 +602,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     en: {
       metaTitle: 'Polypropylene PP Coating & PVD Metallizing | STANIAX',
       metaDesc:
-        'Industrial painting and PVD metallizing of polypropylene PP, PP+EPDM, and HDPE at STANIAX: flame/plasma activation (>44 mN/m), CPO primer & ISO 2409 Class 0.',
+        'Industrial painting and PVD metallizing of polypropylene PP, PP+EPDM, and HDPE at STANIAX: flame / physicochemical activation (>44 mN/m), CPO primer & ISO 2409 Class 0.',
       badge: 'Substrate Matrix: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Industrial Coating & PVD Metallizing of Polypropylene (PP)',
@@ -610,11 +610,11 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Turning low-surface-energy polyolefins into durable coated Class-A housings, mono-material cosmetic closures, and flexible automotive trim.',
       directAnswerQuestion: 'How do you achieve permanent paint or PVD adhesion on polypropylene (PP)?',
       directAnswer:
-        'Raw polypropylene exhibits low surface tension (~29-31 mN/m), causing conventional paints and metals to peel immediately. STANIAX raises surface energy above 44 mN/m via flame or atmospheric plasma treatment, applies a specialized polyolefin adhesion promoter (CPO primer), and cures elastic 2K PU or UV-PVD layers to ISO 2409 Class 0.',
+        'Raw polypropylene exhibits low surface tension (~29-31 mN/m), causing conventional paints and metals to peel immediately. STANIAX raises surface energy above 44 mN/m via flame or physicochemical surface activation, applies a specialized polyolefin adhesion promoter (CPO primer), and cures elastic 2K PU or UV-PVD layers to ISO 2409 Class 0.',
       specs: [
         { parameter: 'Raw Polyolefin Tension', value: 'Non-polar 29-31 mN/m (poor wettability untreated)' },
         { parameter: 'Activated Surface Target', value: '≥44-48 mN/m (checked via Dyne inks before coating)' },
-        { parameter: 'Activation Chemistry', value: '3D robotics flame oxidation, plasma + chlorinated primer' },
+        { parameter: 'Activation Chemistry', value: 'Flame / physicochemical activation + chlorinated CPO primer' },
         { parameter: 'Flexibility & Peel Rating', value: 'ISO 2409 Class 0 · passes cold-flex cracking on PP+EPDM' },
         { parameter: 'Finish Options', value: 'Mirror PVD chrome/gold, 2K satin matte, Soft-Touch velvet' },
       ],
@@ -648,7 +648,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       faq: [
         {
           q: 'Can polypropylene be metallized to look indistinguishable from plated chrome?',
-          a: 'Yes - following plasma/flame activation and UV leveling primer, vacuum-deposited aluminum reflects identically on PP and ABS.',
+          a: 'Yes - following flame / physicochemical activation and UV leveling primer, vacuum-deposited aluminum reflects identically on PP and ABS.',
         },
         {
           q: 'How do you guarantee coating batch adhesion on PP?',
@@ -674,7 +674,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     de: {
       metaTitle: 'Polypropylen PP Lackierung & PVD-Beschichtung | STANIAX',
       metaDesc:
-        'Professionelle Beschichtung von Polypropylen (PP), PP+EPDM und PE bei STANIAX: Flamm-/Plasmavorbehandlung >44 mN/m, Haftprimer und ISO 2409 Gt 0.',
+        'Professionelle Beschichtung von Polypropylen (PP), PP+EPDM und PE bei STANIAX: Flamm- / physikalisch-chemische Vorbehandlung >44 mN/m, Haftprimer und ISO 2409 Gt 0.',
       badge: 'Materialmatrix: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Lackierung und PVD-Beschichtung von Polypropylen (PP)',
@@ -682,11 +682,11 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Prozesssichere Überwindung niedriger Oberflächenspannung - von Monomaterial-Kosmetikverschlüssen bis zu elastischen PP+EPDM-Anbauteilen.',
       directAnswerQuestion: 'Wie erreicht man dauerhafte Lack- oder PVD-Haftung (ISO 2409 Gt 0) auf Polypropylen (PP)?',
       directAnswer:
-        'Unbehandeltes Polypropylen besitzt lediglich 29-31 mN/m Oberflächenspannung, sodass Lacke sofort abperlen. STANIAX aktiviert PP per Beflammung oder Plasma auf ≥44 mN/m, appliziert einen speziellen Polyolefin-Haftprimer (CPO) und lackiert elastische 2K-PUR- oder UV-PVD-Systeme mit Bestnote Gt 0 nach ISO 2409.',
+        'Unbehandeltes Polypropylen besitzt lediglich 29-31 mN/m Oberflächenspannung, sodass Lacke sofort abperlen. STANIAX aktiviert PP per Beflammung oder physikalisch-chemischer Vorbehandlung auf ≥44 mN/m, appliziert einen speziellen Polyolefin-Haftprimer (CPO) und lackiert elastische 2K-PUR- oder UV-PVD-Systeme mit Bestnote Gt 0 nach ISO 2409.',
       specs: [
         { parameter: 'Rohspannung PP / PE', value: 'Unpolar ~29-31 mN/m (ohne Vorbehandlung nicht lackierbar)' },
         { parameter: 'Zielspannung nach Aktivierung', value: '≥44-48 mN/m (Dyne-Testtinten-Prüfung)' },
-        { parameter: 'Vorbehandlungsmethode', value: '3D-Beflammung, Atmosphärenplasma, CPO-Primer' },
+        { parameter: 'Vorbehandlungsmethode', value: 'Beflammung, physikalisch-chemische Aktivierung, CPO-Primer' },
         { parameter: 'Qualitätsnachweis', value: 'ISO 2409 Gt 0 · kälteelastisch auf PP+EPDM' },
         { parameter: 'Oberflächenoptionen', value: 'Spiegelchrom/Gold PVD, 2K-Satinmatt, Soft-Touch, RAL/NCS' },
       ],
@@ -695,7 +695,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Warum Standardlacke auf unpolarem PP scheitern',
           paragraphs: [
             'Polypropylen und PP+EPDM-Blends bieten Lackbindemitteln von Natur aus keine polaren Andockstellen. Ohne gezielte Voroxidation innerhalb eines definierten Zeitfensters löst sich selbst teurer Autolack großflächig ab.',
-            'Im STANIAX-Werk stellen gesteuerte Beflammungs- und Plasmaprozesse reproduzierbare Haftenergie ohne Verzug dünnwandiger Deckel sicher.',
+            'Im STANIAX-Werk stellen gesteuerte Beflammungs- und physikalisch-chemische Vorbehandlungsprozesse reproduzierbare Haftenergie ohne Verzug dünnwandiger Deckel sicher.',
           ],
           bullets: [
             'Kostensenkung durch Ersatz von teurem Galvanik-ABS durch recyclingfähiges PP',
@@ -713,7 +713,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Reproduzierbare Taktfenster zwischen Flammaktivierung und Primerauftrag',
           paragraphs: [
-            'Die durch Beflammung oder Plasma erzeugten polaren Oberflächengruppen verlieren nach mehreren Tagen Lagerung an Reaktivität. Bei STANIAX werden PP-Lose deshalb unmittelbar im verketteten Durchlauf nach der Aktivierung grundiert, um dauerhafte ISO 2409 Gitterschnittwerte von Gt 0 über das gesamte Serienvolumen sicherzustellen.',
+            'Die durch Beflammung oder Vorbehandlung erzeugten polaren Oberflächengruppen verlieren nach mehreren Tagen Lagerung an Reaktivität. Bei STANIAX werden PP-Lose deshalb unmittelbar im verketteten Durchlauf nach der Aktivierung grundiert, um dauerhafte ISO 2409 Gitterschnittwerte von Gt 0 über das gesamte Serienvolumen sicherzustellen.',
             'Zur Absicherung jeder Serienlieferung prüfen unsere Techniker regelmäßig die Oberflächenspannung mittels Testtinten (≥ 44 mN/m) sowie die Gitterschnitthaftung nach Feucht-Wärme-Lagerung. Auf diese Weise lassen sich selbst recycelte Post-Consumer-Polypropylen-Compounds (rPP) prozesssicher mit Hochglanz-Chrom-PVD, Soft-Touch-Lacken oder abriebfesten 2K-Decklacken veredeln. Auch bei dünnwandigen Klappverschlüssen, Spenderköpfen und elastischen Fahrzeugblenden bleibt die volle Biegewechselfestigkeit ohne Rissbildung im Lackfilm über die gesamte Lebensdauer des Bauteils erhalten. Vor Serienfreigabe fertigen wir Musterlose auf Ihren Original-Spritzgusswerkzeugen an.',
           ],
         },
@@ -727,7 +727,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       faq: [
         {
           q: 'Lässt sich Polypropylen genauso spiegelnd bedampfen wie ABS?',
-          a: 'Ja, nach Plasma-/Flammaktivierung und UV-Grundierung erreicht Aluminium-PVD auf PP dieselbe Spiegelbrillanz wie auf ABS.',
+          a: 'Ja, nach Flamm- / physikalisch-chemischer Aktivierung und UV-Grundierung erreicht Aluminium-PVD auf PP dieselbe Spiegelbrillanz wie auf ABS.',
         },
         {
           q: 'Wie wird die Aktivierung vor der Lackierung überwacht?',
@@ -770,7 +770,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         { parameter: 'Kondycjonowanie wstępne', value: 'Kontrolowane odwilżanie termiczne przed podkładem (brak gazowania)' },
         { parameter: 'Wyrównanie włókna GF', value: 'Wysokowypełniające podkłady 2K maskujące fakturę włókna szklanego' },
         { parameter: 'Odporność chemiczna i temp.', value: 'Oleje silnikowe, smary, glikol, paliwa · ciągła praca do 150 °C' },
-        { parameter: 'Systemy powłok', value: '2K PU przemysłowy, podkłady antykorozyjne/ESD, metalizacja PVD' },
+        { parameter: 'Systemy powłok', value: '2K PU przemysłowy, podkłady barierowe, metalizacja PVD' },
       ],
       sections: [
         {
@@ -782,7 +782,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           bullets: [
             'Całkowita eliminacja kraterów w czasie sieciowania termicznego w komorach suszarniczych',
             'Odporność powłok nawierzchniowych na płyny eksploatacyjne, smary i solankę drogową',
-            'Możliwość powlekania na czarno (antystatyczne/matowe) oraz w kolorach maszyn przemysłowych RAL',
+            'Możliwość powlekania na czarno (mat/satyna/połysk) oraz w kolorach maszyn przemysłowych RAL',
           ],
         },
         {
@@ -800,8 +800,8 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       ],
       faq: [
         {
-          q: 'Czy lakierujecie również druk 3D SLS / MJF z poliamidu PA12?',
-          a: 'Tak. Porowate spieki PA12 z druku 3D przechodzą impregnację primerem wypełniającym, szlif międzyoperacyjny i lakierowanie na gładko lub metalizację PVD.',
+          q: 'Czy lakierujecie również druk 3D SLS z poliamidu PA12?',
+          a: 'Tak, po wcześniejszej próbie technologicznej i ocenie porowatości detalu - wstępnie wygładzone wydruki PA12 mogą otrzymać podkład wypełniający i wykończenie 2K RAL lub PVD.',
         },
         {
           q: 'Dlaczego na PA66 pojawiają się czasem drobne kratery w zwykłych lakierniach?',
@@ -820,7 +820,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         { label: 'Usługa: Lakierowanie przemysłowe natryskowe', path: '/lakierowanie-natryskowe' },
         { label: 'Usługa: Lakierowanie tworzyw sztucznych', path: '/lakierowanie-tworzyw-sztucznych' },
         { label: 'Usługa: Metalizacja tworzyw', path: '/metalizacja-tworzyw-sztucznych' },
-        { label: 'Studium lotnicze: Właściwości materiałów po PVD', path: '/news/partnerstwo-z-wiodacym-producentem-lotniczym' },
+        { label: 'Poradnik: Właściwości materiałów po PVD', path: '/news/partnerstwo-z-wiodacym-producentem-lotniczym' },
       ],
       breadLabel: 'Poliamid PA6 / PA66',
     },
@@ -857,10 +857,10 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           ],
         },
         {
-          heading: 'Finishing PA12 Additive Manufacturing & Low-Volume Tooling',
+          heading: 'Finishing Prepared PA12 Prototypes After Sample Trial',
           paragraphs: [
-            'For functional prototypes and low-volume bridge production sintered in SLS/MJF PA12 nylon, STANIAX seals porous powder surfaces with multi-pass primer-sand cycles prior to 2K color or chrome PVD finishing.',
-            'This multi-stage sealing protocol prevents capillary wicking of oils and cleaning fluids into 3D-printed housings while delivering uniform gloss, EMI/ESD surface shielding options, and Class 0 cross-cut adhesion across complex industrial geometries.',
+            'For pre-smoothed prototypes printed in SLS PA12 nylon, STANIAX validates surface porosity on a sample trial and applies filling primer coats prior to 2K RAL color or aluminum PVD finishing.',
+            'This trial-verified primer barrier improves surface uniformity and oil resistance on 3D-printed housings while targeting Class 0 cross-cut adhesion per PN-EN ISO 2409 across complex industrial geometries.',
           ],
         },
       ],
@@ -868,12 +868,12 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Under-hood engine covers, valve housings, and sensor enclosures in PA66 GF30',
         'Heavy power tool shells, robotics housings, and hydraulic handles',
         'High-impact industrial brackets replacing painted metal castings',
-        'Functional PA12 3D-printed aerospace and OEM display housings',
+        'Pre-smoothed PA12 3D-printed industrial and OEM display housings (after sample trial)',
       ],
       faq: [
         {
-          q: 'Do you paint or metallize SLS/MJF 3D-printed PA12 nylon parts?',
-          a: 'Yes - porous sintered PA12 parts receive sealing primers, mechanical leveling, and smooth 2K or PVD mirror coats.',
+          q: 'Do you paint or metallize SLS 3D-printed PA12 nylon parts?',
+          a: 'Yes, on an individual inquiry basis after a sample trial - pre-smoothed PA12 parts receive filling primers and 2K RAL or aluminum PVD coats.',
         },
         {
           q: 'Why do regular coatings bubble on nylon parts during baking?',
@@ -929,17 +929,17 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           ],
         },
         {
-          heading: 'Veredelung von PA12-SLS/MJF-3D-Druckteilen',
+          heading: 'Veredelung vorbereiteter PA12-3D-Prototypen nach Bemusterung',
           paragraphs: [
-            'Poröse Lasersinter-Prototypen aus PA12 dichten wir mittels mehrstufiger Füller- und Schliffprozesse präzise ab - als ideale Vorstufe für Sichtlackierung oder Vakuummetallisierung.',
-            'Dies verkürzt Markteinführungen für deutsche Sondermaschinenbauer, weil Kleinserien aus der additiven Fertigung bereits wie serienreife Spritzgussgehäuse auftreten.',
+            'Vorgeglättete Lasersinter-Prototypen aus PA12 prüfen wir im Rahmen einer individuellen technologischen Vorprobe auf Porosität und tragen Füllgrundierungen als Basis für 2K-RAL-Decklack oder Aluminium-PVD auf.',
+            'Dies ermöglicht Maschinenbauern die optische Bemusterung funktionaler Kleinserien-Gehäuse aus additiver Fertigung vor der Serienwerkzeug-Investition.',
           ],
         },
         {
           heading: 'Prüfanforderungen für Maschinenbau und Nutzfahrzeuge',
           paragraphs: [
-            'Lackierte Polyamidgehäuse im Außen- oder Motorbereich durchlaufen Haftfestigkeitstests nach Wasserlagerung, Hydraulikölkontakt und Steinschlag-Simulation. Unsere 2K-PUR-Systeme versiegeln glasfaserhaltige Schnittkanten zuverlässig vor Unterwanderung und Farbausbleichung.',
-            'Für Baugruppen mit eingepressten Messingbuchsen, Gewindeeinsätzen oder Dichtflächen fertigen wir passgenaue Silikonmaskierungen an, damit sämtliche Funktionsmaße ohne nachträgliche mechanische Nacharbeit sofort montagebereit beim Kunden eintreffen. Auch für korrosionsgeschützte PA6-GF30-Schaltgehäuse und Lüfterräder erstellen wir dokumentierte Erstmusterprüfberichte nach DIN EN ISO 2409. Vor dem Lackierdurchlauf werden alle Polyamid-Rohteile in temperaturgeregelten Umluftkammern konditioniert, damit im späteren Einbrenn- oder Vakuumprozess keinerlei Mikroblasen an den Glasfaserbrücken auftreten und die Oberfläche dauerhaft glatt, schlagzäh sowie chemikalienbeständig bleibt. Ob einzelnes Prototypgehäuse aus dem 3D-Druck oder laufende Großserie mit mehreren Tausend Bauteilen pro Woche: Unser Werk in Józefów gewährleistet kurze Durchlaufzeiten von drei bis sieben Werktagen inklusive sicherer Europaletten-Verpackung für den Direktversand nach Deutschland, Österreich und in die Schweiz.',
+            'Lackierte Polyamidgehäuse im Außen- oder Motorbereich durchlaufen Haftfestigkeitstests nach PN-EN ISO 2409 sowie Praxisprüfungen auf Beständigkeit gegen Öle und Reiniger. Unsere 2K-PUR-Systeme versiegeln glasfaserhaltige Schnittkanten zuverlässig vor Unterwanderung und Farbausbleichung.',
+            'Für Baugruppen mit eingepressten Messingbuchsen, Gewindeeinsätzen oder Dichtflächen fertigen wir passgenaue Silikonmaskierungen an, damit sämtliche Funktionsmaße ohne nachträgliche mechanische Nacharbeit sofort montagebereit beim Kunden eintreffen. Auch für korrosionsgeschützte PA6-GF30-Schaltgehäuse und Lüfterräder erstellen wir dokumentierte Qualitätsprotokolle inklusive Gitterschnittprüfung nach PN-EN ISO 2409. Vor dem Lackierdurchlauf werden alle Polyamid-Rohteile in temperaturgeregelten Umluftkammern konditioniert, damit im späteren Einbrenn- oder Vakuumprozess keinerlei Mikroblasen an den Glasfaserbrücken auftreten und die Oberfläche dauerhaft glatt, schlagzäh sowie chemikalienbeständig bleibt. Ob einzelnes Prototypgehäuse oder laufende Großserie mit mehreren Tausend Bauteilen pro Woche: Unser Werk in Józefów gewährleistet kurze Durchlaufzeiten von fünf bis zehn Werktagen inklusive sicherer Europaletten-Verpackung für den Direktversand nach Deutschland, Österreich und in die Schweiz.',
           ],
         },
       ],
@@ -947,12 +947,12 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Motorraumabdeckungen, Ansaugmodule und Sensorgehäuse aus PA66 GF30',
         'Maschinengriffe, Robotergehäuse und schwere Werkzeugschalen',
         'Leichtbaukomponenten als Ersatz für pulverbeschichteten ZnAl-Guss',
-        'Glatt beschichtete SLS/MJF-Funktionsbauteile aus PA12',
+        'Vorgeglättete PA12-Prototypgehäuse aus dem 3D-Druck (nach technologischer Vorprobe)',
       ],
       faq: [
         {
           q: 'Lackieren Sie auch 3D-gedruckte PA12-Bauteile?',
-          a: 'Ja, poröse PA12-Sinterteile werden gefüllt, egalisiert und wahlweise in RAL/NCS oder PVD veredelt.',
+          a: 'Ja, auf Anfrage nach technologischer Vorprobe - vorgeglättete PA12-Teile erhalten Füllprimer und wahlweise 2K-RAL/NCS oder Aluminium-PVD.',
         },
         {
           q: 'Woher stammen Nadelstiche bei der Polyamidlackierung?',
@@ -971,7 +971,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         { label: 'Leistung: Spritzlackierung B2B', path: '/de/spritzlackierung' },
         { label: 'Leistung: Kunststofflackierung', path: '/de/kunststofflackierung' },
         { label: 'Leistung: Kunststoff verchromen', path: '/de/kunststoff-verchromen' },
-        { label: 'Luftfahrt-Studie ansehen', path: '/de/news/wie-beeinflusst-metallisierung-die-materialleistung' },
+        { label: 'Fachartikel: Materialleistung nach PVD', path: '/de/news/wie-beeinflusst-metallisierung-die-materialleistung' },
       ],
       breadLabel: 'Polyamid PA6 / PA66',
     },

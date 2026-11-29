@@ -7,7 +7,6 @@ export type NewsImageKey =
   | 'newReflectors'
   | 'plasticPainting'
   | 'vacuumPart'
-  | 'externalUnsplash'
 
 export interface NewsItemData {
   title: string
@@ -17,7 +16,6 @@ export interface NewsItemData {
   homeSummary: string
   ctaLabel: string
   imageKey: NewsImageKey
-  externalImageUrl?: string
   path: string
 }
 
@@ -65,7 +63,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       date: '20 sierpnia 2025',
       category: 'Artykuł ekspercki',
       excerpt:
-        'Odkryj, jak zaawansowana metalizacja próżniowa i powłoki ochronne PVD zwiększają wydajność materiałów w branży lotniczej i technicznej.',
+        'Odkryj, jak zaawansowana metalizacja próżniowa i powłoki ochronne PVD zwiększają wydajność materiałów w branży przemysłowej i technicznej.',
       homeSummary:
         'Analiza techniczna wpływu cienkowarstwowych powłok PVD i lakierów ochronnych na odporność ścierną oraz masę detali.',
       ctaLabel: 'Czytaj analizę wydajności powłok PVD',
@@ -93,8 +91,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       homeSummary:
         'Badania adhezji metodą siatki nacięć klasy 5B, pomiar połysku GU oraz wysoka powtarzalność barwy przy lakierowaniu tworzyw.',
       ctaLabel: 'Sprawdź standardy lakierowania tworzyw B2B',
-      imageKey: 'externalUnsplash',
-      externalImageUrl: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&h=800&fit=crop&crop=center',
+      imageKey: 'plasticPainting',
       path: '/lakierowanie-tworzyw-sztucznych',
     },
   ],
@@ -128,7 +125,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       date: 'August 20, 2025',
       category: 'Expert Article',
       excerpt:
-        'Discover how advanced vacuum metallization and PVD protective coatings increase material performance in aerospace and technical applications.',
+        'Discover how advanced vacuum metallization and PVD protective coatings increase material performance in industrial and technical applications.',
       homeSummary:
         'Technical overview of how thin-film vacuum deposition improves abrasion resistance, reflectivity, and component weight.',
       ctaLabel: 'Read material performance & PVD analysis',
@@ -156,8 +153,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       homeSummary:
         'Cross-cut adhesion Class 5B validation, GU gloss repeatability, and color consistency for industrial plastic parts painting.',
       ctaLabel: 'Explore industrial plastic painting QA',
-      imageKey: 'externalUnsplash',
-      externalImageUrl: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&h=800&fit=crop&crop=center',
+      imageKey: 'plasticPainting',
       path: '/en/plastic-parts-painting',
     },
   ],
@@ -219,8 +215,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       homeSummary:
         'Gitterschnittprüfung Klasse 5B, GU-Glanzgradkontrolle und reproduzierbare RAL-/NCS-Serienlackierung auf Kunststoffteilen.',
       ctaLabel: 'Standards der Kunststofflackierung ansehen',
-      imageKey: 'externalUnsplash',
-      externalImageUrl: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&h=800&fit=crop&crop=center',
+      imageKey: 'plasticPainting',
       path: '/de/kunststofflackierung',
     },
   ],
@@ -259,7 +254,7 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Przygotowanie podłoża i aktywacja powierzchni',
           detail:
-            'Tworzywa trudnozwilżalne (PP, PE, PA) wymagają kontrolowanej obróbki płomieniowej lub aktywacji plazmowej oraz dobranego podkładu adhezyjnego (Base Coat) wygładzającego mikrostrukturę wypraski przed wprowadzeniem do komory wysokiej próżni.',
+            'Tworzywa trudnozwilżalne (PP, PE, PA) wymagają kontrolowanej obróbki płomieniowej lub aktywacji fizykochemicznej oraz dobranego podkładu adhezyjnego (Base Coat) wygładzającego mikrostrukturę wypraski przed wprowadzeniem do komory wysokiej próżni.',
         },
         {
           label: 'Kontrola przyczepności ISO 2409 i ASTM D3359',
@@ -308,7 +303,7 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Substrate Pretreatment & Surface Activation',
           detail:
-            'Low-surface-energy polymers (PP, PE, PA) undergo flame or plasma activation followed by leveling UV Base Coat lacquers so the nanometer-scale aluminum mirror film achieves uniform gloss without orange-peel defects.',
+            'Low-surface-energy polymers (PP, PE, PA) undergo flame or physicochemical activation followed by leveling UV Base Coat lacquers so the nanometer-scale aluminum mirror film achieves uniform gloss without orange-peel defects.',
         },
         {
           label: 'ISO 2409 Adhesion & Chemical Resistance Testing',
@@ -357,7 +352,7 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Substratvorbehandlung & Oberflächenaktivierung von Polymeren',
           detail:
-            'Schwer benetzbare Kunststoffe wie Polypropylen (PP), Polyethylen (PE) und Polyamid (PA) erhalten vor der Beschichtung eine definierte Beflammungs- oder Plasmaaktivierung sowie einen nivellierenden UV-Base-Coat. Dadurch gleicht der Grundlack Mikrostrukturen des Spritzgusses aus und bildet eine optisch glatte Basis für die nanometergenaue Bedampfung auf rotierenden Satellitenaufnahmen.',
+            'Schwer benetzbare Kunststoffe wie Polypropylen (PP), Polyethylen (PE) und Polyamid (PA) erhalten vor der Beschichtung eine definierte Beflammungs- oder physikalisch-chemische Aktivierung sowie einen nivellierenden UV-Base-Coat. Dadurch gleicht der Grundlack Mikrostrukturen des Spritzgusses aus und bildet eine optisch glatte Basis für die nanometergenaue Bedampfung auf rotierenden Satellitenaufnahmen.',
         },
         {
           label: 'Gitterschnittprüfung ISO 2409 & Beständigkeitstests für Kosmetik und Kfz',
@@ -367,7 +362,7 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Branchenspezifische Decklack- & PVD-Systeme (Chrom, Gold, RAL, NCS)',
           detail:
-            'Für Parfüm-, Spirituosen- und Kosmetikverpackungen realisieren wir spiegelnden Chrom, 24K-Gold, Roségold, Rauchglas-Effekte und getönte UV-Top-Coats auf Kunststoff sowie Glasflakons. Im Bereich Automotive-Optik, Beleuchtungstechnik und Elektronik stehen hingegen maximaler Lichtreflexionsgrad, EMI-Schirmung und dauerhafte Witterungsbeständigkeit im Vordergrund.',
+            'Für Parfüm-, Spirituosen- und Kosmetikverpackungen realisieren wir spiegelndes Aluminium-PVD mit klaren oder getönten UV-Top-Coats (Chrom-, Gold-, Roségold- und Rauchglas-Effekte) auf Kunststoff sowie Glasflakons. Im Bereich Automotive-Optik, Beleuchtungstechnik und Elektronik stehen hingegen maximaler Lichtreflexionsgrad und dauerhafte Witterungsbeständigkeit im Vordergrund.',
         },
         {
           label: 'Vorrichtungsbau, Bemusterung & Just-in-Time-Logistik aus Polen',

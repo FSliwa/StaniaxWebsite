@@ -15,7 +15,7 @@ if (!fs.existsSync(indexPath)) {
   process.exit(1);
 }
 
-const LASTMOD = "2026-11-15";
+const LASTMOD = new Date().toISOString().slice(0, 10);
 
 const HERO_IMAGE_PREFIXES = {
   reflectorsHero: "odblysniki-nowe-1",
@@ -367,23 +367,26 @@ function renderBreadcrumbsHtml(items) {
 
 const AUTHOR_BOX_COPY = {
   pl: {
-    authorRole: "Główny Technolog Metalizacji Próżniowej PVD · STANIAX Sp. z o.o.",
+    authorName: "Zespół Technologiczny STANIAX",
+    authorRole: "Metalizacja Próżniowa PVD i Lakierowanie Przemysłowe · STANIAX Sp. z o.o.",
     authorBio:
-      "Ponad 25 lat praktyki w metalizacji próżniowej PVD i testach przyczepności ISO 2409.",
+      "Kontynuacja ponad 25-letniej praktyki zakładu w Józefowie (od 1993 r.) w metalizacji próżniowej aluminium i testach przyczepności PN-EN ISO 2409.",
     publishedLabel: "Opublikowano",
     updatedLabel: "Aktualizacja",
   },
   en: {
-    authorRole: "Chief PVD Vacuum Metallization Technologist · STANIAX Sp. z o.o.",
+    authorName: "STANIAX Surface Engineering Team",
+    authorRole: "PVD Vacuum Metallization & Industrial Coating · STANIAX Sp. z o.o.",
     authorBio:
-      "25+ years of expertise in PVD aluminum vapor deposition and ISO 2409 adhesion testing.",
+      "Continuing 25+ years of Józefów plant heritage (since 1993) in PVD aluminum vapor deposition and PN-EN ISO 2409 adhesion testing.",
     publishedLabel: "Published",
     updatedLabel: "Updated",
   },
   de: {
-    authorRole: "Leitender Technologe für PVD-Vakuummetallisierung · STANIAX Sp. z o.o.",
+    authorName: "STANIAX Technologieteam",
+    authorRole: "PVD-Vakuummetallisierung & Industrielackierung · STANIAX Sp. z o.o.",
     authorBio:
-      "Über 25 Jahre Praxiserfahrung in PVD-Aluminiumbedampfung und Haftprüfung ISO 2409.",
+      "Fortführung der über 25-jährigen Werkspraxis in Józefów (seit 1993) in PVD-Aluminiumbedampfung und Haftprüfung nach PN-EN ISO 2409.",
     publishedLabel: "Veröffentlicht",
     updatedLabel: "Aktualisiert",
   },
@@ -394,7 +397,7 @@ function renderArticleAuthorBoxHtml(lang, datePublished, dateModified) {
   return `
     <div class="rounded-2xl border border-slate-200 bg-slate-50/90 p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div class="space-y-1">
-        <p class="text-sm font-bold text-slate-950">Dariusz Staniak</p>
+        <p class="text-sm font-bold text-slate-950">${escapeHtml(copy.authorName)}</p>
         <p class="text-xs font-semibold text-blue-700">${escapeHtml(copy.authorRole)}</p>
         <p class="text-xs text-slate-600 leading-relaxed">${escapeHtml(copy.authorBio)}</p>
       </div>
@@ -680,10 +683,7 @@ function renderHomePage(lang, bridge, resolveAsset) {
 
   const newsCardsHtml = NEWS_ITEMS_BY_LANG[lang]
     .map((item) => {
-      const imgSrc =
-        item.imageKey === "externalUnsplash"
-          ? item.externalImageUrl || heroImageUrl
-          : resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
+      const imgSrc = resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
       return `
       <article class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
         <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(item.title)}" ${imgSizeAttrs(imgSrc)} class="w-full h-40 object-cover rounded-xl" loading="lazy" />
@@ -695,7 +695,7 @@ function renderHomePage(lang, bridge, resolveAsset) {
     })
     .join("\n");
 
-  const faqHtml = [1, 2, 3, 4, 5, 6]
+  const faqHtml = [1, 2, 3, 4, 5, 6, 7]
     .map((i) => {
       const q = tr[`faq${i}q`];
       const a = tr[`faq${i}a`];
@@ -786,7 +786,7 @@ function renderHomePage(lang, bridge, resolveAsset) {
 
   ${renderEngineeringHubHtml(bridge.getHomeEngineeringHub(lang))}`;
 
-  const faqSchemaItems = [1, 2, 3, 4, 5, 6]
+  const faqSchemaItems = [1, 2, 3, 4, 5, 6, 7]
     .map((i) => ({ q: tr[`faq${i}q`], a: tr[`faq${i}a`] }))
     .filter((f) => Boolean(f.q && f.a));
 
@@ -1804,9 +1804,7 @@ function renderNewsHubPage(lang, bridge, resolveAsset) {
   const others = items.slice(1);
 
   const resolveItemImg = (item) =>
-    item.imageKey === "externalUnsplash"
-      ? item.externalImageUrl
-      : resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
+    resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
 
   const featuredImg = resolveItemImg(featured);
 
@@ -1928,10 +1926,7 @@ function renderLibraryPage(lang, currentPath, bridge, resolveAsset) {
   <section class="container mx-auto max-w-6xl px-6 pb-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
     ${items
       .map((item) => {
-        const imgSrc =
-          item.imageKey === "externalUnsplash"
-            ? item.externalImageUrl
-            : resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
+        const imgSrc = resolveAsset(NEWS_IMAGE_PREFIXES[item.imageKey]);
         return `
     <article class="rounded-2xl border border-slate-200 bg-white p-5 space-y-3">
       <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(item.title)}" ${imgSizeAttrs(imgSrc)} class="w-full h-44 object-cover rounded-xl" loading="lazy" />

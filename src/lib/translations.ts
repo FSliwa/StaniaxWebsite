@@ -94,7 +94,7 @@ export const translations = {
     naszeRealizacje1: "NASZE",
     naszeRealizacje2: "REALIZACJE",
     realizacjeDesc:
-      "Odkryj historie sukcesów naszych klientów z branż motoryzacyjnej, lotniczej i przemysłowej",
+      "Odkryj realizacje naszych klientów z branż motoryzacyjnej, kosmetycznej, oświetleniowej i przemysłowej",
     zobaczWiecej: "Zobacz więcej",
     wszystkieProjekty: "Wszystkie Projekty",
     przed: "PRZED",
@@ -136,13 +136,17 @@ export const translations = {
       "Standardowy czas realizacji to 5-10 dni roboczych dla projektów produkcyjnych. Dla prototypów oferujemy tryb ekspresowy 2-3 dni. Dokładny czas zależy od złożoności projektu, ilości elementów i wybranej technologii.",
     faq4q: "Czy metalizacja zwiększa trwałość elementów?",
     faq4a:
-      "Tak, metalizacja znacząco zwiększa trwałość - powłoki metaliczne podnoszą odporność na ścieranie o 200-400%, zabezpieczają przed korozją, zwiększają twardość powierzchni i mogą przedłużyć żywotność elementów nawet o 300%.",
+      "Tak. Układ 3-warstwowy z lakierem podkładowym (Base Coat), próżniową warstwą aluminium i utwardzanym lakierem nawierzchniowym (Top Coat UV lub 2K PU) chroni detale przed ścieraniem, promieniowaniem UV, wilgocią, alkoholem i kosmetykami, zapewniając trwałość użytkową w branży beauty, oświetleniowej i automotive.",
     faq5q: "Jakie materiały mogą być metalizowane?",
     faq5a:
-      "Metalizować możemy większość materiałów inżynieryjnych: stale narzędziowe, stale nierdzewne, aluminium, miedź, tytan, ceramikę techniczną, a także wybrane tworzywa sztuczne po odpowiednim przygotowaniu powierzchni.",
-    faq6q: "Czy oferujecie certyfikaty jakości?",
+      "Metalizujemy próżniowo i lakierujemy przede wszystkim tworzywa sztuczne (ABS, PC, PMMA, PA, PP, PE, PS, PET), szkło, ceramikę oraz elementy metalowe (m.in. stalowe i aluminiowe odbłyśniki oraz korpusy) po dobranym przygotowaniu powierzchni.",
+    faq6q: "Czy oferujecie protokoły kontroli jakości?",
     faq6a:
-      "Do każdego zamówienia dołączamy protokół kontroli jakości z pomiarami grubości powłoki, adhezji i innych parametrów. Dla branży lotniczej i medycznej oferujemy dodatkową dokumentację zgodną z wymaganiami sektorowymi.",
+      "Do zamówień produkcyjnych dołączamy protokół kontroli jakości obejmujący pomiar grubości powłoki, test przyczepności metodą siatki nacięć PN-EN ISO 2409, ocenę połysku, powtarzalności odcienia oraz odporności na alkohol i kosmetyki. Przed serią B2B wykonujemy także próbki wzorcowe pod indywidualną specyfikację.",
+    faq7q:
+      "Na czym dokładnie polega regeneracja odbłyśników i proces metalizacji?",
+    faq7a:
+      "Profesjonalna regeneracja dostarczonych odbłyśników obejmuje chemiczne usunięcie zniszczonej powłoki aluminium wraz z podkładem, aplikację termoodpornego lakieru podkładowego (Base Coat), naparowanie w wysokiej próżni czystego aluminium 99,99% oraz zabezpieczenie powłoką ochronną. Odbłyśnik odzyskuje współczynnik odbicia światła ok. 90-92% i trwałość 3-5 lat (realizacja 5-7 dni rob.). Dla nietypowych podłoży stosujemy również metalizację natryskową.",
 
     // Toast messages
     toastSuccess: "Dziękujemy! Odpowiemy w ciągu 24h",
@@ -261,7 +265,7 @@ export const translations = {
       "Wielu inżynierów zastanawia się, w jaki sposób osiągnąć idealny efekt lustrzany na tworzywach sztucznych, bez konieczności stosowania szkodliwych i przestarzałych metod galwanicznych. Odpowiedzią jest proces, w którym detal umieszczany w nowoczesnej komorze jest pokrywany cienką, lecz niezwykle trwałą warstwą metalu. Ta zaawansowana metoda nie tylko zabezpiecza materiał przed czynnikami zewnętrznymi, ale również nadaje mu ekskluzywny wygląd. To właśnie metalizacja próżniowa uznawana jest za najbardziej ekologiczną alternatywę dla tradycyjnego chromowania.",
     bazaWiedzyWhyTitle: "Dlaczego warto wybrać nasze usługi?",
     bazaWiedzyWhyDesc:
-      "Założycielem i głównym technologiem firmy jest ekspert z wieloletnim doświadczeniem w branży obróbki cieplnej i powierzchniowej. To właśnie z jego nazwiskiem utożsamiana jest nasza jakość i precyzja. Wybierając naszą firmę, decydujesz się na współpracę, nad którą pieczę trzyma firma metalizacja próżniowa dariusz staniak.",
+      "Jakość i precyzja STANIAX Sp. z o.o. (KRS 0001182026) wywodzą się z ponad 25-letniej praktyki technologicznej naszego mentora Dariusza Staniaka w Józefowie (od 1993 r.). Wybierając nasz zakład, zyskujesz ciągłość wiedzy i standardu, z którym od dekad kojarzona jest firma metalizacja próżniowa dariusz staniak.",
     bazaWiedzyWhyLink: "Zobacz galerię realizacji",
     bazaWiedzyLocTitle: "Lokalizacja i zaplecze technologiczne",
     bazaWiedzyLocDesc:
@@ -271,10 +275,10 @@ export const translations = {
     bazaWiedzyAppDesc:
       "Nie wszystkie materiały i geometrie pozwalają na obróbkę w warunkach wysokiej próżni. W takich przypadkach konieczne jest zastosowanie metod pokrewnych, które pozwalają na równomierne rozłożenie materiału na powierzchniach o nietypowych kształtach. Z tego powodu powszechnie stosowana metalizacja natryskowa pozostaje kluczowym elementem naszej oferty. Dzięki niej, jesteśmy w stanie dostarczyć doskonałe wykończenie tam, gdzie tradycyjna obróbka napotyka na ograniczenia fizyczne. Natomiast dla branży oświetleniowej absolutnie kluczowa pozostaje precyzyjna regeneracja odbłyśników, która zapewnia idealny kąt padania wiązki światła.",
     bazaWiedzySummary:
-      "Podsumowując, obróbka taka jak metalizacja tworzyw sztucznych, czy szerzej pojęta metalizacja tworzyw, to coś więcej niż techniczny proces przemysłowy - to sztuka nadawania przedmiotom nowego, trwałego i estetycznego życia. To samo dotyczy usług takich jak kompleksowa naprawa lamp samochodowych, która przywraca bezpieczeństwo. Naszym flagowym rozwiązaniem pozostaje metalizacja próżniowa tworzyw sztucznych. Nad tym wszystkim jako mentor czuwa metalizacja dariusz staniak, marka, której poświęciliśmy nasze zawodowe pasje i kompetencje.",
+      "Podsumowując, obróbka taka jak metalizacja tworzyw sztucznych, czy szerzej pojęta metalizacja tworzyw, to coś więcej niż techniczny proces przemysłowy - to sztuka nadawania przedmiotom nowego, trwałego i estetycznego życia. To samo dotyczy usług takich jak regeneracja odbłyśników i lamp samochodowych, która przywraca bezpieczeństwo na drodze. Naszym flagowym rozwiązaniem pozostaje metalizacja próżniowa tworzyw sztucznych. Nad tym wszystkim jako mentor czuwa metalizacja dariusz staniak - tradycja i wiedza rozwijane w Józefowie od 1993 roku.",
     metaTitle: "Metalizacja Próżniowa i Lakierowanie Tworzyw | STANIAX",
     metaDesc:
-      "Staniax - Profesjonalna metalizacja próżniowa, lakierowanie tworzyw, szkła oraz regeneracja lamp samochodowych. Zobacz realizacje!",
+      "Metalizacja próżniowa, lakierowanie tworzyw i szkła oraz regeneracja odbłyśników (od 150 zł). Obsługa wysyłkowa całej Polski i UE, termin 5-10 dni rob.",
   },
 
   en: {
@@ -362,7 +366,7 @@ export const translations = {
     naszeRealizacje1: "OUR",
     naszeRealizacje2: "PROJECTS",
     realizacjeDesc:
-      "Discover success stories of our clients from automotive, aerospace and industrial sectors",
+      "Discover completed projects for our clients in automotive, cosmetics, lighting and industrial sectors",
     zobaczWiecej: "See more",
     wszystkieProjekty: "All Projects",
     przed: "BEFORE",
@@ -403,13 +407,17 @@ export const translations = {
       "Standard lead time is 5-10 business days for production projects. For prototypes, we offer express mode of 2-3 days. The exact time depends on project complexity, quantity and chosen technology.",
     faq4q: "Does metallization increase element durability?",
     faq4a:
-      "Yes, metallization significantly increases durability - metallic coatings improve abrasion resistance by 200-400%, protect against corrosion, increase surface hardness and can extend element lifespan by up to 300%.",
+      "Yes. A 3-layer system combining a Base Coat primer, vacuum-deposited aluminum and a cured Top Coat (UV or 2K PU) protects parts against abrasion, UV radiation, moisture, alcohol and cosmetics, delivering reliable everyday durability across beauty, lighting and automotive applications.",
     faq5q: "What materials can be metallized?",
     faq5a:
-      "We can metallize most engineering materials: tool steels, stainless steels, aluminum, copper, titanium, technical ceramics, as well as selected plastics after proper surface preparation.",
-    faq6q: "Do you offer quality certificates?",
+      "We vacuum-metallize and spray-paint primarily plastics (ABS, PC, PMMA, PA, PP, PE, PS, PET), glass, ceramics and metal components (such as steel and aluminum reflectors and housings) following tailored surface preparation.",
+    faq6q: "Do you provide quality control reports?",
     faq6a:
-      "Every order includes a quality control report with coating thickness measurements, adhesion and other parameters. For aerospace and medical industries, we offer additional documentation compliant with sector requirements.",
+      "Production orders include a quality control protocol covering coating thickness measurement, PN-EN ISO 2409 cross-cut adhesion testing, gloss and shade consistency checks, and chemical resistance verification. For B2B series we also prepare reference samples to individual specifications.",
+    faq7q:
+      "How do reflector regeneration and vacuum metallization work?",
+    faq7a:
+      "Professional regeneration of supplied reflectors covers chemical stripping of degraded aluminum and old primer, applying a heat-resistant Base Coat, thermal evaporation of 99.99% pure aluminum in high vacuum, and sealing with a protective layer. Restored reflectors regain ~90-92% light reflectance and 3-5 years of service life (5-7 business days). For atypical geometries or substrates we also offer spray metallization.",
 
     toastSuccess: "Thank you! We will respond within 24h",
     toastFormSuccess: "Thank you for your message! We will contact you soon.",
@@ -517,7 +525,7 @@ export const translations = {
       "Many engineers wonder how to achieve a perfect mirror finish on plastics without having to use harmful and obsolete electroplating methods. The answer is a process in which the part placed in a modern chamber is coated with a thin but extremely durable layer of metal. This advanced method not only protects the material from external factors but also gives it an exclusive appearance. It is vacuum metallization that is recognized as the most ecological alternative to traditional chrome plating.",
     bazaWiedzyWhyTitle: "Why choose our services?",
     bazaWiedzyWhyDesc:
-      "The founder and chief technologist of the company is an expert with many years of experience in the heat and surface treatment industry. It is with his name that our quality and precision are identified. By choosing our company, you decide on a partnership overseen by the vacuum metallization company Dariusz Staniak.",
+      "The quality and precision of STANIAX Sp. z o.o. (KRS 0001182026) grow out of 25+ years of technological practice established by our mentor Dariusz Staniak in Józefów (since 1993). By choosing our plant, you benefit from the continuity and craftsmanship associated for decades with the vacuum metallization company Dariusz Staniak.",
     bazaWiedzyWhyLink: "See our gallery of completed projects",
     bazaWiedzyLocTitle: "Location and technological facilities",
     bazaWiedzyLocDesc:
@@ -530,7 +538,7 @@ export const translations = {
       "In conclusion, metallization is more than just a technical industrial process - it is the art of giving objects a new, durable, and aesthetic life, to which we have dedicated our professional passions and competencies.",
     metaTitle: "STANIAX - Vacuum Metalizing & PVD Deposition",
     metaDesc:
-      "Staniax offers premium vacuum metalizing and PVD coating services for plastics, glass, and metals. Explore our completed projects!",
+      "Vacuum metallization (Al PVD), industrial plastic & glass painting, and headlight reflector regeneration in Poland. EU-wide B2B shipping, 5-10 business days.",
   },
 
   de: {
@@ -619,7 +627,7 @@ export const translations = {
     naszeRealizacje1: "UNSERE",
     naszeRealizacje2: "PROJEKTE",
     realizacjeDesc:
-      "Entdecken Sie Erfolgsgeschichten unserer Kunden aus der Automobil-, Luft- und Raumfahrt- und Industriebranche",
+      "Entdecken Sie realisierte Projekte unserer Kunden aus der Automobil-, Kosmetik-, Beleuchtungs- und Industriebranche",
     zobaczWiecej: "Mehr anzeigen",
     wszystkieProjekty: "Alle Projekte",
     przed: "VORHER",
@@ -660,13 +668,17 @@ export const translations = {
       "Die Standardlieferzeit beträgt 5-10 Werktage für Produktionsprojekte. Für Prototypen bieten wir einen Expressmodus von 2-3 Tagen. Die genaue Zeit hängt von der Projektkomplexität, Menge und gewählter Technologie ab.",
     faq4q: "Erhöht Metallisierung die Haltbarkeit von Elementen?",
     faq4a:
-      "Ja, Metallisierung erhöht die Haltbarkeit erheblich - metallische Beschichtungen verbessern die Abriebfestigkeit um 200-400%, schützen vor Korrosion, erhöhen die Oberflächenhärte und können die Lebensdauer um bis zu 300% verlängern.",
+      "Ja. Der 3-Schicht-Aufbau aus Grundlack (Base Coat), vakuumaufgedampftem Aluminium und gehärtetem Decklack (Top Coat UV oder 2K-PU) schützt Bauteile vor Abrieb, UV-Strahlung, Feuchtigkeit, Alkohol und Kosmetika und sichert eine hohe Gebrauchsdauer in Kosmetik, Beleuchtung und Automotive.",
     faq5q: "Welche Materialien können metallisiert werden?",
     faq5a:
-      "Wir können die meisten technischen Materialien metallisieren: Werkzeugstähle, Edelstähle, Aluminium, Kupfer, Titan, technische Keramik sowie ausgewählte Kunststoffe nach entsprechender Oberflächenvorbereitung.",
-    faq6q: "Bieten Sie Qualitätszertifikate an?",
+      "Wir metallisieren im Vakuum und lackieren vor allem Kunststoffe (ABS, PC, PMMA, PA, PP, PE, PS, PET), Glas, Keramik sowie Metallteile (u. a. Reflektoren und Gehäuse aus Stahl und Aluminium) nach abgestimmter Oberflächenvorbereitung.",
+    faq6q: "Bieten Sie Qualitätskontrollprotokolle an?",
     faq6a:
-      "Jeder Bestellung liegt ein Qualitätskontrollbericht mit Messungen der Schichtdicke, Haftung und anderen Parametern bei. Für die Luft- und Raumfahrt- sowie Medizinbranche bieten wir zusätzliche branchenkonforme Dokumentation.",
+      "Produktionsaufträgen legen wir ein Qualitätskontrollprotokoll mit Schichtdickenmessung, Gitterschnittprüfung nach PN-EN ISO 2409, Glanz- und Farbtonkontrolle sowie Beständigkeitsprüfung gegen Alkohol und Kosmetika bei. Für B2B-Serien erstellen wir zudem Musterteile nach Kundenspezifikation.",
+    faq7q:
+      "Wie funktionieren Reflektor-Regeneration und Vakuummetallisierung?",
+    faq7a:
+      "Die fachgerechte Regeneration angelieferter Reflektoren umfasst das chemische Entfernen der verbrannten Aluminium- und Grundlackschicht, das Auftragen eines hitzebeständigen Base Coats, das Aufdampfen von 99,99% Reinaluminium im Hochvakuum sowie eine Schutzversiegelung. Reflektoren erreichen wieder ca. 90-92% Lichtreflexion und 3-5 Jahre Lebensdauer (5-7 Werktage). Für Sonderformen bieten wir zudem Spritzmetallisierung.",
 
     toastSuccess: "Vielen Dank! Wir antworten innerhalb von 24h",
     toastFormSuccess:
@@ -776,7 +788,7 @@ export const translations = {
       "Viele Ingenieure fragen sich, wie sich ein perfekter Glanzeffekt auf Kunststoffen erzielen lässt, ohne auf schädliche und veraltete galvanische Methoden zurückgreifen zu müssen. Die Antwort ist ein Verfahren, bei dem das in einer modernen Kammer platzierte Detail mit einer dünnen, aber äußerst haltbaren Metallschicht überzogen wird. Diese fortschrittliche Methode schützt das Material nicht nur vor äußeren Einflüssen, sondern verleiht ihm auch ein exklusives Aussehen. Genau diese Vakuummetallisierung gilt als die umweltfreundlichste Alternative zur herkömmlichen Verchromung.",
     bazaWiedzyWhyTitle: "Warum sollten Sie unsere Dienstleistungen wählen?",
     bazaWiedzyWhyDesc:
-      "Der Gründer und Haupttechnologe des Unternehmens ist ein Experte mit langjähriger Erfahrung in der Wärme- und Oberflächenbehandlungsbranche. Genau mit seinem Namen werden unsere Qualität und Präzision identifiziert. Wenn Sie sich für unser Unternehmen entscheiden, wählen Sie eine Zusammenarbeit, die von der Vakuummetallisierungsfirma Dariusz Staniak betreut wird.",
+      "Qualität und Präzision der STANIAX Sp. z o.o. (KRS 0001182026) basieren auf über 25 Jahren technologischer Praxis unseres Mentors Dariusz Staniak in Józefów (seit 1993). Mit unserem Werk wählen Sie die Erfahrung und Kontinuität, für die die Vakuummetallisierungsfirma Dariusz Staniak seit Jahrzehnten bekannt ist.",
     bazaWiedzyWhyLink: "Siehe Galerie der Realisierungen",
     bazaWiedzyLocTitle: "Standort und technologische Ausstattung",
     bazaWiedzyLocDesc:
@@ -789,7 +801,7 @@ export const translations = {
       "Zusammenfassend lässt sich sagen, dass die Metallisierung mehr als nur ein technischer Industrieprozess ist - sie ist die Kunst, Gegenständen ein neues, langlebiges und ästhetisches Leben einzuhauchen, dem wir unsere beruflichen Leidenschaften und Kompetenzen gewidmet haben.",
     metaTitle: "STANIAX - Vakuummetallisierung & PVD Beschichtung",
     metaDesc:
-      "Staniax bietet erstklassige Vakuummetallisierung und PVD-Beschichtung für Kunststoffe, Glas und Metalle. Sehen Sie sich unsere Realisierungen an!",
+      "Vakuummetallisierung (Al-PVD), Kunststoff- & Glaslackierung sowie Scheinwerfer-Reflektor-Regeneration. EU-weiter B2B-Versand, Lieferzeit 5-10 Werktage.",
   },
 } as const;
 

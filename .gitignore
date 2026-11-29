@@ -22,3 +22,7 @@ yarn-error.log*
 wetransfer_staniax_2025-11-26_1843/
 .vercel
 .env*.local
+graphify-out/
+.claude/
+check_keywords.js
+search_phrases.cjs

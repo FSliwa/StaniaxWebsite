@@ -57,7 +57,7 @@ const HUB_COPY: Record<
     galleryTitle: 'Galeria realizacji i próbek PVD',
     galleryMeta: '115+ zdjęć z produkcji',
     libraryTitle: 'Biblioteka poradników technicznych',
-    libraryMeta: 'Lotnictwo · Beauty · Automotive',
+    libraryMeta: 'Przemysł · Beauty · Automotive',
     serviceClusterHeading: 'Specyfikacje materiałowe i porównania',
   },
   en: {
@@ -71,7 +71,7 @@ const HUB_COPY: Record<
     galleryTitle: 'PVD Production & Coating Gallery',
     galleryMeta: '115+ factory references',
     libraryTitle: 'Engineering Knowledge Library',
-    libraryMeta: 'Aerospace · Beauty · Automotive',
+    libraryMeta: 'Industry · Beauty · Automotive',
     serviceClusterHeading: 'Material Specifications & Comparisons',
   },
   de: {
@@ -85,7 +85,7 @@ const HUB_COPY: Record<
     galleryTitle: 'Galerie: PVD-Muster & Serienprojekte',
     galleryMeta: '115+ Produktionsbilder',
     libraryTitle: 'Technische Fachbibliothek',
-    libraryMeta: 'Luftfahrt · Kosmetik · Automotive',
+    libraryMeta: 'Industrie · Kosmetik · Automotive',
     serviceClusterHeading: 'Materialspezifikationen & Vergleiche',
   },
 }

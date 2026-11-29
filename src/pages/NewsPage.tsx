@@ -20,10 +20,7 @@ import { NEWS_IMAGES } from '@/lib/newsImages'
 const mapNewsItems = (lang: "pl" | "en" | "de") =>
   NEWS_ITEMS_BY_LANG[lang].map((item) => ({
     ...item,
-    image:
-      item.imageKey === "externalUnsplash"
-        ? item.externalImageUrl!
-        : NEWS_IMAGES[item.imageKey],
+    image: NEWS_IMAGES[item.imageKey],
   }));
 
 export const newsItemsPl = mapNewsItems("pl");

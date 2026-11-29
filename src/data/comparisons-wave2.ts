@@ -959,7 +959,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         {
           heading: 'Innen- und Außensanierung in einem Arbeitsgang',
           paragraphs: [
-            'Bei Laufleistungen ab 150.000 km sind meist sowohl die äußere Streuscheibe als auch der innere Projektorreflektor gealtert; im Werk Józefów setzen wir beide Komponenten abgestimmt instand.',
+            'Bei älteren Projektionsscheinwerfern sind meist sowohl die äußere Streuscheibe als auch der innere Projektorreflektor gealtert; im Werk Józefów setzen wir beide angelieferten Komponenten abgestimmt instand.',
           ],
         },
       ],

@@ -113,7 +113,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Obsługiwane materiały',
-          optionA: 'ABS, PC, PP (plazma), PA6, PMMA, PS, PET, szkło, ceramika, ZNAL',
+          optionA: 'ABS, PC, PP (aktywacja płomieniowa + primer), PA6, PMMA, PS, PET, szkło, ceramika, ZNAL',
           optionB: 'Praktycznie wyłącznie specjalne gatunki ABS i ABS/PC (galwanizowalne)',
         },
         {
@@ -147,7 +147,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Fizyka przyczepności: dlaczego galwanizacja nie chwyta polipropylenu ani szkła?',
           paragraphs: [
             'Klasyczna galwanizacja tworzyw sztucznych (potocznie galwanizacja plastiku) opiera się na chemicznym wytrawianiu fazy butadienowej w kopolimerze ABS w gorącej mieszaninie kwasu siarkowego i trójtlenku chromu. W tworzywie powstają mikrojamki kotwiczące warstwę chemicznie redukowanego niklu, na którym dopiero narasta miedź i chrom galwaniczny.',
-            'Polipropylen (PP), poliamid (PA), poliwęglan (PC) czy opakowania szklane nie zawierają faz podatnych na takie trawienie. W zakładzie STANIAX barierę adhezji rozwiązuje aktywacja plazmowa lub płomieniowa oraz dopasowany system bazowych lakierów primerowych przed załadunkiem do komory próżniowej.',
+            'Polipropylen (PP), poliamid (PA), poliwęglan (PC) czy opakowania szklane nie zawierają faz podatnych na takie trawienie. W zakładzie STANIAX barierę adhezji rozwiązuje aktywacja płomieniowa lub fizykochemiczna oraz dopasowany system bazowych lakierów primerowych przed załadunkiem do komory próżniowej.',
           ],
           bullets: [
             'Klasa adhezji 0 wg normy siatki nacięć ISO 2409 na ABS, PC i PP po primerze',
@@ -232,7 +232,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Compatible Substrates',
-          optionA: 'ABS, PC, plasma-treated PP, PA6, PMMA, PS, PET, glass, ceramics, ZnAl',
+          optionA: 'ABS, PC, flame-activated PP, PA6, PMMA, PS, PET, glass, ceramics, ZnAl',
           optionB: 'Essentially restricted to plating-grade ABS and ABS/PC blends',
         },
         {
@@ -266,7 +266,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Why Chemical Bath Electroplating Fails on Polypropylene, Polyamide, and Glass',
           paragraphs: [
             'Conventional plastic electroplating (electroplating plastic in acid baths) depends on dissolving butadiene rubber domains embedded within ABS polymer chains using hot chromic-sulfuric acid. Those microscopic cavities mechanically lock in electroless nickel before electrolytic copper and chrome layers grow.',
-            'Polymers like PP, PA6, polycarbonate, or soda-lime glass lack etchable rubber phases. At STANIAX, atmospheric plasma activation paired with custom adhesion primers creates covalent bonding across diverse industrial substrates inside a single clean workflow.',
+            'Polymers like PP, PA6, polycarbonate, or soda-lime glass lack etchable rubber phases. At STANIAX, flame / physicochemical activation paired with custom adhesion primers creates reliable bonding across diverse industrial substrates inside a single clean workflow.',
           ],
           bullets: [
             'Cross-hatch adhesion Class 0 per ISO 2409 validated across ABS, PC, and glass',
@@ -351,7 +351,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Geeignete Werkstoffe',
-          optionA: 'ABS, PC, PP (Plasmavorbehandlung), PA6, PMMA, PS, PET, Glas, Keramik',
+          optionA: 'ABS, PC, PP (Flammvorbehandlung + Primer), PA6, PMMA, PS, PET, Glas, Keramik',
           optionB: 'Nahezu ausschließlich spezielle Galvanik-Typen von ABS und ABS/PC',
         },
         {
@@ -385,7 +385,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Haftungsphysik auf PP, Polyamid, Polycarbonat und Glasflakons',
           paragraphs: [
             'Die klassische Kunststoffgalvanik beruht auf dem chemischen Herauslösen der Butadienphase aus ABS mittels Chromschwefelsäure, um mechanische Verankerungspunkte für chemisches Nickel zu schaffen. Nicht-ABS-Kunststoffe wie Polypropylen, Polyamid oder Glas besitzen diese Struktur nicht.',
-            'Im STANIAX-Werk in Józefów bei Warschau schließen wir diese Lücke durch Atmosphärendruck-Plasma, Flammvorbehandlung und angepasste Haftprimer - so erreichen wir auf sämtlichen Industriesubstraten Gitterschnittkennwert 0 nach ISO 2409.',
+            'Im STANIAX-Werk in Józefów bei Warschau schließen wir diese Lücke durch Flamm- und physikalisch-chemische Vorbehandlung sowie angepasste Haftprimer - so erreichen wir auf sämtlichen Industriesubstraten Gitterschnittkennwert 0 nach ISO 2409.',
           ],
           bullets: [
             'Keine Spannungsrisskorrosion an dünnwandigen Spritzgussteilen',
@@ -427,7 +427,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           q: 'Hält PVD auf Polypropylen und Polyamid dauerhaft?',
-          a: 'Ja, nach Plasmaaktivierung und speziellem Haftprimer erreicht der 3-Schicht-PVD-Aufbau die beste Haftungsnote Gt 0 nach ISO 2409.',
+          a: 'Ja, nach Flammaktivierung und speziellem Haftprimer erreicht der 3-Schicht-PVD-Aufbau die beste Haftungsnote Gt 0 nach ISO 2409.',
         },
         {
           q: 'Wie schnell liefert STANIAX Serienaufträge nach Deutschland?',

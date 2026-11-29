@@ -56,10 +56,16 @@ export function normalizeUrl(path: string): string {
   return `${SITE_ORIGIN}${clean.replace(/\/+$/, "")}`;
 }
 
-const AUTHOR_JOB_TITLES: Record<Lang, string> = {
-  pl: "Główny Technolog Metalizacji Próżniowej STANIAX",
-  en: "Chief Vacuum Metallization Technologist at STANIAX",
-  de: "Leitender Technologe für Vakuummetallisierung bei STANIAX",
+const AUTHOR_TEAM_NAMES: Record<Lang, string> = {
+  pl: "Zespół Technologiczny STANIAX",
+  en: "STANIAX Surface Engineering Team",
+  de: "STANIAX Technologieteam",
+};
+
+const ORG_DESCRIPTIONS: Record<Lang, string> = {
+  pl: "STANIAX Sp. z o.o. (PKD 25.51.Z) - przemysłowa metalizacja próżniowa PVD aluminium, lakierowanie tworzyw sztucznych, szkła i metali oraz regeneracja dostarczonych odbłyśników reflektorów. Kontynuacja ponad 25-letniej wiedzy i tradycji zakładu mentora Dariusza Staniaka w Józefowie (od 1993 r.).",
+  en: "STANIAX Sp. z o.o. (PKD 25.51.Z) - industrial PVD aluminum vacuum metallization, wet spray coating of plastics, glass, and metals, and restoration of supplied headlamp reflectors. Continuing 25+ years of Józefów plant expertise and heritage since 1993 (mentor Dariusz Staniak).",
+  de: "STANIAX Sp. z o.o. (PKD 25.51.Z) - industrielle PVD-Aluminium-Vakuummetallisierung, Nasslackierung von Kunststoffen, Glas und Metallen sowie Aufbereitung angelieferter Scheinwerferreflektoren. Fortführung der über 25-jährigen Werkstradition in Józefów seit 1993 (Mentor Dariusz Staniak).",
 };
 
 export function buildOrganizationAndLocalBusinessGraph(lang: Lang = "pl") {
@@ -75,11 +81,12 @@ export function buildOrganizationAndLocalBusinessGraph(lang: Lang = "pl") {
       },
     },
     {
-      "@type": ["Organization", "LocalBusiness", "AutoRepair"],
+      "@type": ["Organization", "LocalBusiness"],
       "@id": `${SITE_ORIGIN}/#organization`,
       name: "STANIAX Sp. z o.o.",
-      alternateName: "Zakład Metalizacji Próżniowej STANIAX - Dariusz Staniak",
+      alternateName: "Zakład Metalizacji Próżniowej STANIAX (tradycja od 1993 r. - Dariusz Staniak)",
       legalName: "STANIAX Spółka z ograniczoną odpowiedzialnością",
+      description: ORG_DESCRIPTIONS[lang] || ORG_DESCRIPTIONS.pl,
       taxID: "5253052509",
       vatID: "PL5253052509",
       identifier: [
@@ -92,12 +99,7 @@ export function buildOrganizationAndLocalBusinessGraph(lang: Lang = "pl") {
       image: `${SITE_ORIGIN}/staniax-logo.png`,
       telephone: "+48 882 488 844",
       email: "metalizacja@staniax.pl",
-      foundingDate: "1993",
-      founder: {
-        "@type": "Person",
-        name: "Dariusz Staniak",
-        jobTitle: AUTHOR_JOB_TITLES[lang] || AUTHOR_JOB_TITLES.pl,
-      },
+      foundingDate: "2025-07-04",
       priceRange: "150 PLN - 5000 PLN",
       currenciesAccepted: "PLN, EUR",
       address: {
@@ -256,9 +258,8 @@ export function buildJsonLdGraph(config: PageSeoConfig) {
         ? config.articleSchema.image
         : `${SITE_ORIGIN}${config.articleSchema.image}`,
       author: {
-        "@type": "Person",
-        name: "Dariusz Staniak",
-        jobTitle: AUTHOR_JOB_TITLES[config.lang] || AUTHOR_JOB_TITLES.pl,
+        "@type": "Organization",
+        name: AUTHOR_TEAM_NAMES[config.lang] || AUTHOR_TEAM_NAMES.pl,
         url: `${SITE_ORIGIN}/`,
       },
       publisher: {

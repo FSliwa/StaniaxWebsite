@@ -10,6 +10,7 @@ interface ArticleAuthorBoxProps {
 const AUTHOR_COPY: Record<
   Lang,
   {
+    authorName: string
     authorRole: string
     authorBio: string
     publishedLabel: string
@@ -17,23 +18,26 @@ const AUTHOR_COPY: Record<
   }
 > = {
   pl: {
-    authorRole: 'Główny Technolog Metalizacji Próżniowej PVD · STANIAX Sp. z o.o.',
+    authorName: 'Zespół Technologiczny STANIAX',
+    authorRole: 'Metalizacja Próżniowa PVD i Lakierowanie Przemysłowe · STANIAX Sp. z o.o.',
     authorBio:
-      'Ponad 25 lat praktyki w metalizacji próżniowej PVD i testach przyczepności ISO 2409.',
+      'Kontynuacja ponad 25-letniej praktyki zakładu w Józefowie (od 1993 r.) w metalizacji próżniowej aluminium i testach przyczepności PN-EN ISO 2409.',
     publishedLabel: 'Opublikowano',
     updatedLabel: 'Aktualizacja',
   },
   en: {
-    authorRole: 'Chief PVD Vacuum Metallization Technologist · STANIAX Sp. z o.o.',
+    authorName: 'STANIAX Surface Engineering Team',
+    authorRole: 'PVD Vacuum Metallization & Industrial Coating · STANIAX Sp. z o.o.',
     authorBio:
-      '25+ years of expertise in PVD aluminum vapor deposition and ISO 2409 adhesion testing.',
+      'Continuing 25+ years of Józefów plant heritage (since 1993) in PVD aluminum vapor deposition and PN-EN ISO 2409 adhesion testing.',
     publishedLabel: 'Published',
     updatedLabel: 'Updated',
   },
   de: {
-    authorRole: 'Leitender Technologe für PVD-Vakuummetallisierung · STANIAX Sp. z o.o.',
+    authorName: 'STANIAX Technologieteam',
+    authorRole: 'PVD-Vakuummetallisierung & Industrielackierung · STANIAX Sp. z o.o.',
     authorBio:
-      'Über 25 Jahre Praxiserfahrung in PVD-Aluminiumbedampfung und Haftprüfung ISO 2409.',
+      'Fortführung der über 25-jährigen Werkspraxis in Józefów (seit 1993) in PVD-Aluminiumbedampfung und Haftprüfung nach PN-EN ISO 2409.',
     publishedLabel: 'Veröffentlicht',
     updatedLabel: 'Aktualisiert',
   },
@@ -51,7 +55,7 @@ export function ArticleAuthorBox({ lang, datePublished, dateModified }: ArticleA
             <UserCheck weight="duotone" className="h-5 w-5" />
           </div>
           <div className="space-y-0.5">
-            <p className="text-sm font-bold text-foreground">Dariusz Staniak</p>
+            <p className="text-sm font-bold text-foreground">{copy.authorName}</p>
             <p className="text-xs font-semibold text-blue-700">{copy.authorRole}</p>
             <p className="text-xs text-muted-foreground leading-relaxed">{copy.authorBio}</p>
           </div>

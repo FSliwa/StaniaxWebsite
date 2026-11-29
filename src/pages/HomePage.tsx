@@ -81,10 +81,6 @@ import bridgeSectionVideo from "@/assets/whatsapp-video-2026-03-18.mp4";
 import serviceImg1 from "@/assets/482dc07a-e7ec-4a67-a180-35c9f97aa5e3.JPG";
 import serviceImg2 from "@/assets/4b131dc0-12bf-4aee-bca5-bee6a42b2e68.JPG";
 import serviceImg3 from "@/assets/688dc033-2f1e-4b6e-94e4-728b7278993a.JPG";
-import projectImgAutomotive from "@/assets/IMG_0990-2575648632.jpeg";
-import projectImgAerospace from "@/assets/airplane-04-1600x900.jpg";
-import projectImgIndustrial from "@/assets/roboty-fabryka-590199267.jpg";
-import projectImgPrototype from "@/assets/budowa-prototypow-maszyn-800914852.webp";
 import automotiveBefore from "@/assets/automotive-before.jpeg";
 import automotiveAfter from "@/assets/automotive-after.jpeg";
 import elementyPrzemyslowePrzed from "@/assets/elementy-przemyslowe-przed.jpeg";
@@ -227,17 +223,6 @@ type ServiceItem = {
   };
 };
 
-type ProjectItem = {
-  id: string;
-  title: string;
-  icon: ReactNode;
-  image: string;
-  description: string;
-  details: string;
-  category: string;
-  year: string;
-};
-
 type AboutTileConfig = {
   id: string;
   image: string;
@@ -261,7 +246,7 @@ const servicesData: ServiceItem[] = [
     tagline: "Perfekcyjne powłoki metaliczne",
     details: {
       features: [
-        "Napylanie aluminium, chromu, złota",
+        "Napylanie aluminium 99,99% + barwiony lakier Top Coat (chrom, złoto, miedź)",
         "Grubość powłoki 0.05-0.5 μm",
         "Wysoki połysk lustrzany",
         "Proces przyjazny środowisku",
@@ -395,8 +380,8 @@ const servicesData: ServiceItem[] = [
     tagline: "Maksymalna Refleksja",
     details: {
       features: [
-        "Współczynnik odbicia >95%",
-        "Powłoki aluminiowe i srebrne",
+        "Współczynnik odbicia ~90-92% VIS",
+        "Powłoki aluminiowe PVD + lakier ochronny",
         "Warstwa ochronna lakierem",
         "Precyzja geometryczna",
       ],
@@ -449,77 +434,6 @@ const servicesData: ServiceItem[] = [
         "Możliwość napraw lokalnych",
       ],
     },
-  },
-];
-
-const projectsData: ProjectItem[] = [
-  {
-    id: "cosmetics",
-    title: "Opakowania Kosmetyczne",
-    icon: <Gear className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image:
-      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1200&h=800&fit=crop&crop=center",
-    description:
-      "Metalizacja próżniowa opakowań i nakrętek dla branży kosmetycznej",
-    details:
-      "Nadanie efektu chromu, złota i lustrzanego połysku na elementach opakowań kosmetycznych. Trwałe i estetyczne wykończenie premium.",
-    category: "Kosmetyka",
-    year: "2024",
-  },
-  {
-    id: "packaging",
-    title: "Opakowania Dekoracyjne",
-    icon: <Shield className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image: projectImgAerospace,
-    description: "Lakierowanie i metalizacja elementów opakowań premium",
-    details:
-      "Metalizacja próżniowa i lakierowanie opakowań z tworzyw sztucznych - nakrętki, butelki, zamknięcia. Efekty lustrzane, matowe i kolorowe.",
-    category: "Opakowania",
-    year: "2024",
-  },
-  {
-    id: "decorations",
-    title: "Elementy Dekoracyjne",
-    icon: <Target className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image: projectImgAutomotive,
-    description: "Metalizacja i lakierowanie elementów wystroju wnętrz",
-    details:
-      "Efekty chromu, złota i srebra na detalach dekoracyjnych z tworzyw sztucznych. Realizacje dla branży wyposażenia wnętrz i oświetlenia.",
-    category: "Dekoracje",
-    year: "2024",
-  },
-  {
-    id: "automotive",
-    title: "Detale Motoryzacyjne",
-    icon: <Wrench className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image: projectImgIndustrial,
-    description: "Metalizacja elementów wykończeniowych pojazdów",
-    details:
-      "Elementy wykończeniowe, listwy, emblematy i komponenty wnętrz pojazdów z efektem metalu. Odporność na warunki eksploatacji.",
-    category: "Motoryzacja",
-    year: "2024",
-  },
-  {
-    id: "glass",
-    title: "Szkło i Ceramika",
-    icon: <Factory className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image: serviceImg2,
-    description: "Lakierowanie szkła i ceramiki dla efektów dekoracyjnych",
-    details:
-      "Lakierowanie butelek, flakonów i elementów ceramicznych. Efekty frosted, satynowe, kolorowe gradienty.",
-    category: "Szkło",
-    year: "2024",
-  },
-  {
-    id: "reflectors",
-    title: "Odbłyśniki i Reflektory",
-    icon: <Trophy className="w-16 h-16 mx-auto mb-2 opacity-90" />,
-    image: projectImgPrototype,
-    description: "Metalizacja próżniowa reflektorów i elementów odblaskowych",
-    details:
-      "Wysokiej jakości powłoki odblaskowe na reflektorach, kloszach lamp i elementach oświetleniowych.",
-    category: "Odbłyśniki",
-    year: "2024",
   },
 ];
 
@@ -590,77 +504,6 @@ const brandShowcaseData = [
   { name: "Ceramika", logo: "CERA" },
 ];
 
-// TECH SPECS DATA - Interactive Comparison Table
-type TechSpec = {
-  id: string;
-  method: string;
-  temperature: string;
-  thickness: string;
-  applications: string;
-  advantages: string[];
-  materials: string;
-};
-
-const techSpecsData: TechSpec[] = [
-  {
-    id: "metalizacja",
-    method: "Metalizacja Próżniowa",
-    temperature: "200-500°C",
-    thickness: "0.05-0.5 μm",
-    applications: "Nakrętki, opakowania, reflektory, elementy dekoracyjne",
-    advantages: [
-      "Efekt chromu i złota",
-      "Ekologiczny proces",
-      "Lustrzany połysk",
-      "Wysoka powtarzalność",
-    ],
-    materials: "Al, Cr, Au, Ag",
-  },
-  {
-    id: "lakierowanie-tworzyw",
-    method: "Lakierowanie Tworzyw",
-    temperature: "20-80°C",
-    thickness: "20-100 μm",
-    applications:
-      "Opakowania kosmetyczne, elementy dekoracyjne, detale motoryzacyjne",
-    advantages: [
-      "Szeroka paleta kolorów",
-      "Efekty specjalne",
-      "Odporność na zarysowania",
-      "Trwałość wykończenia",
-    ],
-    materials: "Lakiery UV, wodne, rozpuszczalnikowe",
-  },
-  {
-    id: "lakierowanie-szkla",
-    method: "Lakierowanie Szkła",
-    temperature: "150-200°C",
-    thickness: "10-50 μm",
-    applications: "Butelki, flakony, elementy ceramiczne, szkło dekoracyjne",
-    advantages: [
-      "Efekty frosted i satynowe",
-      "Gradienty kolorystyczne",
-      "Odporność na zmywanie",
-      "Zgodność z normami kosmetycznymi",
-    ],
-    materials: "Lakiery organiczne, nieorganiczne",
-  },
-  {
-    id: "odblyśniki",
-    method: "Odbłyśniki w Metalizacji",
-    temperature: "200-400°C",
-    thickness: "0.1-1 μm",
-    applications: "Reflektory, klosze lamp, elementy oświetleniowe",
-    advantages: [
-      "Współczynnik odbicia >95%",
-      "Wysoka trwałość",
-      "Odporność termiczna",
-      "Precyzja geometryczna",
-    ],
-    materials: "Al, Ag + warstwa ochronna",
-  },
-];
-
 const aboutTilesData: AboutTileConfig[] = [
   {
     id: "tile-lab",
@@ -706,14 +549,6 @@ type FAQItem = {
 
 const faqData: FAQItem[] = [
   {
-    id: "faq-seo-1",
-    question:
-      "Na czym dokładnie polega regeneracja odbłyśników i proces metalizacji?",
-    answer:
-      "Profesjonalna regeneracja odbłyśników to złożony proces regeneracji, który w pierwszej fazie polega na całkowitym usunięciu zniszczonej powłoki aluminium wraz z podkładem. Następnie na detal aplikuje się warstwę termoodpornego podkładu. Właściwy proces metalizacji próżniowej odbywa się w specjalnej komorze próżniowej, gdzie detal w trakcie metalizacji próżniowej jest pokrywany cienka warstwą aluminium wysokiej czystości. Następnie w określony sposób nałożenie zabezpieczającego lakieru tworzy trwałą powłokę ochronną. Tak uzyskane powłoki gwarantują idealne odbicie światła. Alternatywny proces metalizacji natryskowej znajduje zastosowanie przy innych materiałach.",
-    category: "technology",
-  },
-  {
     id: "faq-1",
     question: "Jak przygotować projekt do metalizacji?",
     answer:
@@ -738,22 +573,30 @@ const faqData: FAQItem[] = [
     id: "faq-4",
     question: "Czy metalizacja zwiększa trwałość elementów?",
     answer:
-      "Tak, metalizacja znacząco zwiększa trwałość - powłoki metaliczne podnoszą odporność na ścieranie o 200-400%, zabezpieczają przed korozją, zwiększają twardość powierzchni i mogą przedłużyć żywotność elementów nawet o 300%.",
+      "Tak. Układ 3-warstwowy z lakierem podkładowym (Base Coat), próżniową warstwą aluminium i utwardzanym lakierem nawierzchniowym (Top Coat UV lub 2K PU) chroni detale przed ścieraniem, promieniowaniem UV, wilgocią, alkoholem i kosmetykami, zapewniając trwałość użytkową w branży beauty, oświetleniowej i automotive.",
     category: "technology",
   },
   {
     id: "faq-5",
     question: "Jakie materiały mogą być metalizowane?",
     answer:
-      "Metalizować możemy większość materiałów inżynieryjnych: stale narzędziowe, stale nierdzewne, aluminium, miedź, tytan, ceramikę techniczną, a także wybrane tworzywa sztuczne po odpowiednim przygotowaniu powierzchni.",
+      "Metalizujemy próżniowo i lakierujemy przede wszystkim tworzywa sztuczne (ABS, PC, PMMA, PA, PP, PE, PS, PET), szkło, ceramikę oraz elementy metalowe (m.in. stalowe i aluminiowe odbłyśniki oraz korpusy) po dobranym przygotowaniu powierzchni.",
     category: "process",
   },
   {
     id: "faq-6",
-    question: "Czy oferujecie certyfikaty jakości?",
+    question: "Czy oferujecie protokoły kontroli jakości?",
     answer:
-      "Do każdego zamówienia dołączamy protokół kontroli jakości z pomiarami grubości powłoki, adhezji i innych parametrów. Dla branży lotniczej i medycznej oferujemy dodatkową dokumentację zgodną z wymaganiami sektorowymi.",
+      "Do zamówień produkcyjnych dołączamy protokół kontroli jakości obejmujący pomiar grubości powłoki, test przyczepności metodą siatki nacięć PN-EN ISO 2409, ocenę połysku, powtarzalności odcienia oraz odporności na alkohol i kosmetyki. Przed serią B2B wykonujemy także próbki wzorcowe pod indywidualną specyfikację.",
     category: "business",
+  },
+  {
+    id: "faq-seo-1",
+    question:
+      "Na czym dokładnie polega regeneracja odbłyśników i proces metalizacji?",
+    answer:
+      "Profesjonalna regeneracja dostarczonych odbłyśników obejmuje chemiczne usunięcie zniszczonej powłoki aluminium wraz z podkładem, aplikację termoodpornego lakieru podkładowego (Base Coat), naparowanie w wysokiej próżni czystego aluminium 99,99% oraz zabezpieczenie powłoką ochronną. Odbłyśnik odzyskuje współczynnik odbicia światła ok. 90-92% i trwałość 3-5 lat (realizacja 5-7 dni rob.). Dla nietypowych podłoży stosujemy również metalizację natryskową.",
+    category: "technology",
   },
 ];
 
@@ -1699,7 +1542,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       <h3 className="text-2xl font-black text-white mb-4 tracking-tight">
                         {t(lang, "bazaWiedzyLocTitle")}
                       </h3>
-                      <p className="text-blue-100 mb-6">
+                      <p className="text-white mb-6">
                         {renderTextWithBold(
                           "bazaWiedzyLocDesc",
                           {
@@ -1719,7 +1562,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                             ? "/de/news"
                             : "/news"
                       }
-                      className="inline-flex items-center text-white/90 font-semibold hover:text-white transition-colors mt-auto"
+                      className="inline-flex items-center text-white font-semibold hover:text-blue-100 transition-colors mt-auto"
                     >
                       {t(lang, "bazaWiedzyLocLink")}{" "}
                       <ArrowRight className="ml-2 w-4 h-4" weight="bold" />
@@ -1826,16 +1669,16 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                             : "/news/partnerstwo-z-wiodacym-producentem-lotniczym",
                       tag:
                         lang === "en"
-                          ? "Aerospace & Industry"
+                          ? "Materials & Industry"
                           : lang === "de"
-                            ? "Luftfahrt & Industrie"
-                            : "Lotnictwo i Przemysł",
+                            ? "Werkstoffe & Industrie"
+                            : "Materiały i Przemysł",
                       title:
                         lang === "en"
-                          ? "Technical PVD Coatings for Aerospace & High-Reliability Components"
+                          ? "How Vacuum Metallization Affects Material Performance & Aesthetics"
                           : lang === "de"
-                            ? "Technische PVD-Beschichtungen für Luftfahrt & Hochleistungsbauteile"
-                            : "Powłoki techniczne PVD dla przemysłu lotniczego i precyzyjnego",
+                            ? "Wie Vakuummetallisierung Leistung und Optik von Werkstoffen verändert"
+                            : "Jak metalizacja próżniowa wpływa na właściwości i trwałość materiałów",
                     },
                   ].map((art) => (
                     <Link
@@ -2412,7 +2255,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                 <p className="text-xs uppercase tracking-[0.5em] text-gray-500 mb-6 font-semibold">
                   {t(lang, "studiaPrzypadkow")}
                 </p>
-                <h2 className="text-7xl lg:text-8xl xl:text-9xl font-black uppercase mb-8 tracking-tighter leading-none text-blue-400">
+                <h2 className="text-7xl lg:text-8xl xl:text-9xl font-black uppercase mb-8 tracking-tighter leading-none text-blue-600">
                   {t(lang, "naszeRealizacje1")}
                   <br />
                   {t(lang, "naszeRealizacje2")}
@@ -2622,7 +2465,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                 </p>
 
                 <div className="mb-12 text-center">
-                  <h2 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase leading-[0.85] tracking-tighter mb-6 text-blue-400">
+                  <h2 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase leading-[0.85] tracking-tighter mb-6 text-blue-600">
                     {t(lang, "faqTitle")}
                   </h2>
                   <p className="text-lg text-gray-600 font-normal max-w-xl mx-auto leading-relaxed">
@@ -2768,7 +2611,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                 </p>
 
                 <div className="mb-12 text-center">
-                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase leading-tight tracking-tighter mb-6 text-blue-400">
+                  <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase leading-tight tracking-tighter mb-6 text-blue-600">
                     {t(lang, "wypelnijFormularz")}
                   </h2>
                 </div>
@@ -3003,7 +2846,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                   <p className="text-xs uppercase tracking-[0.5em] text-gray-500 mb-4 font-semibold">
                     {t(lang, "kontaktHeader")}
                   </p>
-                  <h2 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase leading-[0.85] tracking-tighter mb-6 text-blue-400">
+                  <h2 className="text-5xl sm:text-6xl lg:text-7xl font-black uppercase leading-[0.85] tracking-tighter mb-6 text-blue-600">
                     {t(lang, "skontaktujSie")}
                     <br />
                     {t(lang, "zNami")}

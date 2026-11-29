@@ -114,9 +114,9 @@ const MATERIAL_SPECS: MaterialSpec[] = [
     id: 'sls3d',
     code: 'Prototypy i Druk 3D',
     stack: {
-      pl: 'Uszczelnianie porowatości podkładem wypełniającym + warstwa wygładzająca + PVD aluminium',
-      en: 'Pore-sealing filler primer + smoothing basecoat + vacuum aluminum PVD',
-      de: 'Porenversiegelung per Füllprimer + Glättschicht + Vakuum-Aluminium-PVD',
+      pl: 'Wyrównanie podkładem + metalizacja PVD aluminium (po indywidualnej próbie technologicznej)',
+      en: 'Primer smoothing + vacuum aluminum PVD (after individual technological trial)',
+      de: 'Füllprimer-Glättung + Vakuum-Aluminium-PVD (nach individueller Bemusterung)',
     },
   },
 ]
@@ -299,7 +299,14 @@ export function B2bChamberCalculator({ lang }: { lang: Lang }) {
                     {c.cyclesLabel}
                   </span>
                   <span className="block text-3xl sm:text-4xl font-black font-mono text-white mt-1">
-                    {cycles} {cycles === 1 ? 'cykl' : lang === 'pl' ? 'cykle/wsady' : 'cycles'}
+                    {cycles} {cycles === 1 ? (lang === 'pl' ? 'cykl' : lang === 'de' ? 'Zyklus' : 'cycle') : lang === 'pl' ? 'cykle/wsady' : lang === 'de' ? 'Zyklen' : 'cycles'}
+                  </span>
+                  <span className="block text-xs text-slate-400 mt-1">
+                    {lang === 'pl'
+                      ? 'Wartość orientacyjna - ostateczna pojemność wsadu zależy od geometrii detalu i zawieszki.'
+                      : lang === 'de'
+                        ? 'Richtwert - die tatsächliche Chargenkapazität hängt von Bauteilgeometrie und Aufnahme ab.'
+                        : 'Indicative estimate - final batch capacity depends on part geometry and fixture layout.'}
                   </span>
                 </div>
 

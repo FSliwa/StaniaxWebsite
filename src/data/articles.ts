@@ -47,9 +47,9 @@ export const AVIATION_ARTICLE = {
     ],
     metaTitle: "Jak metalizacja wpływa na wydajność materiałów? | STANIAX",
     metaDesc:
-      "Odkryj, jak zaawansowana metalizacja próżniowa, lakierowanie tworzyw i procesy PVD wpływają na wytrzymałość i estetykę materiałów w lotnictwie.",
+      "Odkryj, jak zaawansowana metalizacja próżniowa, lakierowanie tworzyw i procesy PVD wpływają na wytrzymałość, refleksyjność i estetykę materiałów przemysłowych.",
     metaOgDesc:
-      "Odkryj, jak zaawansowana metalizacja próżniowa i powłoki ochronne PVD zwiększają wydajność materiałów w branży lotniczej.",
+      "Odkryj, jak zaawansowana metalizacja próżniowa i powłoki ochronne PVD zwiększają estetykę i odporność materiałów w przemyśle.",
 
     introTitle: "",
     tableTitle: "",
@@ -325,9 +325,9 @@ export const AVIATION_ARTICLE = {
       ],
     ],
         metaTitle: "Metallisierung & Materialleistung | STANIAX",
-    metaDesc: 'Erfahren Sie, wie Vakuummetallisierung, Kunststofflackierung und PVD-Schutzschichten die Festigkeit und Optik industrieller Bauteile im Werk steigern.',
+    metaDesc: 'Erfahren Sie, wie Vakuummetallisierung, Kunststofflackierung und PVD-Schutzschichten die Beständigkeit und Optik industrieller Bauteile im Werk steigern.',
     metaOgDesc:
-      "Erfahren Sie, wie fortschrittliche Vakuummetallisierung und PVD-Schutzschichten die Materialleistung in der Luftfahrtindustrie steigern.",
+      "Erfahren Sie, wie fortschrittliche Vakuummetallisierung und PVD-Schutzschichten die Materialleistung in der Industrie steigern.",
 
     introTitle: "",
     tableTitle: "",

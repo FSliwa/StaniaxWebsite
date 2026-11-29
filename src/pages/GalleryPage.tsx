@@ -616,7 +616,7 @@ const rawGalleryItems = [
   },
   {
     src: gallery99,
-    alt: "Srebrna powłoka ekranująca EMI/RFI we wnętrzu obudowy pomiarowej",
+    alt: "Srebrna powłoka aluminiowa PVD na obudowie pomiarowej",
     category: "Chrom",
   },
   {

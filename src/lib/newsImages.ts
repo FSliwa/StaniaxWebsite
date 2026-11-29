@@ -14,7 +14,7 @@ import vacuumPartImage from '@/assets/vacuum-metalization.jpg'
  *  - scripts/prerender.js (NEWS_IMAGE_PREFIXES)
  *  - scripts/docx-to-article.mjs (VALID_IMAGES)
  */
-export const NEWS_IMAGES: Record<Exclude<NewsImageKey, 'externalUnsplash'>, string> = {
+export const NEWS_IMAGES: Record<NewsImageKey, string> = {
   vacuumChamber: vacuumMetalizationChamber,
   newsAviation: newsAviationImage,
   colorfulPackaging: colorfulPackagingImage,

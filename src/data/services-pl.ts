@@ -154,12 +154,12 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           "Cena netto za metalizację próżniową pojedynczego zdemontowanego odbłyśnika",
       },
       {
-        prefix: ">",
-        value: 95,
+        prefix: "~",
+        value: 92,
         suffix: "%",
         label: "Odbicie światła powłoki Al",
         detail:
-          "Współczynnik refleksji zwierciadlanej napylonego aluminium w próżni PVD",
+          "Współczynnik refleksji zwierciadlanej napylonego aluminium w próżni PVD (~90-92% VIS)",
       },
       {
         value: 5,
@@ -181,7 +181,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Aplikacja termoutwardzalnego lakieru podkładowego (Base Coat) odpornego na temperatury pracy żarników ksenonowych do 220°C.",
         "Metalizacja próżniowa PVD czystym aluminium 99,99% w komorze wysokiej próżni (10⁻⁴ mbar) dająca efekt lustra optycznego.",
         "Zabezpieczenie powierzchni przemysłową powłoką ochronną (Top Coat UV) chroniącą przed utlenianiem, temperaturą i wilgocią.",
-        "Wieloetapowe polerowanie reflektorów i kloszy poliwęglanowych (PC) wraz z aplikacją trwałego lakieru lub powłoki kwarcowej UV.",
+        "Wieloetapowe polerowanie reflektorów i kloszy poliwęglanowych (PC) wraz z aplikacją trwałego lakieru ochronnego UV.",
         "Metalizacja natryskowa i lakierowanie dekoracyjne ramek wewnętrznych oraz maskownic reflektorów dostarczonych po demontażu warsztatowym.",
         "Regeneracja i metalizacja odbłyśników do aut zabytkowych (klasyków, youngtimerów), motocykli, ciągników siodłowych i maszyn rolniczych.",
       ],
@@ -253,7 +253,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           },
           {
             h3: "Reflektory do samochodów zabytkowych, klasyków i motocykli",
-            body: "W pojazdach zabytkowych (Mercedes W123/W124/SL, BMW E24/E30/E34, Porsche 911, klasyki amerykańskie i polskie FSO/FSM) oryginalne stalowe lub mosiężne odbłyśniki ze szkłem ryflowanym są często niedostępne w sprzedaży. Przeprowadzamy odrdzewianie, miedziowanie lub wypełnianie wżerów korozyjnych wielowarstwowym podkładem epoksydowo-akrylowym, a następnie metalizację próżniową przywracającą fabryczny blask bez utraty oryginalnych sygnatur na szkle.",
+            body: "W pojazdach zabytkowych (Mercedes W123/W124/SL, BMW E24/E30/E34, Porsche 911, klasyki amerykańskie i polskie FSO/FSM) oryginalne stalowe lub mosiężne odbłyśniki ze szkłem ryflowanym są często niedostępne w sprzedaży. Przeprowadzamy odrdzewianie i wypełnianie wżerów korozyjnych wielowarstwowym podkładem epoksydowo-akrylowym, a następnie metalizację próżniową przywracającą fabryczny blask bez utraty oryginalnych sygnatur na szkle.",
           },
         ],
       },
@@ -279,8 +279,8 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       steps: [
         {
           num: "01",
-          title: "Demontaż i chemiczne odlakierowanie",
-          desc: "Bezpiecznie zmywamy starą, przepaloną warstwę aluminium oraz zdegradowany lakier podkładowy w kąpieli chemicznej i myjce ultradźwiękowej bez szlifowania deformującego ogniskową zwierciadła.",
+          title: "Przyjęcie i chemiczne odlakierowanie",
+          desc: "Bezpiecznie zmywamy starą, przepaloną warstwę aluminium oraz zdegradowany lakier podkładowy w kąpieli chemicznej bez szlifowania deformującego ogniskową zwierciadła.",
           param: "Ra < 0,02 µm zachowania geometrii",
         },
         {
@@ -319,11 +319,11 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       ],
       row2: [
         "Polerowanie kloszy PC + lakier UV",
-        "Naprawa wypalonych gniazd żarówek",
+        "Regeneracja odbłyśników motocyklowych i klasyków",
         "Metalizacja natryskowa wybranych serii detali",
         "Metalizacja ramek i dekorów wnętrza lampy",
-        "Czyszczenie soczewek projekcyjnych",
-        "Spawanie uchwytów reflektorów PP / ABS",
+        "Czyszczenie dostarczonych soczewek projekcyjnych",
+        "Lakierowanie ochronne UV dostarczonych kloszy PC",
         "Regeneracja odbłyśników przeciwmgielnych",
         "Szperacze przemysłowe i reflektory robocze",
       ],
@@ -357,7 +357,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "BI-XENON / SOCZEWKI",
           h3: "Seria odbłyśników soczewkowych Hella i Valeo po napyleniu Al 99,99%",
           desc: "Kompleksowa regeneracja wypalonych czasz magnezowych i kompozytowych BMC z odtworzeniem >92% refleksji zwierciadlanej w górnej strefie nad żarnikiem.",
-          param: "Wzrost natężenia światła: +260% (pomiar luksomierzem)",
+          param: "Odtworzenie lustra Al 99,99% (~90-92% VIS) bez skaz optycznych",
           imageKey: "reflectors1",
           alt: "Zregenerowane odbłyśniki soczewkowe Bi-Xenon po metalizacji próżniowej w STANIAX",
         },
@@ -373,7 +373,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KLASYKI I MOTORYZACJA PREMIUM",
           h3: "Renowacja stalowych odbłyśników i detali chromowanych klasyka",
           desc: "Usunięcie wżerów korozyjnych, wypełnienie podkładem epoksydowym i próżniowe napylenie aluminium przywracające fabryczny wygląd reflektora sprzed 40 lat.",
-          param: "Test komory solnej i szoku termicznego: wynik pozytywny",
+          param: "Test przyczepności siatką nacięć PN-EN ISO 2409: klasa 0",
           imageKey: "automotiveAfter",
           alt: "Odnowiony odbłyśnik i detal motoryzacyjny po procesie metalizacji próżniowej",
         },
@@ -406,7 +406,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Na jak długo wystarcza zregenerowany odbłyśnik i polerowany klosz?",
-          a: "Trwałość odbłyśnika po metalizacji próżniowej z podkładem wysokotemperaturowym odpowiada żywotności fabrycznie nowej części (zwykle 5-8 lat lub 150 000 km przebiegu, pod warunkiem stosowania markowych żarówek/żarników o standardowej mocy 35W/55W). Klosz zabezpieczony twardym lakierem UV zachowuje przejrzystość przez wiele lat eksploatacji.",
+          a: "Trwałość odbłyśnika po metalizacji próżniowej z podkładem wysokotemperaturowym wynosi zwykle 3-5 lat (pod warunkiem stosowania markowych żarówek/żarników o standardowej mocy 35W/55W i szczelnej obudowy lampy). Klosz zabezpieczony twardym lakierem UV zachowuje przejrzystość przez wiele lat eksploatacji.",
         },
       ],
     },
@@ -416,7 +416,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Opisz model samochodu, typ reflektorów (H7, Xenon, Bi-Xenon, LED, klasyk) oraz wskaż, liczbę i rodzaj wymontowanych odbłyśników lub kloszy do regeneracji. Odpowiadamy w ciągu 24 godzin w dni robocze.",
       projectTypes: [
         "Metalizacja samych odbłyśników (wysyłkowo / osobiście)",
-        "Kompleksowa regeneracja reflektorów (odbłyśniki + klosze + klejenie)",
+        "Metalizacja próżniowa odbłyśników + polerowanie i lakier UV kloszy (części dostarczone)",
         "Polerowanie reflektorów i zabezpieczenie powłoką UV",
         "Renowacja reflektorów do auta zabytkowego / motocykla",
         "Stała współpraca B2B (warsztat / serwis oświetlenia)",
@@ -458,10 +458,10 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       "Przemysłowe napylanie próżniowe PVD aluminium (99,99% Al) nadające lustrzany efekt chromu, złota, miedzi i powłok technicznych EMI/RFI.",
     metaTitle: "Metalizacja Próżniowa PVD - Usługi Przemysłowe | STANIAX",
     metaDesc:
-      "Usługowa metalizacja próżniowa PVD w STANIAX (Józefów k. Warszawy). Powłoki lustrzane Al 99,99%, chrom, złoto, inox dla przemysłu, oświetlenia i opakowań.",
+      "Usługowa metalizacja próżniowa PVD Al 99,99% (chrom, złoto, miedź, inox). Obsługa wysyłkowa B2B całej Polski i UE, termin 5-10 dni rob. Wyceń w 24h!",
     breadcrumbLabel: "Metalizacja próżniowa PVD",
     heroBadge:
-      "Technologia PVD rozwijana od 1993 r. (Dariusz Staniak · STANIAX Sp. z o.o.)",
+      "Kontynuacja tradycji PVD od 1993 r. (mentor Dariusz Staniak · STANIAX Sp. z o.o.)",
     h1: "Metalizacja próżniowa PVD - przemysłowe napylanie powłok metalicznych",
     lead: "Metalizacja próżniowa (Physical Vapor Deposition - PVD) to zaawansowany proces fizycznego osadzania nanometrycznej warstwy metalu w wysokiej próżni. W zakładzie produkcyjnym STANIAX w Józefowie pod Warszawą wykonujemy usługowe metalizowanie próżniowe detali z tworzyw sztucznych, metali, szkła i ceramiki, uzyskując idealnie gładki efekt lustrzanego chromu, złota, miedzi oraz powłoki techniczne o wysokiej refleksyjności świetlnej.",
     ctaPrimaryLabel: "Wyceń metalizację próżniową →",
@@ -488,9 +488,9 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         value: 1993,
         suffix: " r.",
-        label: "Ciągłość technologii PVD",
+        label: "Tradycja zakładu PVD",
         detail:
-          "Ponad 30 lat doświadczenia zespołu Dariusza Staniaka w metalizacji próżniowej na Mazowszu",
+          "Kontynuacja ponad 25-letniej praktyki mentora Dariusza Staniaka w metalizacji próżniowej w Józefowie",
       },
     ],
     scopeSection: {
@@ -535,7 +535,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             "Grubość układu lakierniczego (Base + Top)",
             "15 - 35 µm (zależnie od podłoża i przeznaczenia)",
             "Wygładzenie mikronierówności wtrysku (Ra < 0,02 µm) oraz odporność na ścieranie i UV",
-            "Pomiar grubościomierzem ultradźwiękowym / indukcyjnym",
+            "Pomiar grubości warstwy lakierniczej (DFT)",
           ],
           [
             "Przyczepność powłoki wielowarstwowej",
@@ -575,7 +575,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: "Zastosowania przemysłowe metalizacji próżniowej - od optyki po opakowania",
         paragraphs: [
-          "Dzięki połączeniu doświadczenia założycielskiego Dariusza Staniaka (działającego w branży metalizacji próżniowej w Józefowie od 1993 roku) z nowoczesnym parkiem komorowym STANIAX Sp. z o.o., obsługujemy cztery główne sektory przemysłowe.",
+          "Dzięki kontynuacji ponad 25-letniej praktyki naszego mentora Dariusza Staniaka (rozwijanej w Józefowie od 1993 roku) oraz zapleczu komorowemu STANIAX Sp. z o.o., obsługujemy cztery główne sektory przemysłowe.",
         ],
         subSections: [
           {
@@ -602,7 +602,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           title:
             "Tworzywo sztuczne (ABS, PC, PMMA, PP, PA), metal, szkło lub ceramika",
           description:
-            "Detal po procesie odtłuszczania chemicznego, aktywacji powierzchni (płomieniowej/plazmowej dla poliolefin PP/PE) oraz zdmuchiwania zjonizowanym powietrzem antystatycznym.",
+            "Detal po procesie odtłuszczania chemicznego, aktywacji powierzchni (płomieniowej / fizykochemicznej dla poliolefin PP/PE) oraz zdmuchiwania zjonizowanym powietrzem antystatycznym.",
           specs: [
             {
               label: "Kompatybilne materiały",
@@ -923,7 +923,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       highlights: [
         "Chromowanie próżniowe wyprasek wtryskowych z ABS, SAN, PS, PC, mieszanek PC/ABS, PMMA (akrylu), PA (poliamidu z włóknem szklanym) oraz PET.",
         "Metalizacja trudnosklejalnych tworzyw niskoenergetycznych PP (polipropylenu) i PE po aktywacji płomieniowej oraz gruntowaniu promotorami adhezji (CPO).",
-        "Złocenie, miedziowanie i patynowanie tworzyw sztucznych poprzez precyzyjne dozowanie barwników kompleksowych w lakierze nawierzchniowym.",
+        "Efekty złota, miedzi i patyny na tworzywach sztucznych poprzez precyzyjne dozowanie barwników kompleksowych w lakierze nawierzchniowym na warstwie aluminium PVD.",
         "Efekty specjalne: satyna (szczotkowane aluminium / matowy nikiel), przydymiony czarny chrom (Dark Chrome) oraz powłoki półprzepuszczalne pod podświetlenie LED.",
         "Metalizacja wydruków 3D (SLA, DLP, SLS, MJF) i modeli odlewanych z żywic poliuretanowych po szpachlowaniu i wygładzaniu podkładowym.",
         "Odporność na kosmetyki, alkohole etylowe, pot dłoni, detergenty i promieniowanie UV potwierdzana testami na życzenie klienta.",
@@ -953,7 +953,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           [
             "PP (Polipropylen) i PE",
             "Niska energia powierzchniowa (<30 mN/m), tworzywo niepolarne",
-            "Aktywacja płomieniowa/plazmowa + promotor adhezji CPO + elastyczny Base Coat",
+            "Aktywacja płomieniowa / fizykochemiczna + promotor adhezji CPO + elastyczny Base Coat",
             "Nakrętki perfum i słoiczków kosmetycznych, zamknięcia butelek, znicze",
           ],
           [
@@ -1138,7 +1138,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Metalizacja wydruków 3D SLA / SLS",
         "Złocenie próżniowe tworzyw sztucznych",
         "Czarny chrom i satyna na plastiku",
-        "Powłoki pod podświetlenie laserowe (Laser Etching)",
+        "Lakierowanie półtransparentne pod podświetlenie LED",
       ],
       b2bCards: [
         {
@@ -1211,7 +1211,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Czy wykonujecie metalizację wydruków 3D (żywic SLA, SLS, FDM)?",
-          a: "Tak, metalizujemy prototypy, modele wystawowe i statuetki z druku 3D. Najlepszy efekt lustra bezpośrednio po lakierowaniu podkładowym dają wydruki żywiczne SLA/DLP/PolyJet. Wydruki proszkowe SLS/MJF oraz filamentowe FDM wymagają wcześniejszego wygładzenia (szpachlowania natryskowego i szlifowania), aby ukryć warstwy druku przed nałożeniem lustrzanego chromu.",
+          a: "Tak, po wcześniejszej próbie technologicznej metalizujemy prototypy, modele wystawowe i statuetki z druku 3D. Najlepszy efekt lustra bezpośrednio po lakierowaniu podkładowym dają gładkie wydruki żywiczne SLA/DLP/PolyJet. Porowate wydruki proszkowe SLS oraz filamentowe FDM wymagają wcześniejszego wygładzenia i weryfikacji odgazowania przed nałożeniem powłoki PVD.",
         },
         {
           q: "Dlaczego na wtryskowni nie wolno używać silikonowych rozdzielaczy do form?",
@@ -1318,7 +1318,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Wykończenia Piano Black (wysoki połysk >90 GU) stosowane w konsolach automotive, frontach audio/RTV i ekskluzywnych opakowaniach.",
         "Powłoki elastyczne Soft-Touch (efekt aksamitnej, gumowanej skóry w dotyku) odporne na hydrolizę i ścieranie dla uchwytów, elektroniki użytkowej i kosmetyków.",
         "Lakiery strukturalne (drobna i gruba struktura) maskujące wady wtryskowe, rysy form i zapadnięcia skurczowe na dużych obudowach technicznych.",
-        "Lakierowanie pod podświetlenie i grawerowanie laserowe (Day & Night Design / Laser Etching) dla przycisków samochodowych i paneli sterowniczych.",
+        "Lakierowanie wielowarstwowe oraz wykończenia półtransparentne pod podświetlenie LED dla paneli sterowniczych i detali dekoracyjnych.",
         "Własne systemy maskowania (szablony, zatyczki silikonowe, taśmy precyzyjne) pozwalające lakierować wybrane strefy detalu z zachowaniem czystych pól stykowych.",
       ],
       table: {
@@ -2137,7 +2137,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Malowanie na mokro metodą natryskową jest niezastąpione wszędzie tam, gdzie malowanie proszkowe nie może zostać zastosowane ze względu na temperaturę polimeryzacji (180-200°C), efekt „skórki pomarańczy”, grubą warstwę zacierającą drobne gwinty lub brak możliwości uzyskania cienkich, metalicznych i miękkich powłok Soft-Touch.",
       cardTitle: "Zakres usług lakierowania natryskowego w STANIAX",
       cardSubtitle:
-        "Wielowarstwowe układy antykorozyjne i dekoracyjne dla przemysłu maszynowego, elektronicznego, zbrojeniowego, reklamowego i meblarskiego",
+        "Wielowarstwowe układy antykorozyjne i dekoracyjne dla przemysłu maszynowego, elektronicznego, oświetleniowego, reklamowego i meblarskiego",
       highlights: [
         "Lakierowanie metali żelaznych i nieżelaznych: stali czarnej, stali nierdzewnej i ocynkowanej, aluminium, odlewów ciśnieniowych ZnAl i mosiądzu (z podkładami epoksydowymi i wytrawiającymi Wash Primer).",
         "Lakierowanie kompozytów (laminatów poliestrowo-szklanych LPS, włókna węglowego Carbon, żywic epoksydowych), MDF oraz wyprasek z tworzyw sztucznych.",

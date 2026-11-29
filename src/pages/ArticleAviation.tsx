@@ -71,7 +71,7 @@ function ArticleAviation({ lang = 'pl' as Lang }: { lang?: Lang }) {
         headline: text.heading,
         description: text.metaDesc,
         datePublished: "2025-08-20",
-        dateModified: "2026-11-15",
+        dateModified: "2026-11-29",
         image: newsAviationImage,
       },
     });
@@ -145,7 +145,7 @@ function ArticleAviation({ lang = 'pl' as Lang }: { lang?: Lang }) {
               {text.lead}
             </p>
 
-            <ArticleAuthorBox lang={activeLang} datePublished="2025-08-20" dateModified="2026-11-15" />
+            <ArticleAuthorBox lang={activeLang} datePublished="2025-08-20" dateModified="2026-11-29" />
 
             {/* Transactional Hub Link Callout */}
             <div className="mb-8 rounded-2xl border border-blue-200 bg-blue-50/90 p-5 text-slate-900 shadow-sm space-y-2">

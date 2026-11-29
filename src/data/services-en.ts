@@ -46,11 +46,11 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         detail: 'Starting net price for vacuum metallizing a single disassembled reflector bowl',
       },
       {
-        prefix: '>',
-        value: 95,
+        prefix: '~',
+        value: 92,
         suffix: '%',
         label: 'Optical mirror reflectance',
-        detail: 'Specular reflection coefficient of 99.99% pure PVD aluminum deposited in high vacuum',
+        detail: 'Specular reflection coefficient of 99.99% pure PVD aluminum (~90-92% VIS)',
       },
       {
         value: 5,
@@ -68,7 +68,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'Chemical stripping of burnt, yellowed, or oxidized aluminum and degraded base coat without altering the parabolic focal geometry.',
         'Dust-free application of a thermosetting high-temperature Base Coat engineered to withstand continuous 220°C bulb heat.',
         'High-vacuum PVD deposition (10⁻⁴ mbar) of 99.99% pure aluminum creating a true optical mirror finish.',
-        'Protective organosilicon Top Coat sealing the aluminum film against moisture, road salt, and tarnishing.',
+        'Protective UV Top Coat sealing the aluminum film against moisture, road salt, and tarnishing.',
         'Multi-stage polycarbonate (PC) lens wet sanding, polishing, and application of a permanent UV-blocking clear lacquer.',
         'Spray metallization and decorative coating of internal headlamp bezels, frames, and optical trims supplied by workshops.',
         'Classic car and vintage motorcycle steel/brass reflector restoration with corrosion pit filling and PVD resilvering.',
@@ -155,8 +155,8 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       steps: [
         {
           num: '01',
-          title: 'Disassembly & Chemical Stripping',
-          desc: 'We safely strip burnt aluminum and degraded factory primer in chemical and ultrasonic baths without abrasive sanding that would distort the parabola.',
+          title: 'Receiving & Chemical Stripping',
+          desc: 'We safely strip burnt aluminum and degraded factory primer in chemical baths without abrasive sanding that would distort the parabola.',
           param: 'Ra < 0.02 µm focal preservation',
         },
         {
@@ -173,7 +173,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           num: '04',
-          title: 'Protective Top Coat & Hermetic Assembly',
+          title: 'Protective Top Coat & Optical Quality Check',
           desc: 'We seal the deposited aluminum with a protective UV coating resistant to headlamp operating temperatures and moisture, followed by optical quality inspection.',
           param: '3-5 years coating durability',
         },
@@ -194,11 +194,11 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       ],
       row2: [
         'Polycarbonate Lens Polishing + UV Coat',
-        'Burnt Bulb Socket Reconstruction',
+        'Classic Car & Motorcycle Reflector Resilvering',
         'Spray Metallization for Specialized Batches',
         'Interior Bezel & Trim Chrome Plating',
-        'Projector Glass Lens Ultrasonic Cleaning',
-        'PP / ABS Headlamp Bracket Plastic Welding',
+        'Supplied Projector Lens Surface Cleaning',
+        'UV Protective Clear Coating for Supplied PC Lenses',
         'Fog Light & Auxiliary Lamp Resilvering',
         'Industrial Searchlight Reflector Coating',
       ],
@@ -231,7 +231,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'BI-XENON PROJECTOR BOWLS',
           h3: 'Batch of Hella & Valeo Projector Reflectors After 99.99% Al PVD',
           desc: 'Complete restoration of burnt magnesium and BMC composite bowls, restoring >92% specular reflection in the high-heat upper arc zone.',
-          param: 'Luxmeter road output increase: +260%',
+          param: 'Restored 99.99% Al mirror (~90-92% VIS) without optical defects',
           imageKey: 'reflectors1',
           alt: 'Restored Bi-Xenon projector headlight reflectors after vacuum metallization at STANIAX',
         },
@@ -247,7 +247,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'CLASSIC AUTOMOTIVE CHROME',
           h3: 'Vintage Steel Reflector & Trim Restoration',
           desc: 'Corrosion removal, high-build thermal primer leveling, and vacuum aluminum metallization bringing 40-year-old lamps back to showroom spec.',
-          param: 'Salt spray & thermal shock tested',
+          param: 'PN-EN ISO 2409 cross-cut adhesion: Class 0',
           imageKey: 'automotiveAfter',
           alt: 'Restored classic automotive reflector and chrome trim after vacuum metallization',
         },
@@ -328,9 +328,9 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     metaTitle: 'Vacuum Metallisation & PVD Vacuum Metalizing | STANIAX',
     metaDesc: 'Industrial vacuum metallisation (vacuum metalizing / PVD coating) at STANIAX Poland. Mirror chrome, gold, inox & reflective 99.99% Al coatings for B2B.',
     breadcrumbLabel: 'Vacuum metallisation (PVD)',
-    heroBadge: 'PVD Technology Developed Since 1993 (Dariusz Staniak · STANIAX Sp. z o.o.)',
+    heroBadge: 'PVD Tradition Continued Since 1993 (Mentor Dariusz Staniak · STANIAX Sp. z o.o.)',
     h1: 'Vacuum Metallisation & PVD Vacuum Metalizing Services',
-    lead: 'Vacuum metallisation (also spelled vacuum metallising or vacuum metalizing - Physical Vapor Deposition, PVD) is an advanced thin-film process that deposits a nanometric metallic layer inside a high-vacuum chamber. At our STANIAX production plant in Józefów near Warsaw, we coat plastics, metals, glass, and ceramics with mirror-grade 99.99% aluminum, gold, copper, and functional optical or EMI-shielding films.',
+    lead: 'Vacuum metallisation (also spelled vacuum metallising or vacuum metalizing - Physical Vapor Deposition, PVD) is an advanced thin-film process that deposits a nanometric metallic layer inside a high-vacuum chamber. At our STANIAX production plant in Józefów near Warsaw, we coat plastics, metals, glass, and ceramics with mirror-grade 99.99% aluminum combined with clear or tinted UV/2K Top Coats (chrome, gold, rose gold, copper, and dark chrome effects) as well as optical reflective layers.',
     ctaPrimaryLabel: 'Request a vacuum metallisation quote →',
     ctaSecondaryLabel: 'Explore the 4-layer PVD architecture ↓',
     heroImageKey: 'vacuumHero',
@@ -351,8 +351,8 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       },
       {
         value: 1993,
-        label: 'PVD heritage in Poland',
-        detail: 'Over 30 years of continuous vacuum coating expertise led by Dariusz Staniak',
+        label: 'PVD plant heritage',
+        detail: 'Continuing 25+ years of Józefów vacuum coating practice (mentor Dariusz Staniak)',
       },
     ],
     scopeSection: {
@@ -388,7 +388,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
             'Total lacquer system (Base + Top)',
             '15 - 35 µm (tailored to substrate)',
             'Levels injection molding micro-roughness (Ra < 0.02 µm) and provides UV/wear durability',
-            'Ultrasonic / eddy-current film thickness gauge',
+            'Dry film thickness (DFT) measurement',
           ],
           [
             'Multi-layer adhesion class',
@@ -427,7 +427,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: 'Key Industries Served by STANIAX Vacuum Coating',
         paragraphs: [
-          'Combining Dariusz Staniak’s 30+ years of vacuum engineering experience with modern planetary chamber capacity, we supply four primary industrial sectors across the EU.',
+          'Continuing over 25 years of vacuum coating practice established by our mentor Dariusz Staniak in Józefów (since 1993) with the modern chamber capacity of STANIAX Sp. z o.o., we supply four primary industrial sectors across the EU.',
         ],
         subSections: [
           {
@@ -451,7 +451,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           label: '01. Substrate',
           badge: 'BASE MATERIAL',
           title: 'Engineering Plastic (ABS, PC, PMMA, PP, PA), Metal, Glass or Ceramic',
-          description: 'Component prepared via chemical degreasing, flame/plasma activation (for low-energy polyolefins like PP/PE), and antistatic ionized air de-dusting.',
+          description: 'Component prepared via chemical degreasing, flame / physicochemical activation (for low-energy polyolefins like PP/PE), and antistatic ionized air de-dusting.',
           specs: [
             { label: 'Compatible substrates', value: 'ABS, PC, PC/ABS, PMMA, PS, PP, PA, ZnAl, steel, glass' },
             { label: 'Part dimensions', value: 'Precision small series and large housings on rotary fixtures' },
@@ -477,7 +477,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           label: '03. 99.99% Aluminum PVD',
           badge: 'HIGH-VACUUM CHAMBER',
           title: 'Vacuum-Deposited Pure Aluminum Layer (50-120 nm)',
-          description: 'Deposited at 10⁻⁴ mbar high vacuum to provide mirror chrome brilliance, >95% light reflectance, and EMI/RFI shielding conductivity.',
+          description: 'Deposited at 10⁻⁴ mbar high vacuum to provide mirror chrome brilliance, ~90-92% visible light reflectance, and conductive aluminum coating properties.',
           specs: [
             { label: 'Metal film thickness', value: '50 - 120 nm (0.05 - 0.12 µm)' },
             { label: 'Metal purity', value: '99.99% vacuum-grade aluminum' },
@@ -674,7 +674,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
 
   'plastic-metallization': {
     navLabel: 'Plastic chrome plating',
-    shortSummary: 'Vacuum plastic chrome plating & polymer metallization (ABS, PC, PP, PMMA, PA) - mirror chrome, 24K gold, brushed satin, and dark chrome.',
+    shortSummary: 'Vacuum plastic chrome plating & polymer metallization (ABS, PC, PP, PMMA, PA) - Al PVD + tinted Top Coat (mirror chrome, 24K gold effect, brushed satin & dark chrome).',
     metaTitle: 'Plastic Chrome Plating & Polymer Metallization | STANIAX',
     metaDesc: 'Professional plastic chrome plating and vacuum metallization of plastics at STANIAX. Mirror chrome, gold, rose gold & satin on ABS, PC, PP, PMMA & 3D prints.',
     breadcrumbLabel: 'Plastic chrome plating & metallization',
@@ -712,7 +712,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       cardSubtitle: 'From flame-activated polyolefins (PP/PE) to luxury UV Top Coat tinting',
       highlights: [
         'Vacuum chrome plating of injection-molded ABS, SAN, PS, PC, PC/ABS blends, PMMA (acrylic), PA (glass-filled nylon), and PET.',
-        'Metallization of low-surface-energy polyolefins (PP polypropylene and PE polyethylene) using flame/plasma treatment and CPO adhesion promoters.',
+        'Metallization of low-surface-energy polyolefins (PP polypropylene and PE polyethylene) using flame / physicochemical treatment and CPO adhesion promoters.',
         'Gold, rose gold, copper, and brass plating on plastics via precision metal-complex dye tinting in the protective Top Coat.',
         'Designer finishes: brushed satin aluminum / matte nickel, smoked Dark Chrome (Gunmetal), and semi-transparent coatings for LED backlighting.',
         'Chrome plating of 3D prints (SLA, DLP, SLS, MJF) and polyurethane vacuum castings after primer surfacer smoothing.',
@@ -737,7 +737,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           [
             'PP (Polypropylene) & PE',
             'Low surface energy (<30 mN/m), non-polar polyolefin',
-            'Flame/plasma activation + CPO adhesion promoter + flexible Base Coat',
+            'Flame / physicochemical activation + CPO adhesion promoter + flexible Base Coat',
             'Perfume caps, cream jar closures, bottle overcaps, votive candle trim',
           ],
           [
@@ -839,7 +839,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: '01',
           title: 'Polymer Identification, Degreasing & Activation',
-          desc: 'We remove mold release residues and antistatic agents, and perform flame/plasma activation + CPO priming on polypropylene (PP) and polyethylene (PE).',
+          desc: 'We remove mold release residues and antistatic agents, and perform flame / physicochemical activation + CPO priming on polypropylene (PP) and polyethylene (PE).',
           param: 'Surface tension >40 mN/m',
         },
         {
@@ -954,7 +954,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: 'Can you chrome plate 3D-printed parts (SLA, SLS, FDM)?',
-          a: 'Yes, we regularly chrome and gold plate 3D-printed prototypes, display models, and awards. SLA/DLP resin prints achieve a mirror finish directly after Base Coat application, whereas SLS/MJF powder prints and FDM filament prints require primer-surfacer filling and sanding first to hide layer lines.',
+          a: 'Yes, after a sample trial we coat 3D-printed prototypes, display models, and awards with aluminum PVD and clear or gold-tinted Top Coat. Smooth SLA/DLP resin prints achieve the best mirror finish after Base Coat application, whereas porous SLS powder prints and FDM filament prints require prior smoothing and outgassing verification.',
         },
         {
           q: 'Why must silicone mold release agents be avoided during injection molding?',
@@ -1007,8 +1007,8 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
   'plastic-painting': {
     navLabel: 'Plastic parts painting',
     shortSummary: 'Industrial plastic spray painting (ABS, PC, PP, PA, PMMA) - Piano Black high gloss, haptic Soft-Touch, deep matte, textured, and custom RAL/NCS colors.',
-    metaTitle: 'Plastic Parts Painting & Industrial Coating | STANIAX',
-    metaDesc: 'Industrial plastic parts painting at STANIAX (Warsaw, Poland). Piano Black high gloss, Soft-Touch rubberized finish, matte, texture & full RAL/NCS/Pantone.',
+    metaTitle: 'Plastic Parts & Component Painting B2B | STANIAX',
+    metaDesc: 'Industrial plastic component & parts painting in Poland (EU shipping, 5-10 days). UV & 2K PU, Soft-Touch, Piano Black, RAL/NCS/Pantone & ISO 2409 QC.',
     breadcrumbLabel: 'Industrial plastic parts painting',
     heroBadge: '2K Polyurethane, Acrylic, Soft-Touch & UV Systems · ISO 2409 5B Adhesion',
     h1: 'Industrial Plastic Parts Painting & Polymer Surface Coating',
@@ -1047,7 +1047,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'Piano Black & High Gloss (>90 GU) finishes for automotive interior consoles, high-end audio/video bezels, and luxury packaging.',
         'Haptic Soft-Touch polyurethane coatings delivering a warm, velvety, non-slip grip resistant to hydrolysis for medical devices, electronics, and caps.',
         'Fine and coarse structural texture coatings that conceal injection molding sink marks, weld lines, and mold scratches without manual puttying.',
-        'Laser-etchable Day & Night coatings for backlit automotive switches and control panels.',
+        'Multi-coat and semi-transparent decorative coatings for LED-backlit indicators and interior control panels.',
         'Precision masking using custom templates, silicone plugs, and die-cut tapes to keep snap-fits, threads, and grounding pads paint-free.',
       ],
       table: {
@@ -1571,7 +1571,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: 'PERFUMERY & SKINCARE BRANDS',
           h3: 'Custom Flacons & Jars Starting from Small Runs',
-          body: 'Avoid 200,000-unit glassworks minimums. Supply stock clear glass bottles and let STANIAX create bespoke ombre, frosted,Soft-Touch, or 24K gold finishes.',
+          body: 'Avoid 200,000-unit glassworks minimums. Supply stock clear glass bottles and let STANIAX create bespoke ombre, frosted, Soft-Touch, or 24K gold-tinted Top Coat finishes.',
           spec: 'Express pre-production color sampling in 2-3 business days',
         },
         {
@@ -1722,7 +1722,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       h2: 'Industrial Wet Paint Shop Capabilities - Substrates & Coating Systems',
       intro: 'Liquid spray painting is essential wherever powder coating fails due to its 200°C oven cure, thick orange-peel film that clogs fine threads, or inability to produce metallic, Piano Black, or haptic Soft-Touch finishes.',
       cardTitle: 'Scope of Industrial Spray Painting at STANIAX',
-      cardSubtitle: 'Multi-coat anti-corrosion and decorative liquid systems for machinery, electronics, lighting, defense, and POS',
+      cardSubtitle: 'Multi-coat anti-corrosion and decorative liquid systems for machinery, electronics, lighting, furniture, and POS',
       highlights: [
         'Coating ferrous and non-ferrous metals: carbon steel, stainless steel, galvanized steel, aluminum, ZnAl die-castings, and brass (using 2K epoxy and Wash Primer foundations).',
         'Coating composites (fiberglass GRP/FRP, carbon fiber, epoxy resins), MDF, and injection-molded engineering plastics.',

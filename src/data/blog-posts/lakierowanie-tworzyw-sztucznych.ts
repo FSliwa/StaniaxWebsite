@@ -15,7 +15,7 @@ const article: BlogArticle = {
   "homeSummary": "Jak przygotować ABS, PC i PP pod trwały lakier UV lub 2K PU bez ryzyka łuszczenia powłoki.",
   "ctaLabel": "Czytaj artykuł",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-11-17",
+  "dateModified": "2026-11-29",
   "readTime": "18 min czytania",
   "image": "plasticPainting",
   "imageAlt": "Lakierowanie natryskowe detali z tworzyw sztucznych w lakierni STANIAX",
@@ -837,7 +837,7 @@ const article: BlogArticle = {
       "url": "/news/regeneracja-odblysnikow-reflektorow-samochodowych"
     },
     {
-      "label": "Partnerstwo z wiodącym producentem lotniczym",
+      "label": "Jak metalizacja próżniowa wpływa na wydajność materiałów",
       "url": "/news/partnerstwo-z-wiodacym-producentem-lotniczym"
     }
   ],

@@ -330,7 +330,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       polymerCode: 'PP / ABS / SAN / PETG / Glass',
       h1: 'Cosmetic & Fragrance Packaging Vacuum Metallization (PVD & UV)',
       subtitle:
-        'Mirror chrome, 24k gold, rose gold, soft-touch, and gradient finishes for plastic closures, skincare jars, and perfume flacons.',
+        'Mirror chrome, 24k gold-tinted, rose gold, soft-touch, and gradient UV/2K finishes over 99.99% aluminum PVD for plastic closures, skincare jars, and perfume flacons.',
       directAnswerQuestion: 'How does STANIAX metallize cosmetic and perfumery packaging for European brands?',
       directAnswer:
         'STANIAX activates molded PP, ABS, SAN, or flint glass packaging, applies VOC-free UV leveling basecoats, deposits 99.99% pure aluminum inside high-vacuum planetary chambers, and seals parts with dye-tinted UV topcoats (gold, chrome, rose gold) - achieving high batch-to-batch color consistency, ISO 2409 Gt 0 adhesion, and 96% ethanol resistance.',
@@ -430,7 +430,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Schnelle Bemusterung für DACH-Kosmetikmarken und Spritzgießer',
           paragraphs: [
             'Auf Ihren Original-Werkzeugmustern fertigen wir kurzfristig Freigabemuster in unterschiedlichen Glanz- und Goldabstufungen bei regulären Serienlaufzeiten von 5-10 Werktagen.',
-            'Jede Produktionscharge durchläuft in unserem Prüflabor standardisierte Beständigkeitstests für die Kosmetikindustrie: Gitterschnittprüfung nach DIN EN ISO 2409, Alkohol-Reibtest mit 96-prozentigem Parfümethanol, Tesa-Abrissprüfung an scharfen Flakonkanten sowie Klimakammerzyklen bei erhöhter Luftfeuchtigkeit. Dadurch vermeiden Kosmetikhersteller und Lohnabfüller zuverlässig Transportschäden, Abrieb im Faltschachtelkarton oder Spannungsrisse an dickwandigen SAN- und PETG-Tiegeln.',
+            'Jede Produktionscharge durchläuft standardisierte Qualitätsprüfungen für die Kosmetikindustrie: Gitterschnittprüfung nach DIN EN ISO 2409, Alkohol-Reibtest mit 96-prozentigem Parfümethanol sowie Glanz- und Farbtonkontrolle anhand verbindlicher Referenzmuster. Dadurch vermeiden Kosmetikhersteller und Lohnabfüller zuverlässig Transportschäden, Abrieb im Faltschachtelkarton oder Spannungsrisse an dickwandigen SAN- und PETG-Tiegeln.',
             'Neben vollflächigem Hochglanz-Chrom und Champagnergold realisieren wir halbtransparente Rauchglas-Lasuren zur optischen Füllstandskontrolle, samtige Soft-Touch-Haptiklacke für exklusive Hautpflegeserien sowie fließende Zweifarb-Ombré-Verläufe auf dickwandigen Parfümflaschen und Raumduft-Diffusoren. Jede Palette verlässt unser Werk in Józefów mit Chargenprotokoll und staubgeschützter Einzelteil-Trennung für höchste Linieneffizienz beim Abfüller.',
           ],
         },
@@ -473,64 +473,64 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
     pl: {
       metaTitle: 'Metalizacja i lakierowanie wydruków 3D SLS/SLA | STANIAX',
       metaDesc:
-        'Przemysłowe wygładzanie, uszczelnianie porów i metalizacja próżniowa PVD wydruków 3D (SLS/MJF PA12, SLA, FDM) w STANIAX: efekt chromu, złota i lakier 2K RAL.',
-      badge: 'Post-Processing Druku 3D: SLS / MJF / SLA',
-      polymerCode: 'PA12 SLS/MJF · Żywice SLA/DLP · ASA/ABS',
+        'Przemysłowe lakierowanie i metalizacja próżniowa PVD prototypów oraz wydruków 3D (SLA/DLP, przygotowane SLS/FDM) w STANIAX: efekt chromu, złota i lakier 2K RAL.',
+      badge: 'Post-Processing Druku 3D: SLA / DLP / Prototypy',
+      polymerCode: 'Żywice SLA/DLP · Przygotowane PA12 SLS · ABS/ASA',
       h1: 'Metalizacja próżniowa PVD i lakierowanie przemysłowe wydruków 3D',
       subtitle:
-        'Przekształcamy surowe prototypy oraz krótkie serie z druku 3D (PA12 SLS/MJF, SLA, FDM) w detale o lustrzanej powierzchni chromu PVD lub lakieru klasy A.',
-      directAnswerQuestion: 'Jak uzyskać idealnie gładki chrom PVD lub lakier Piano Black na porowatym wydruku 3D?',
+        'Nadajemy prototypom, makietom i krótkim seriom z druku 3D (przede wszystkim gładkim żywicom SLA/DLP oraz przygotowanym wydrukom SLS/FDM) wygląd chromu PVD lub lakieru 2K RAL.',
+      directAnswerQuestion: 'Jak uzyskać gładki chrom PVD lub lakier Piano Black na wydruku 3D?',
       directAnswer:
-        'Surowe wydruki proszkowe SLS/MJF (PA12) mają chropowatość Ra 6-12 µm, a żywice SLA wykazują schodkowanie warstw. W STANIAX uszczelniamy porowatość dwuskładnikowym podkładem wypełniającym, wyrównujemy powierzchnię podkładem UV do Ra < 0,05 µm i napylamy aluminium 99,99% PVD lub lakier 2K PU w niskiej temperaturze poniżej 65 °C.',
+        'Surowe wydruki żywiczne SLA/DLP wykazują drobne schodkowanie warstw, a wydruki proszkowe SLS (PA12) mają otwartą porowatość. W STANIAX realizujemy metalizację próżniową Al 99,99% i lakierowanie 2K PU na wydrukach 3D po indywidualnej próbie technologicznej: wyrównaniu podkładem bazowym i utwardzaniu w niskiej temperaturze (poniżej 60 °C), chroniącym kształt detalu.',
       specs: [
-        { parameter: 'Obsługiwane technologie druku 3D', value: 'SLS i HP MJF (PA12 / PA11), SLA / DLP (żywice techniczne), FDM (ABS/ASA/PC)' },
-        { parameter: 'Redukcja chropowatości powierzchni', value: 'Z surowego Ra 6-12 µm do gładkości lustrzanej pod PVD / Piano Black' },
-        { parameter: 'Temperatura wygrzewania powłok', value: '45-65 °C - brak wypaczania cienkościennych geometrii żywicznych' },
-        { parameter: 'Dostępne wykończenia', value: 'Chrom i złoto PVD, RAL/NCS mat strukturalny, Soft-Touch, Piano Black' },
-        { parameter: 'Skala zleceń B2B', value: 'Od pojedynczych makiet targowych i prototypów po serie pomostowe 50-2000 szt.' },
+        { parameter: 'Obsługiwane technologie druku 3D', value: 'Żywice SLA / DLP / PolyJet (najwyższa gładkość) oraz przygotowane SLS / FDM (po próbie)' },
+        { parameter: 'Przygotowanie pod lustro PVD', value: 'Wyrównanie podkładem wypełniającym / Base Coat UV przed naparowaniem Al' },
+        { parameter: 'Temperatura utwardzania powłok', value: '45-60 °C lub sieciowanie UV - bezpieczne dla cienkościennych żywic' },
+        { parameter: 'Dostępne wykończenia', value: 'Aluminium PVD + Top Coat (efekt chromu, złota, miedzi), RAL/NCS 2K, Soft-Touch' },
+        { parameter: 'Skala zleceń B2B', value: 'Pojedyncze makiety targowe, wzorce fotograficzne i krótkie serie prototypowe po próbie' },
       ],
       sections: [
         {
-          heading: 'Od porowatego spieku proszkowego PA12 do wyglądu wypraski z formy wtryskowej',
+          heading: 'Od prototypu SLA/DLP do wyglądu seryjnej wypraski wtryskowej',
           paragraphs: [
-            'Druk 3D w technologiach HP Multi Jet Fusion i SLS pozwala ominąć koszt budowy formy wtryskowej przy seriach kilkuset obudów, jednak surowa szara i porowata powierzchnia chłonie brud, oleje i dyskwalifikuje detal w produktach konsumenckich czy medycznych.',
-            'W zakładzie STANIAX opracowaliśmy wieloetapowy proces zamykania kapilar w poliamidzie PA12 przy użyciu elastycznych gruntów 2K oraz podkładów UV. Tak przygotowany element nie gazuje w komorze próżniowej 10⁻⁴ mbar i pozwala uzyskać bezbłędne lustro metalizacji próżniowej lub głęboki lakier nawierzchniowy.',
+            'Wydruki 3D pozwalają zaprezentować wzór opakowania, elementu oświetlenia lub obudowy jeszcze przed inwestycją w kosztowną formę wtryskową. Najlepszą bazą pod lustrzany efekt chromu PVD są gładkie wydruki żywiczne SLA/DLP; porowate wydruki proszkowe (SLS/PA12) lub FDM wymagają wcześniejszego uszczelnienia i wygładzenia powierzchni przed załadunkiem do komory próżniowej.',
+            'W zakładzie STANIAX dobieramy układ podkładu wyrównującego (Base Coat) i lakieru nawierzchniowego UV/2K podczas indywidualnej próby technologicznej na próbce klienta, dzięki czemu powłoka z aluminium 99,99% zachowuje czystość lustra bez odkształcania cienkich ścianek.',
           ],
           bullets: [
-            'Makiety opakowań perfum i butelek SLA/DLP nieodróżnialne od docelowej produkcji wielkoseryjnej',
-            'Funkcjonalne prototypy odbłyśników i układów optycznych drukowane z żywic wysokotemperaturowych',
-            'Maskowanie gniazd pod inserty gwintowane, uszczelki i złącza elektroniczne',
+            'Makiety opakowań perfum, nakrętek i flakonów SLA/DLP do sesji zdjęciowych i prezentacji targowych',
+            'Prototypowe odbłyśniki i elementy optyczne na żywicach wysokotemperaturowych',
+            'Maskowanie stref montażowych, gwintów i powierzchni klejenia przed lakierowaniem',
           ],
         },
         {
-          heading: 'Szybkie serie pomostowe dla działów R&D, lotnictwa i wzornictwa przemysłowego',
+          heading: 'Szybkie prototypowanie dla działów R&D i studiów wzornictwa przemysłowego',
           paragraphs: [
-            'Wspieramy biura konstrukcyjne, studia projektowania opakowań oraz producentów urządzeń specjalistycznych krótkimi terminami realizacji 5-10 dni roboczych (prototypy 2-3 dni) w Józefowie pod Warszawą.',
+            'Wspieramy biura konstrukcyjne, studia projektowania opakowań oraz producentów urządzeń krótkimi terminami realizacji prototypów (2-3 dni robocze w trybie ekspresowym, 5-10 dni w standardzie) w zakładzie w Józefowie pod Warszawą.',
           ],
         },
       ],
       applications: [
         'Makiety targowe i wzorce fotograficzne opakowań kosmetycznych oraz flakonów SLA',
-        'Obudowy urządzeń medycznych, robotyki i elektroniki drukowane w MJF / SLS PA12',
+        'Prototypowe obudowy urządzeń pomiarowych, elektroniki i sprzętu użytkowego',
         'Prototypowe odbłyśniki LED i elementy wnętrz koncepcyjnych pojazdów automotive',
-        'Statuetki, trofea, rekwizyty filmowe i detale architektoniczne z efektem złota/chromu PVD',
+        'Statuetki, trofea, rekwizyty i modele pokazowe z efektem chromu lub barwionego złota PVD',
       ],
       faq: [
         {
           q: 'Która technologia druku 3D najlepiej nadaje się pod lustrzany chrom PVD?',
-          a: 'Najmniejszego nakładu szlifowania wymagają wydruki żywiczne SLA/DLP; przy seriach użytkowych świetnie sprawdza się trwały poliamid SLS/MJF PA12 po naszym cyklu wypełniania porów.',
+          a: 'Najlepsze rezultaty pod lustrzany efekt PVD dają gładkie wydruki żywiczne SLA/DLP. Wydruki proszkowe SLS (PA12) i filamentowe FDM wymagają wcześniejszego wygładzenia i indywidualnej próby technologicznej pod kątem odgazowania w próżni.',
         },
         {
           q: 'Czy żywica SLA nie odkształci się podczas suszenia lakieru?',
-          a: 'Stosujemy systemy UV oraz niskotemperaturowe 2K utwardzane poniżej 60 °C, całkowicie bezpieczne dla standardowych i inżynieryjnych żywic fotopolimerowych.',
+          a: 'Stosujemy systemy UV oraz niskotemperaturowe 2K utwardzane poniżej 60 °C, bezpieczne dla standardowych i inżynieryjnych żywic fotopolimerowych.',
         },
         {
           q: 'Czy można polakierować wydruki 3D na dowolny kolor RAL z drobną strukturą?',
-          a: 'Tak - lakierowanie strukturalne 2K PU na PA12 maskuje warstwy druku już w dwóch przejściach bez kosztownego szlifowania ręcznego.',
+          a: 'Tak - lakierowanie strukturalne 2K PU w kolorach RAL/NCS pozwala estetycznie zamaskować drobne ślady warstw na prototypach i krótkich seriach.',
         },
         {
           q: 'Czy przyjmujecie pojedyncze prototypy R&D?',
-          a: 'Tak, wyceniamy zarówno pojedyncze modele pokazowe, jak i powtarzalne serie pomostowe drukowane w 3D.',
+          a: 'Tak, wyceniamy pojedyncze modele pokazowe, wzorce opakowań i krótkie serie prototypowe po ocenie geometrii oraz materiału wydruku.',
         },
       ],
       relatedLinks: [
@@ -544,64 +544,64 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
     en: {
       metaTitle: '3D Print Metallization (PVD) & Coating SLS/SLA | STANIAX',
       metaDesc:
-        'Industrial PVD vacuum metallization and 2K/UV coating for 3D-printed parts (SLS/MJF PA12, SLA resins, ASA): pore sealing, mirror chrome/gold & RAL finishes.',
+        'Industrial PVD vacuum metallization and 2K/UV coating for 3D-printed prototypes and show mockups (SLA/DLP resins, prepared SLS/FDM): chrome, gold-tinted & RAL finishes.',
       badge: 'Additive Manufacturing Post-Processing',
-      polymerCode: 'SLS/MJF PA12 · SLA/DLP Resins · FDM ABS/ASA',
+      polymerCode: 'SLA/DLP Resins · Prepared SLS PA12 · ABS/ASA',
       h1: 'PVD Vacuum Metallization & Industrial Coating for 3D-Printed Parts',
       subtitle:
-        'Transforming raw SLS/MJF nylon and SLA photopolymer 3D prints into injection-mold-grade mirror chrome PVD, gold, or 2K RAL production components.',
-      directAnswerQuestion: 'How do you achieve a mirror PVD chrome or Class-A gloss finish on porous 3D-printed parts?',
+        'Transforming SLA/DLP photopolymer mockups and prepared 3D-printed prototypes into mirror-grade Al PVD chrome, gold-tinted Top Coat, or 2K RAL finishes.',
+      directAnswerQuestion: 'How do you achieve a smooth PVD chrome or Class-A finish on 3D-printed parts?',
       directAnswer:
-        'Raw SLS/MJF PA12 prints exhibit Ra 6-12 µm powder porosity while SLA prints show voxel layer lines. STANIAX seals capillary pores with catalyzed 2K high-build primers, levels the surface with UV basecoats below Ra 0.05 µm, and deposits 99.99% aluminum PVD below 65 °C without warping thin walls.',
+        'Smooth SLA/DLP resin prints show fine layer steps while sintered SLS (PA12) prints are porous. STANIAX coats 3D prints after an individual technological trial: leveling with a filler Base Coat, curing at low temperature (<60 °C) to prevent warping, and depositing 99.99% aluminum PVD sealed with clear or tinted UV/2K Top Coat.',
       specs: [
-        { parameter: 'Supported 3D Print Processes', value: 'SLS & HP MJF (PA12 / PA11), SLA / DLP photopolymers, industrial FDM (ASA/ABS/PC)' },
-        { parameter: 'Surface Roughness Conversion', value: 'From raw Ra 6-12 µm sinter texture to optical mirror PVD or Piano Black' },
-        { parameter: 'Thermal Curing Window', value: '45-65 °C low-temp cycle preventing resin distortion' },
-        { parameter: 'Available Coating Systems', value: 'Mirror chrome/gold PVD, fine-texture 2K PU RAL/NCS, Soft-Touch' },
-        { parameter: 'Batch Flexibility', value: 'Single R&D show prototypes through 2,000-piece bridge production runs' },
+        { parameter: 'Supported 3D Print Processes', value: 'SLA / DLP / PolyJet resins (best mirror finish) and pre-smoothed SLS / FDM (after trial)' },
+        { parameter: 'Surface Preparation', value: 'Leveling filler Base Coat / UV primer prior to vacuum aluminum deposition' },
+        { parameter: 'Thermal Curing Window', value: '45-60 °C or UV curing preventing thin-wall resin distortion' },
+        { parameter: 'Available Coating Systems', value: '99.99% Al PVD + clear/tinted Top Coat (chrome, gold, copper), 2K PU RAL/NCS, Soft-Touch' },
+        { parameter: 'Batch Flexibility', value: 'Single R&D show models, packaging mockups, and small prototype batches after trial' },
       ],
       sections: [
         {
-          heading: 'Sealing SLS/MJF Porosity to Prevent High-Vacuum Outgassing',
+          heading: 'Turning SLA/DLP Mockups & Prepared 3D Prototypes Into Showroom Finishes',
           paragraphs: [
-            'Placing an unsealed laser-sintered nylon part directly into a 10⁻⁴ mbar PVD chamber releases trapped air and moisture from powder interstices, ruining metallic reflection. Our multi-stage pore-sealing chemistry locks down PA12 capillaries and builds an injection-molded visual appearance.',
-            'For high-resolution SLA/DLP packaging mockups and prototype automotive lighting reflectors, UV leveling primers create instant showroom mirror optics.',
+            '3D printing lets product and packaging designers validate visual appearance before investing in steel injection molds. High-resolution SLA/DLP resins provide the best base for mirror PVD chrome; porous SLS (PA12) or FDM prints require pore sealing and smoothing verified via a sample trial to avoid vacuum outgassing.',
+            'At our Józefów plant we pair low-stress leveling Base Coats with high-vacuum 99.99% aluminum deposition and clear or tinted UV/2K Top Coats, achieving mirror gloss without warping delicate photopolymer walls.',
           ],
           bullets: [
-            'Photorealistic fragrance and spirits packaging mockups ahead of steel moldinvestment',
+            'Photorealistic fragrance and cosmetic packaging mockups ahead of steel mold investment',
             'Functional prototype LED and automotive reflector optics on high-temp SLA resins',
-            'Precision masking of brass heat-set inserts, O-ring grooves, and mating flanges',
+            'Precision masking of threaded inserts, mating flanges, and optical windows',
           ],
         },
         {
-          heading: 'Fast Bridge-Production Finishing for European R&D Teams',
+          heading: 'Fast Prototype Finishing for European R&D & Design Teams',
           paragraphs: [
-            'Hardware startups, aerospace engineers, and industrial design studios ship printed batches directly to Józefów for 5-10 business day serial finishing (2-3 days express prototypes).',
+            'Product design studios, packaging agencies, and industrial R&D teams ship 3D-printed mockups and small prototype batches to Józefów for 5-10 business day finishing (2-3 days express prototypes).',
           ],
         },
       ],
       applications: [
-        'SLA cosmetic bottle & closure presentation mockups in 24k gold and chrome PVD',
-        'Bridge-production medical, robotics, and electronics enclosures in MJF/SLS PA12',
-        'Prototype automotive headlamps, bezels, and concept-car interior trim',
-        'Custom awards, architectural scale models, and aerospace duct components',
+        'SLA cosmetic bottle & closure presentation mockups in chrome and gold-tinted UV Top Coat over Al PVD',
+        'Prototype enclosures for robotics, measuring instruments, and consumer electronics',
+        'Prototype automotive headlamps, bezels, and concept interior trim',
+        'Custom awards, architectural scale models, and industrial display mockups',
       ],
       faq: [
         {
           q: 'Which 3D printing technology gives the best mirror chrome PVD finish?',
-          a: 'SLA/DLP resins provide the smoothest starting substrate for optical chrome, while SLS/MJF PA12 offers superior mechanical durability once sealed with our 2K primer stack.',
+          a: 'Smooth SLA/DLP resins give the highest mirror clarity under PVD; porous SLS/PA12 and FDM parts require prior surface smoothing and an individual vacuum outgassing trial.',
         },
         {
           q: 'Will low-HDT SLA photopolymers warp during coating cure?',
           a: 'No, our UV curing and low-temperature (<60 °C) 2K schedules keep standard and engineering resins dimensionally stable.',
         },
         {
-          q: 'What is the most cost-effective way to hide MJF/SLS layer texture?',
-          a: 'Our fine-textured 2K polyurethane RAL/NCS finish seals PA12 and hides print orientation lines cleanly without intensive hand sanding.',
+          q: 'What is the most practical way to hide 3D-print layer texture?',
+          a: 'Fine-textured 2K polyurethane RAL/NCS coatings help conceal minor layer lines on prototypes and small runs.',
         },
         {
-          q: 'Do you accept one-off R&D prototypes as well as serial batches?',
-          a: 'Yes, we process both single show-model prototypes and recurring additive manufacturing batches.',
+          q: 'Do you accept one-off R&D prototypes?',
+          a: 'Yes, we quote single show-model prototypes and small prototype batches following substrate and geometry review.',
         },
       ],
       relatedLinks: [
@@ -615,67 +615,65 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
     de: {
       metaTitle: '3D-Druck Metallisierung PVD & Lackierung SLS/SLA | STANIAX',
       metaDesc:
-        'Industrielle PVD-Vakuummetallisierung & 2K-Lackierung für 3D-Druckteile (SLS/MJF PA12, SLA-Harz, ASA): Porenversiegelung, Echtchrom-Spiegel & RAL-Feinstruktur.',
-      badge: 'Post-Processing für Additive Fertigung',
-      polymerCode: 'PA12 SLS/MJF · SLA/DLP-Harze · FDM ABS/ASA',
+        'Industrielle PVD-Vakuummetallisierung & 2K-Lackierung für 3D-Druck-Prototypen (SLA/DLP-Harz, vorbereitete SLS/FDM-Teile): Chrom-, Gold-Top-Coat & RAL-Struktur.',
+      badge: 'Post-Processing für 3D-Druck & Prototypen',
+      polymerCode: 'SLA/DLP-Harze · Vorbereitete SLS PA12 · ABS/ASA',
       h1: 'PVD-Vakuummetallisierung und Industrielackierung für 3D-Druck-Bauteile',
       subtitle:
-        'Porenversiegelung, Glättung und Hochvakuum-Verchromung für Prototypen und Kleinserien aus SLS/MJF-Polyamid sowie SLA-Photopolymeren.',
-      directAnswerQuestion: 'Wie erzeugt man auf porösen 3D-Druckteilen einen makellosen PVD-Chromspiegel oder Klavierlack?',
+        'Oberflächenglättung, 2K-Lackierung und Hochvakuum-Aluminium-PVD für Designmodelle, Messe-Mockups und Kleinserien-Prototypen aus SLA/DLP sowie vorbehandeltem SLS.',
+      directAnswerQuestion: 'Wie erzeugt man auf 3D-Druckteilen einen glatten PVD-Chromspiegel oder RAL-Lack?',
       directAnswer:
-        'Ungeschützte SLS-/MJF-Bauteile aus PA12 weisen eine Rauheit von Ra 6-12 µm auf und gasen im Vakuum aus. STANIAX versiegelt die Kapillarporen mit zweikomponentigen Füllprimern, glättet die Oberfläche per UV-Basis auf Ra < 0,05 µm und bedampft 99,99 % Reinaluminium schonend unter 65 °C ohne Verzug.',
+        'Glatte SLA-/DLP-Harzmodelle zeigen feine Stufen, während gesinterte SLS-Teile (PA12) offenporig sind. STANIAX veredelt 3D-Druckteile nach individueller Bemusterung: Glättung mit Füllprimer/Base Coat, schonende Härtung unter 60 °C gegen Verzug sowie Bedampfung mit 99,99 % Reinaluminium und klarem oder getöntem UV-/2K-Decklack.',
       specs: [
-        { parameter: 'Geeignete 3D-Druckverfahren', value: 'SLS & HP MJF (PA12 / PA11), SLA / DLP-Harze, Industrie-FDM (ASA/ABS/PC)' },
-        { parameter: 'Oberflächenglättung', value: 'Von rauer Pulverstruktur (Ra 6-12 µm) zu Spritzguss-Spiegelglanz' },
-        { parameter: 'Thermisches Prozessfenster', value: '45-65 °C Niedertemperaturtrocknung gegen Verzug bei SLA-Harzen' },
-        { parameter: 'Verfügbare Beschichtungen', value: 'Chrom- & Gold-PVD, 2K-PUR-RAL/NCS-Feinstruktur, Soft-Touch, Klavierlack' },
-        { parameter: 'Losgrößen', value: 'Einzelne Messeprototypen bis hin zu Bridge-Kleinserien von 2.000 Stück' },
+        { parameter: 'Geeignete 3D-Druckverfahren', value: 'SLA / DLP / PolyJet-Harze (höchster Glanz) sowie vorbehandelte SLS- / FDM-Teile nach Bemusterung' },
+        { parameter: 'Oberflächenvorbereitung', value: 'Ausgleichender Füllprimer / UV-Base-Coat vor der Aluminium-Bedampfung' },
+        { parameter: 'Thermisches Prozessfenster', value: '45-60 °C Niedertemperatur- oder UV-Härtung gegen Verzug bei Harzmodellen' },
+        { parameter: 'Verfügbare Beschichtungen', value: 'Al-PVD + klarer/getönter Top Coat (Chrom-, Gold-, Kupferoptik), 2K-PUR RAL/NCS, Soft-Touch' },
+        { parameter: 'Losgrößen', value: 'Einzelne Messeprototypen, Verpackungs-Mockups und kleine Vorserien nach Bemusterung' },
       ],
       sections: [
         {
-          heading: 'Vom offenporigen PA12-Lasersinterteil zur serienreifen Klasse-A-Oberfläche',
+          heading: 'Vom SLA/DLP-Muster zur seriennahen Hochglanz- oder PVD-Oberfläche',
           paragraphs: [
-            'Additive Fertigungsverfahren wie HP Multi Jet Fusion und selektives Lasersintern sparen teure Spritzgusswerkzeuge bei Kleinserien ein, doch die poröse Rohoberfläche nimmt Schmutz sowie Feuchtigkeit auf und verhindert direkte Vakuumbeschichtungen.',
-            'Im STANIAX-Werk in Józefów schließt ein abgestimmtes 2K-Porenfüllsystem sämtliche Hohlräume gasdicht ab. Anschließend ermöglicht unser UV-Glättprimer einen verzerrungsfreien PVD-Aluminiumspiegel in Chrom, Gold oder Rauchchrom nach DIN EN ISO 2409 (Gt 0).',
-            'Für hochauflösende SLA-Designmodelle von Parfümflakons, Leuchtenreflektoren oder Interieurblenden liefern wir fotorealistische Urmuster binnen weniger Werktage.',
+            'Additive Fertigung ermöglicht fotorealistische Verpackungsmuster, Leuchtenprototypen und Gehäuse-Mockups vor dem Bau teurer Spritzgusswerkzeuge. Die beste Basis für spiegelndes Aluminium-PVD bieten glatte SLA-/DLP-Photopolymere; poröse SLS-Teile (PA12) oder FDM-Drucke benötigen vor der Vakuumkammer eine abgestimmte Glättung und Bemusterung.',
+            'Im STANIAX-Werk in Józefów prüfen wir anhand eines Musterteils den passenden Grundlackaufbau (Base Coat) und versiegeln die aufgedampfte 99,99-%-Aluminiumschicht mit klarem oder eingefärbtem UV-/2K-Decklack nach DIN EN ISO 2409.',
           ],
           bullets: [
-            'Seriennahe Design-Mockups für Kosmetikverpackungen vor Freigabe teurer Stahlformen',
-            'Funktionsfähige Prototyp-Reflektoren mit >92 % gerichteter Lichtreflexion auf Hochtemperaturharzen',
-            'Präzises Abdecken von Gewindeeinsätzen, Dichtnuten und Steckkontakten',
+            'Seriennahe Design-Mockups für Kosmetikverpackungen und Flakons vor Werkzeugfreigabe',
+            'Funktionsfähige Prototyp-Reflektoren (~90-92 % VIS-Reflexion) auf Hochtemperaturharzen',
+            'Präzises Abdecken von Gewindeeinsätzen, Dichtflächen und Steckkontakten',
           ],
         },
         {
-          heading: 'Wirtschaftliche 2K-Feinstrukturlackierung für den deutschen Maschinen- und Gerätebau',
+          heading: '2K-Feinstrukturlackierung für Prototypen im Geräte- und Maschinenbau',
           paragraphs: [
-            'Wo kein Hochglanzspiegel gefragt ist, kaschiert unsere chemikalienfeste 2K-PUR-Feinstrukturlackierung in jedem RAL- oder NCS-Farbton die Schichtlinien von MJF-Gehäusen wirtschaftlich und abriebfest.',
-            'Durch die geschlossene 2K-Deckschicht werden offenporige PA12- und PA11-Lasersinterteile dauerhaft gegen Desinfektionsmittel, Hydrauliköle, Kühlschmierstoffe und UV-Vergilbung abgedichtet. Das macht oberflächenveredelte 3D-Druckteile voll einsatzfähig für Laborgeräte, Bedienpanels, Greiferfinger in der Automation sowie sichtbare Fahrzeuginnenraum-Komponenten.',
-            'Auf Wunsch kombinieren wir auf einem 3D-gedruckten Bauteil mehrere Funktionszonen: beispielsweise eine hochreflektierende PVD-Spiegelfläche im Lampeninneren und ein kratzfest mattschwarzes Außengehäuse inklusive abgedeckter Passsitze.',
+            'Wo kein Hochglanzspiegel gefragt ist, kaschiert eine matte 2K-PUR-Feinstrukturlackierung in RAL oder NCS feine Druckstufen auf Prototypgehäusen wirtschaftlich und abriebfest.',
+            'Vor der Serien- oder Kleinserienfreigabe erstellen wir auf Wunsch ein verbindliches Referenzmuster direkt auf Ihrem angelieferten 3D-Druckteil.',
           ],
         },
       ],
       applications: [
         'Messe- und Fotomuster für Flakons, Verschlüsse und Konsumgüter aus SLA-Harz',
-        'Kleinseriengehäuse für Medizintechnik, Sensorik und Robotik aus PA12 MJF/SLS',
+        'Prototypengehäuse für Sensorik, Messgeräte und Robotik (nach Bemusterung)',
         'Prototypen für Scheinwerferoptiken, Zierleisten und Konzeptfahrzeuge',
-        'Designobjekte, Trophäen und Architekturmodelle in Echtgold- oder Chromoptik',
+        'Designobjekte, Trophäen und Architekturmodelle in Chrom- oder Gold-Effekt-PVD',
       ],
       faq: [
         {
           q: 'Welches 3D-Druckverfahren eignet sich am besten zum Verchromen per PVD?',
-          a: 'SLA-/DLP-Harze liefern mit minimalem Schleifaufwand sofortige Spiegeloptik; für mechanisch belastbare Serienteile empfehlen wir PA12 (SLS/MJF) mit unserer 2K-Porenversiegelung.',
+          a: 'SLA-/DLP-Harze liefern mit minimalem Vorbereitungsaufwand den klarsten Spiegelglanz; poröse SLS- (PA12) und FDM-Teile erfordern vorheriges Glätten und eine individuelle Vakuum-Bemusterung.',
         },
         {
           q: 'Verziehen sich dünnwandige SLA-Bauteile beim Trocknen?',
-          a: 'Nein, durch UV-Härtung und Niedertemperaturzyklen unter 60 °C bleiben auch filigrane Photopolymere absolut maßhaltig.',
+          a: 'Nein, durch UV-Härtung und Niedertemperaturzyklen unter 60 °C bleiben filigrane Photopolymere formstabil.',
         },
         {
-          q: 'Wie lassen sich Stufeneffekte bei Seriengehäusen günstig abdecken?',
-          a: 'Eine matte 2K-PUR-Feinstrukturlackierung nach RAL/NCS egalisiert die Drucktextur ohne aufwendigen Handschliff.',
+          q: 'Wie lassen sich Stufeneffekte bei Prototypgehäusen abdecken?',
+          a: 'Eine matte 2K-PUR-Feinstrukturlackierung nach RAL/NCS egalisiert feine Schichtspuren zuverlässig.',
         },
         {
           q: 'Beschichtet STANIAX auch einzelne F&E-Prototypen aus Deutschland?',
-          a: 'Ja, wir bearbeiten sowohl einzelne Vorserienmuster als auch laufende 3D-Druck-Abrufe in 5-10 Werktagen (Express-Prototypen in 2-3 Tagen).',
+          a: 'Ja, wir bearbeiten einzelne Musterteile und kleine Prototypenserien in 5-10 Werktagen (Express-Muster in 2-3 Tagen).',
         },
       ],
       relatedLinks: [
@@ -690,66 +688,66 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
 
   'emi-esd': {
     pl: {
-      metaTitle: 'Powłoki ekranujące EMI/RFI i ESD na tworzywach | STANIAX',
+      metaTitle: 'Powłoki ekranujące EMI/RFI i metalizacja obudów | STANIAX',
       metaDesc:
-        'Techniczna metalizacja próżniowa aluminium oraz lakierowanie przewodzące ESD/EMI/RFI obudów elektronicznych i medycznych z ABS, PC i PA w zakładzie STANIAX.',
-      badge: 'Elektronika & Przemysł: EMI / RFI / ESD',
-      polymerCode: 'Przewodzące Al PVD + Lakiery ESD (ABS / PC / PA)',
-      h1: 'Powłoki ekranujące EMI/RFI oraz lakierowanie antyelektrostatyczne ESD na tworzywach',
+        'Selektywna metalizacja próżniowa aluminium (Al 99,99%) i lakierowanie techniczne obudów elektronicznych z ABS, PC i PA na indywidualne zapytanie B2B w STANIAX.',
+      badge: 'Projekty B+R & Elektronika: EMI / RFI',
+      polymerCode: 'Przewodzące Al PVD na ABS / PC / PA (po próbie)',
+      h1: 'Powłoki ekranujące EMI/RFI i techniczna metalizacja obudów z tworzyw',
       subtitle:
-        'Selektywna metalizacja próżniowa wnętrz obudów i lakierowanie rozpraszające ładunki elektrostatyczne dla elektroniki przemysłowej, aparatury medycznej i automotive.',
-      directAnswerQuestion: 'Jak nadaje się właściwości ekranujące EMI/RFI i antyelektrostatyczne ESD obudowom z tworzyw sztucznych?',
+        'Selektywne napylanie próżniowe warstwy czystego aluminium 99,99% na wewnętrzne ścianki obudów polimerowych oraz zewnętrzne lakierowanie 2K RAL - na indywidualne zapytanie i po próbie technologicznej.',
+      directAnswerQuestion: 'Jak nadaje się właściwości ekranujące EMI/RFI obudowom z tworzyw sztucznych?',
       directAnswer:
-        'Tworzywa ABS, PC i poliamid są naturalnymi izolatorami przepuszczającymi zakłócenia elektromagnetyczne. W STANIAX nanosimy na wewnętrzne ścianki obudów ciągłą warstwę aluminium 99,99% w próżni PVD lub natryskowe lakiery przewodzące i antyelektrostatyczne ESD (10⁵-10⁹ Ω/sq) z precyzyjnym maskowaniem stref izolacji i zewnętrznych powierzchni dekoracyjnych.',
+        'Tworzywa ABS, PC i poliamid są izolatorami przepuszczającymi zakłócenia elektromagnetyczne. W STANIAX wykonujemy selektywną metalizację próżniową czystym aluminium 99,99% na wewnętrznych ściankach wyprasek (z maskowaniem stref izolacji) oraz zewnętrzne lakierowanie 2K PU. Projekty ekranujące EMI/RFI i techniczne realizujemy w trybie B+R po indywidualnych próbach na wzorcach klienta.',
       specs: [
-        { parameter: 'Funkcje inżynieryjne powłoki', value: 'Tłumienie zakłóceń EMI/RFI · rozpraszanie ładunków ESD · odprowadzanie ciepła' },
-        { parameter: 'Technologie aplikacyjne', value: 'Próżniowe napylanie Al w komorach wysokiej próżni + natrysk przewodzący HVLP' },
-        { parameter: 'Obsługiwane polimery obudów', value: 'PC/ABS uniepalniane (UL94 V-0), poliwęglan PC, PA6/PA66 GF, wydruki PA12' },
-        { parameter: 'Maskowanie selektywne', value: 'Szablony silikonowe i trzpienie chroniące gwinty, okna wyświetlaczy i złącza' },
-        { parameter: 'Przyczepność i kontrola jakości', value: 'ISO 2409 klasa Gt 0 · pomiar rezystancji powierzchniowej na partii referencyjnej' },
+        { parameter: 'Mechanizm działania warstwy', value: 'Ciągła przewodząca warstwa Al 99,99% (klatka Faradaya) + zewnętrzny lakier 2K' },
+        { parameter: 'Technologia aplikacyjna', value: 'Selektywne naparowanie próżniowe Al PVD + lakierowanie natryskowe HVLP' },
+        { parameter: 'Obsługiwane polimery obudów', value: 'ABS, PC/ABS, poliwęglan PC, PA6/PA66 (weryfikacja na próbce wtryskowej)' },
+        { parameter: 'Maskowanie selektywne', value: 'Szablony i zatyczki chroniące gwinty, okna wyświetlaczy i strefy izolacji' },
+        { parameter: 'Wdrożenie i kontrola', value: 'Próba technologiczna na detalach klienta + test przyczepności PN-EN ISO 2409' },
       ],
       sections: [
         {
-          heading: 'Lekka obudowa polimerowa z ekranowaniem metalu bez kosztów odlewów aluminiowych',
+          heading: 'Selektywna metalizacja próżniowa wnętrza obudowy polimerowej',
           paragraphs: [
-            'Konstruktorzy aparatury pomiarowej, sterowników przemysłowych, terminali płatniczych i urządzeń diagnostycznych często stają przed dylematem: ciężka obudowa z odlewu aluminiowego czy lekka wypraska z uniepalnianego PC/ABS wymagająca przejścia badań kompatybilności elektromagnetycznej EMC.',
-            'Selektywne napylenie warstwy czystego aluminium po wewnętrznej stronie obudowy w komorze próżniowej STANIAX lub aplikacja przewodzących systemów lakierniczych tworzy klatkę Faradaya przy zachowaniu minimalnej masy detalu oraz pełnej swobody lakierowania zewnętrznej strony korpusu w kolorach RAL/NCS.',
+            'Konstruktorzy urządzeń pomiarowych, sterowników przemysłowych i obudów elektroniki coraz częściej zastępują ciężkie korpusy metalowe lekkimi wypraskami z ABS lub PC/ABS. Napylenie ciągłej warstwy czystego aluminium po wewnętrznej stronie obudowy w komorze wysokiej próżni tworzy przewodzącą warstwę ekranującą przy minimalnej masie detalu.',
+            'Każde wdrożenie techniczne poprzedzamy w STANIAX analizą geometrii i próbą technologiczną na oryginalnych wypraskach klienta (ocena adhezji wg PN-EN ISO 2409, maskowania stref styku i zgodności podkładu), a w ramach jednego zlecenia możemy także polakierować zewnętrzną stronę obudowy lakierem 2K PU w palecie RAL/NCS.',
           ],
           bullets: [
-            'Brak kruchości i kąpieli kwasowych mogących uszkodzić wtopki mosiężne w wypraskach',
-            'Powłoki ESD zapobiegające przeskokom iskry i osadzaniu pyłu w strefach czystych oraz EPA',
-            'Jednoczesne lakierowanie zewnętrzne obudowy w systemie 2K PU (mat, struktura, Soft-Touch)',
+            'Suchy proces próżniowy bez kąpieli kwasowych naruszających metalowe wtopki gwintowane',
+            'Indywidualne przyrządy maskujące rozdzielające wnętrze przewodzące od powierzchni dekoracyjnej',
+            'Możliwość połączenia wewnętrznej warstwy Al PVD z zewnętrznym lakierowaniem mat / Soft-Touch / struktura',
           ],
         },
         {
-          heading: 'Obsługa krótkich i średnich serii B2B dla producentów elektroniki w UE',
+          heading: 'Indywidualne próby technologiczne i krótkie serie B2B w Józefowie',
           paragraphs: [
-            'W przeciwieństwie do gigantycznych linii nastawionych wyłącznie na miliony smartfonów, w zakładzie w Józefowie obsługujemy elastycznie serie od 50 do 20 000 obudów rocznie z krótkim czasem przezbrojenia przyrządów maskujących.',
+            'W zakładzie STANIAX w Józefowie obsługujemy elastycznie prototypy, wdrożenia B+R oraz krótkie i średnie serie obudów po uzgodnieniu wymagań technicznych i wykonaniu wzorców referencyjnych do badań EMC po stronie zamawiającego.',
           ],
         },
       ],
       applications: [
-        'Obudowy aparatury medycznej, laboratoryjnej i analizatorów diagnostycznych (PC/ABS UL94)',
-        'Korpusy czujników przemysłowych, radarów, sterowników PLC i terminali komunikacyjnych',
-        'Osłony podzespołów elektroniki pokładowej automotive, dronów i systemów awioniki',
-        'Pojemniki, tacki transportowe i uchwyty montażowe do stref chronionych EPA (ESD)',
+        'Obudowy aparatury pomiarowej, sterowników i urządzeń elektronicznych z ABS / PC-ABS',
+        'Korpusy czujników przemysłowych, modułów optycznych i paneli sterowniczych',
+        'Osłony wybranych podzespołów elektroniki motoryzacyjnej i oświetleniowej',
+        'Projekty badawczo-rozwojowe (B+R) wymagające selektywnego napylania aluminium',
       ],
       faq: [
         {
           q: 'Czy można zmetalizować wyłącznie wnętrze obudowy, a zewnątrz pomalować na matowy RAL?',
-          a: 'Tak - wykonujemy dedykowane osłony maskujące, dzięki którym wnętrze zyskuje warstwę przewodzącą, a strona widoczna estetyczny lakier 2K PU.',
+          a: 'Tak - po analizie rysunku 3D wykonujemy osłony maskujące, dzięki którym wnętrze zyskuje warstwę aluminium PVD, a strona widoczna estetyczny lakier 2K PU.',
         },
         {
-          q: 'Czy proces PVD nie deformuje obudów z uniepalnianego tworzywa PC/ABS V-0?',
-          a: 'Nie, napylanie próżniowe przebiega w niskiej temperaturze bezpiecznej dla cienkościennych wyprasek z wtopkami gwintowanymi.',
+          q: 'Czy proces PVD nie deformuje cienkościennych obudów z PC/ABS?',
+          a: 'Napylanie próżniowe przebiega w niskiej temperaturze bezpiecznej dla cienkościennych wyprasek z wtopkami gwintowanymi; parametry zawsze potwierdzamy na próbce.',
         },
         {
-          q: 'Czym różni się powłoka ekranująca EMI od powłoki antyelektrostatycznej ESD?',
-          a: 'Ekranowanie EMI wymaga wysokiej przewodności odbijającej fale radiowe, natomiast powłoka ESD posiada kontrolowaną rezystancję rozpraszającą ładunki bez nagłego wyładowania.',
+          q: 'Czy STANIAX przeprowadza certyfikowane pomiary tłumienności EMC/ESD?',
+          a: 'W zakładzie weryfikujemy przyczepność powłoki (PN-EN ISO 2409), ciągłość wizualną i grubość układu; pomiary tłumienności EMC lub rezystancji docelowego urządzenia wykonuje laboratorium po stronie klienta na bazie naszych próbek wzorcowych.',
         },
         {
           q: 'Jak szybko wyceniacie projekt na podstawie modelu 3D obudowy?',
-          a: 'Po przesłaniu pliku STEP/PDF i wymagań stref maskowania na metalizacja@staniax.pl przygotowujemy wycenę technologiczną w 24-48h.',
+          a: 'Po przesłaniu pliku STEP/PDF oraz opisu stref maskowania na metalizacja@staniax.pl przygotowujemy wstępną ocenę i propozycję próby w 24-48h.',
         },
       ],
       relatedLinks: [
@@ -761,66 +759,66 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       breadLabel: 'Powłoki EMI / RFI i ESD',
     },
     en: {
-      metaTitle: 'EMI/RFI Shielding & ESD Antistatic Coatings | STANIAX',
+      metaTitle: 'EMI/RFI Shielding & Enclosure Metallization | STANIAX',
       metaDesc:
-        'Selective high-vacuum PVD aluminum metallization and conductive ESD/EMI/RFI spray coatings for PC/ABS, PC, and PA electronics & medical enclosures at STANIAX.',
-      badge: 'Electronics & Medical: EMI / RFI / ESD',
-      polymerCode: 'Conductive Al PVD & ESD Topcoats (PC/ABS · PA)',
-      h1: 'EMI/RFI Shielding Metallization & ESD Antistatic Coatings on Plastics',
+        'Selective high-vacuum PVD aluminum metallization (99.99% Al) and technical 2K painting for ABS, PC, and PA electronics enclosures on individual B2B inquiry at STANIAX.',
+      badge: 'R&D & Electronics: Selective Al PVD',
+      polymerCode: 'Conductive 99.99% Al PVD on ABS / PC / PA (Trial-Based)',
+      h1: 'EMI/RFI Shielding Metallization & Technical Coating for Plastic Enclosures',
       subtitle:
-        'Selective internal Faraday-cage vacuum metallization and static-dissipative spray coatings for medical, industrial, and aerospace enclosures.',
-      directAnswerQuestion: 'How do you add EMI/RFI shielding and ESD dissipation to injection-molded plastic enclosures?',
+        'Selective internal high-vacuum 99.99% aluminum deposition and external 2K RAL finishing for industrial and electronic polymer housings - realized on individual B2B inquiry after technological trials.',
+      directAnswerQuestion: 'How can vacuum aluminum metallization add conductive shielding layers to plastic enclosures?',
       directAnswer:
-        'Because ABS, polycarbonate, and nylon are electrical insulators transparent to RF interference, STANIAX selectively deposits continuous 99.99% aluminum films inside high-vacuum PVD chambers or applies conductive/static-dissipative spray coatings (10⁵-10⁹ Ω/sq) while masking external cosmetic surfaces and isolation bosses.',
+        'Because ABS, polycarbonate, and polyamide are electrical insulators, selectively depositing a continuous 99.99% aluminum film onto internal housing walls inside a high-vacuum chamber creates a conductive Faraday-cage layer while external walls remain free for 2K RAL painting. At STANIAX, technical EMI/RFI coating projects are executed after individual sample trials.',
       specs: [
-        { parameter: 'Functional Performance', value: 'EMI/RFI attenuation · controlled ESD static bleed · zero dust attraction' },
-        { parameter: 'Deposition Technologies', value: 'High-vacuum planetary Al PVD + precision HVLP conductive spray' },
-        { parameter: 'Enclosure Polymers', value: 'Flame-retardant PC/ABS (UL94 V-0), optical PC, PA66 GF, MJF PA12' },
-        { parameter: 'Selective Masking', value: 'Custom silicone plugs/shields for brass inserts, displays & PCB standoffs' },
-        { parameter: 'Adhesion & Verification', value: 'ISO 2409 Class 0 cross-cut · surface resistance lot checks' },
+        { parameter: 'Functional Layer Mechanism', value: 'Continuous vacuum-deposited 99.99% aluminum layer + optional external 2K PU finish' },
+        { parameter: 'Deposition Technologies', value: 'Selective high-vacuum planetary Al PVD + HVLP spray painting' },
+        { parameter: 'Enclosure Polymers', value: 'ABS, PC/ABS, optical PC, PA6/PA66 (verified on client molding samples)' },
+        { parameter: 'Selective Masking', value: 'Custom plugs and shields protecting threads, display windows, and isolation zones' },
+        { parameter: 'Validation & QC', value: 'Pre-production technological trial + PN-EN ISO 2409 cross-cut adhesion check' },
       ],
       sections: [
         {
-          heading: 'Replacing Heavy Die-Cast Housings with Shielded Polymer Enclosures',
+          heading: 'Selective Internal Aluminum Metallization for Lightweight Polymer Housings',
           paragraphs: [
-            'Medical diagnostic instruments, industrial PLC controllers, and telecom sensors increasingly replace machined aluminum housings with lightweight UL94 V-0 PC/ABS moldings - provided internal surfaces pass EMC compliance.',
-            'Selective vacuum aluminum deposition and conductive coatings at STANIAX establish reliable grounding continuity across enclosure halves while allowing the exterior shell to be finished in custom 2K polyurethane RAL/NCS textures under the same roof.',
+            'Engineers developing measuring instruments, industrial controllers, and sensor enclosures often aim to replace heavy machined metal housings with injection-molded ABS or PC/ABS shells.',
+            'Selective high-vacuum aluminum deposition on internal surfaces provides a lightweight conductive metallic barrier without corrosive wet plating baths, while allowing the exterior shell to be finished in custom 2K polyurethane RAL/NCS textures at the same plant following sample approval.',
           ],
           bullets: [
-            'Dry vacuum process avoids acid etching baths that corrode molded-in brass inserts',
-            'Static-dissipative ESD finishes protect EPA assembly trays and cleanroom equipment',
-            'One-stop manufacturing: internal EMI shield + external 2K cosmetic topcoat in Józefów',
+            'Dry vacuum process avoids acid etching baths that can affect molded-in brass inserts',
+            'Custom masking fixtures separate internal conductive aluminum from external cosmetic areas',
+            'Combined internal Al PVD + external 2K matte, texture, or Soft-Touch finish under one roof',
           ],
         },
         {
-          heading: 'Agile Batch Sizes for European OEM Electronics Manufacturers',
+          heading: 'Trial-Based R&D & Agile B2B Batches Near Warsaw',
           paragraphs: [
-            'Unlike high-MOQ consumer-electronics lines, STANIAX supports agile B2B series from 50 to 20,000 housings per year with rapid masking fixture fabrication.',
+            'At our Józefów facility we support R&D pilot samples and small-to-medium B2B batches once geometry, masking requirements, and client-side EMC test samples have been mutually validated.',
           ],
         },
       ],
       applications: [
-        'Medical diagnostic analyzers, patient monitors, and laboratory instrument shells',
-        'Industrial IoT gateways, radar domes, ruggedized handhelds, and PLC housings',
-        'Automotive ECU covers, UAV/drone avionics pods, and optical sensor housings',
-        'ESD-safe assembly fixtures, component carriers, and cleanroom machine covers',
+        'Measuring instrument housings, industrial controllers, and electronic enclosures (ABS / PC-ABS)',
+        'Industrial sensor shells, optical housings, and control panels',
+        'Selected automotive electronics and lighting housing components',
+        'R&D prototyping projects requiring selective internal vacuum aluminum deposition',
       ],
       faq: [
         {
-          q: 'Can you metallize the inside of a housing for EMI while painting the outside in RAL matte?',
-          a: 'Yes, custom masking fixtures isolate the interior conductive layer while our HVLP booths coat the exterior in durable 2K polyurethane.',
+          q: 'Can you metallize the inside of a housing with aluminum while painting the outside in RAL matte?',
+          a: 'Yes - after reviewing your 3D drawing we build masking shields to keep the internal Al PVD layer separate from the external 2K polyurethane finish.',
         },
         {
-          q: 'Is flame-retardant UL94 V-0 PC/ABS safe in your PVD process?',
-          a: 'Yes, low-temperature vacuum deposition preserves dimensional tolerances and brass threaded inserts without heat warp.',
+          q: 'Is vacuum deposition safe for thin-walled PC/ABS enclosures?',
+          a: 'Low-temperature vacuum deposition is well suited to thin-walled housings with metal inserts; exact process settings are confirmed during sample trials.',
         },
         {
-          q: 'What is the difference between EMI shielding and ESD dissipative coatings?',
-          a: 'EMI shielding uses highly conductive metal layers to attenuate RF waves, whereas ESD coatings provide controlled mid-range resistance to bleed static safely without sparking.',
+          q: 'Does STANIAX issue certified EMC/ESD laboratory attenuation reports?',
+          a: 'In-house we verify coating adhesion (PN-EN ISO 2409), film thickness, and visual continuity; final EMC attenuation or ESD resistance compliance testing is carried out by the client or their accredited lab on our trial samples.',
         },
         {
-          q: 'How fast can STANIAX quote from a 3D STEP file?',
-          a: 'Send your STEP drawing and masking callouts to metalizacja@staniax.pl for an engineering quotation within 24-48 hours.',
+          q: 'How fast can STANIAX evaluate a 3D STEP enclosure file?',
+          a: 'Send your STEP drawing and masking callouts to metalizacja@staniax.pl for an engineering review and sample trial proposal within 24-48 hours.',
         },
       ],
       relatedLinks: [
@@ -832,69 +830,66 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       breadLabel: 'EMI / RFI & ESD Coatings',
     },
     de: {
-      metaTitle: 'EMI/RFI-Abschirmung & ESD-Beschichtung | STANIAX',
+      metaTitle: 'EMI/RFI-Abschirmung & Gehäuse-Metallisierung | STANIAX',
       metaDesc:
-        'Selektive PVD-Aluminium-Abschirmung (EMV/EMI/RFI) und ableitfähige ESD-Lackierung für Kunststoffgehäuse aus PC/ABS, PC und PA im Industriewerk STANIAX.',
-      badge: 'Elektronik & Medizintechnik: EMV / ESD',
-      polymerCode: 'Leitfähiges Al-PVD & ESD-Lacke (PC/ABS · PA)',
-      h1: 'EMV-, EMI- & RFI-Abschirmung sowie ableitfähige ESD-Beschichtung auf Kunststoffen',
+        'Selektive PVD-Aluminium-Innenmetallisierung (99,99 % Al) und technische 2K-Lackierung für Kunststoffgehäuse aus ABS, PC und PA auf individuelle B2B-Anfrage bei STANIAX.',
+      badge: 'F&E & Elektronik: Selektives Al-PVD',
+      polymerCode: 'Leitfähiges 99,99 % Al-PVD auf ABS / PC / PA (nach Bemusterung)',
+      h1: 'EMV-, EMI- & RFI-Abschirmung durch selektive Aluminium-Metallisierung auf Kunststoffen',
       subtitle:
-        'Selektive Innenmetallisierung im Hochvakuum und elektrostatisch ableitende Industrielacke für Elektronik-, Medizin- und Messgerätegehäuse.',
-      directAnswerQuestion: 'Wie erhalten Kunststoffgehäuse eine zuverlässige EMV-Abschirmung oder ESD-Ableitfähigkeit?',
+        'Selektive Innenmetallisierung im Hochvakuum mit 99,99 % Reinaluminium sowie äußere 2K-RAL-Lackierung für Elektronik- und Messgerätegehäuse - auf individuelle Anfrage nach technischer Bemusterung.',
+      directAnswerQuestion: 'Wie erhalten Kunststoffgehäuse durch Aluminium-PVD eine leitfähige Schirmschicht?',
       directAnswer:
-        'Da ABS, Polycarbonat und Polyamid elektrisch isolieren, bringt STANIAX auf Gehäuseinnenseiten eine geschlossene 99,99-%-Aluminiumschicht im industriellen Hochvakuum oder leitfähige bzw. ESD-ableitende Lacksysteme (10⁵-10⁹ Ω/sq) auf - inklusive präziser Maskierung von Isolationsdom- und Außensichtflächen.',
+        'Da ABS, Polycarbonat und Polyamid elektrisch isolieren, erzeugt eine selektiv auf die Gehäuseinnenseite aufgedampfte 99,99-%-Aluminiumschicht im Hochvakuum eine leitfähige Schirmfläche, während die Außenseite für 2K-RAL-Lackierungen frei bleibt. Technische EMV-/EMI-Projekte realisiert STANIAX nach individueller Erstbemusterung auf Originalteilen.',
       specs: [
-        { parameter: 'Technische Schutzfunktion', value: 'EMV-/HF-Störstrahlungsdämpfung · kontrollierte ESD-Ladungsableitung' },
-        { parameter: 'Applikationsverfahren', value: 'Selektive Planeten-Vakuummetallisierung + HVLP-Leitlackierung' },
-        { parameter: 'Gehäusewerkstoffe', value: 'Flammschutz-PC/ABS (UL94 V-0), PC, PA6/PA66 GF sowie PA12-3D-Druck' },
-        { parameter: 'Maskiertechnik', value: 'Maßgefertigte Silikonabdeckungen für Gewindebuchsen, Fenster & Dichtstege' },
-        { parameter: 'Qualitätsprüfung', value: 'Gitterschnitt DIN EN ISO 2409 Gt 0 · Oberflächenwiderstandsprüfung je Los' },
+        { parameter: 'Technische Funktionsschicht', value: 'Geschlossene vakuumaufgedampfte 99,99-%-Aluminiumschicht + optionaler 2K-Außenlack' },
+        { parameter: 'Applikationsverfahren', value: 'Selektive Planeten-Vakuummetallisierung (Al-PVD) + HVLP-Spritzlackierung' },
+        { parameter: 'Gehäusewerkstoffe', value: 'ABS, PC/ABS, PC, PA6/PA66 (Freigabe nach Bemusterung am Originalteil)' },
+        { parameter: 'Maskiertechnik', value: 'Maßgefertigte Abdeckungen für Gewindebuchsen, Sichtfenster und Isolationszonen' },
+        { parameter: 'Qualitätsprüfung', value: 'Technische Vorbemusterung + Gitterschnittprüfung nach DIN EN ISO 2409' },
       ],
       sections: [
         {
-          heading: 'Leichte Kunststoffgehäuse EMV-gerecht ausrüsten statt schwerem Aluminiumdruckguss',
+          heading: 'Leichte Kunststoffgehäuse gezielt innen metallisieren',
           paragraphs: [
-            'Hersteller von Medizingeräten, Industriesteuerungen, Sensorik und Funkmodulen ersetzen schwere Metallgehäuse zunehmend durch flammgeschützte PC/ABS-Spritzgussteile. Damit diese Baugruppen die EMV-Prüfung bestehen, erzeugt eine innere PVD-Aluminiumschicht oder Leitlackierung einen wirksamen Faradayschen Käfig.',
-            'Weil das trockene Vakuumverfahren bei STANIAX ohne aggressive Beizbäder auskommt, bleiben bereits eingepresste Messing-Gewindeeinsätze und empfindliche Schnappverbindungen vollkommen unversehrt.',
-            'Parallel lackieren wir im selben Durchlauf die äußeren Sichtflächen Ihrer Gehäuse in abriebfesten 2K-PUR-Farbtönen nach RAL, NCS oder kundenspezifischer Feinstruktur - komplett montagefertig aus einer Hand.',
+            'Hersteller von Messgeräten, Industriesteuerungen und Sensorgehäusen setzen zunehmend auf leichte ABS- oder PC/ABS-Spritzgussteile anstelle schwerer Metallgehäuse. Eine gezielt auf der Innenseite aufgebrachte PVD-Aluminiumschicht schafft eine leitfähige Metalloberfläche bei minimalem Gewicht.',
+            'Weil das trockene Vakuumverfahren bei STANIAX ohne aggressive Beizbäder auskommt, bleiben bereits eingepresste Messing-Gewindeeinsätze und empfindliche Schnappverbindungen unversehrt. Parallel lackieren wir auf Wunsch die äußeren Sichtflächen im selben Auftrag in abriebfesten 2K-PUR-Farbtönen nach RAL oder NCS.',
           ],
           bullets: [
-            'Sichere Kontaktierung an Gehäusedichtkanten und Erdungspunkten',
-            'Ableitfähige ESD-Oberflächen gegen Funkenüberschlag und Staubanziehung in EPA-Zonen',
-            'Wirtschaftliche Vorrichtungskosten bereits für mittelgroße Industrieserien ab 50 Stück',
+            'Trockenes Hochvakuumverfahren ohne säurehaltige Galvanikbäder',
+            'Passgenaue Maskierung trennt innere Aluminiumschicht von dekorativen Außenflächen',
+            'Kombination aus innerer Al-PVD-Schicht und äußerer 2K-Lackierung (Matt, Struktur, Soft-Touch)',
           ],
         },
         {
-          heading: 'Schnelle technische Auslegung anhand Ihrer STEP-Zeichnung',
+          heading: 'Technische Erstbemusterung anhand Ihrer STEP-Zeichnung',
           paragraphs: [
-            'Unser Ingenieurteam in Józefów konzipiert anhand Ihrer 3D-Daten binnen weniger Tage passgenaue Abschattungsmasken und liefert Klein- wie Großserien zuverlässig in den gesamten DACH-Raum.',
-            'Bei zweiteiligen Elektronikgehäusen legen wir besonderes Augenmerk auf eine niederohmige Überlappungszone entlang von Nut-und-Feder-Stegen sowie rund um Metallgewindebuchsen, damit Ober- und Unterschale im verschraubten Zustand eine lückenlose Schirmhülle bilden. Kritische Kriechstrecken zu Hochspannungs- oder Antennenbereichen bleiben durch formstabile Silikonmasken scharfkantig isoliert.',
-            'Jedes gefertigte Serienlos wird vor dem Versand stichprobenartig auf Schichthaftung nach DIN EN ISO 2409 sowie auf definierten Oberflächenwiderstand zwischen Messpunkten dokumentiert. Die Rücklieferung erfolgt einzelteilgeschützt in ESD-gerechten Verpackungseinheiten direkt an Ihr Montagewerk in Deutschland, Österreich oder Polen.',
+            'Unser Technologieteam in Józefów prüft anhand Ihrer 3D-Daten die Maskierbarkeit, erstellt Musterteile zur Freigabe für Ihre kundenseitigen EMV-Prüfungen und kalkuliert Klein- sowie Mittelserien transparent.',
           ],
         },
       ],
       applications: [
-        'Gehäuse für Labordiagnostik, Patientenmonitore und bildgebende Medizintechnik',
-        'Industrie-PCs, SPS-Steuerungen, Funkterminals und Messgerätegehäuse',
-        'Kfz-Steuergeräteabdeckungen, Drohnenelektronik und optische Sensormodule',
-        'ESD-Werkstückträger, Montageschalen und Abdeckungen für EPA-Fertigungslinien',
+        'Gehäuse für Messgeräte, Industriesteuerungen und Elektronikmodule aus ABS / PC-ABS',
+        'Sensorgehäuse, optische Abdeckungen und Bedienpanels',
+        'Ausgewählte Gehäusekomponenten in der Fahrzeug- und Lichtelektronik',
+        'F&E-Projekte mit selektiver Innenmetallisierung aus Reinaluminium',
       ],
       faq: [
         {
-          q: 'Können Gehäuse innen EMV-metallisiert und außen farbig nach RAL lackiert werden?',
-          a: 'Ja, durch passgenaue Maskiervorrichtungen kombinieren wir innere Abschirmschichten und äußere 2K-Designlackierungen in einem abgestimmten Fertigungsauftrag.',
+          q: 'Können Gehäuse innen mit Aluminium metallisiert und außen nach RAL lackiert werden?',
+          a: 'Ja, anhand Ihrer 3D-Daten fertigen wir Maskiervorrichtungen, um die innere Al-PVD-Schicht sauber von der äußeren 2K-Lackierung zu trennen.',
         },
         {
-          q: 'Verträgt flammgeschütztes PC/ABS (UL94 V-0) die Vakuumbeschichtung?',
-          a: 'Ja, unsere Niedertemperatur-Prozessführung schützt dünnwandige Gehäuse und eingepresste Metallbuchsen zuverlässig vor Verzug.',
+          q: 'Vertragen dünnwandige PC/ABS-Gehäuse die Vakuumbeschichtung?',
+          a: 'Die Niedertemperatur-Prozessführung schont dünnwandige Gehäuse und Metallbuchsen; die genauen Parameter bestätigen wir stets in einer Vorbemusterung.',
         },
         {
-          q: 'Worin liegt der Unterschied zwischen EMV-Schirmung und ESD-Lackierung?',
-          a: 'EMV-Schichten reflektieren und dämpfen hochfrequente Wellen durch hohe Leitfähigkeit, während ESD-Lacke statische Aufladung kontrolliert und funkenfrei ableiten.',
+          q: 'Führt STANIAX akkreditierte EMV- oder ESD-Dämpfungsmessungen durch?',
+          a: 'Im Werk prüfen wir Haftfestigkeit nach DIN EN ISO 2409, Schichtaufbau und visuelle Durchgängigkeit; die abschließende EMV-/ESD-Geräteprüfung erfolgt kundenseitig bzw. im Prüflabor anhand unserer Musterteile.',
         },
         {
-          q: 'Wie schnell erhalten deutsche OEM-Kunden ein Angebot nach STEP-Daten?',
-          a: 'Senden Sie Ihre 3D-Daten samt Maskierbereichen an metalizacja@staniax.pl - wir kalkulieren Ihr Angebot innerhalb von 24-48 Stunden.',
+          q: 'Wie schnell erhalten OEM-Kunden eine Einschätzung nach STEP-Daten?',
+          a: 'Senden Sie Ihre 3D-Daten samt Maskierbereichen an metalizacja@staniax.pl - wir erstellen innerhalb von 24-48 Stunden eine technische Einschätzung und ein Bemusterungsangebot.',
         },
       ],
       relatedLinks: [
