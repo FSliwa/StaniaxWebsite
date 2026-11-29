@@ -63,6 +63,8 @@
    - PL: [Lakierowanie tworzyw sztucznych - metody i dobór lakieru](https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych)
 5. **PVD Coating - Thermal Evaporation vs. Sputtering in Vacuum Metallization:**
    - PL: [Powłoka PVD: naparowanie termiczne a sputtering](https://www.staniax.pl/news/powloka-pvd-sputtering-roznice)
+6. **Hexavalent Chromium Cr(VI) Under REACH - Vacuum Metallization as an Alternative:**
+   - PL: [Chrom sześciowartościowy - czy metalizacja próżniowa to alternatywa?](https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa)
 
 ## Pricing, Interactive Calculator & Local Production Hub (PL / EN / DE)
 1. **Headlight Reflector Restoration Pricing & Calculator (from 150 PLN / unit, 3-5 year durability):**

@@ -5,7 +5,7 @@ import type { BlogArticle } from './types'
 const article: BlogArticle = {
   "slug": "/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa",
   "lang": "pl",
-  "heading": "Chrom sześciowartościowy – czy metalizacja próżniowa to alternatywa?",
+  "heading": "Chrom sześciowartościowy - czy metalizacja próżniowa to alternatywa?",
   "metaTitle": "Chrom sześciowartościowy a metalizacja próżniowa | STANIAX",
   "metaDescription": "Chrom sześciowartościowy pod lupą REACH. Sprawdź, kiedy metalizacja próżniowa to realna i ekologiczna alternatywa dla chromowania detali.",
   "lead": "Chrom sześciowartościowy od lat należy do najściślej regulowanych substancji w europejskiej galwanice, a zapowiadane ograniczenie w ramach REACH sprawia, że producenci coraz częściej szukają rozwiązań na zapas. Dla dekoracyjnych detali z tworzyw sztucznych realną alternatywą bywa metalizacja próżniowa, czyli naparowanie cienkiej warstwy aluminium w komorze próżniowej, bez kąpieli zawierających związki Cr(VI). Nie jest to jednak automatyczna zamiana złej technologii na dobrą, bo ekologia procesów wykończeniowych zależy także od lakierów, energii i sposobu zagospodarowania odpadów.",
@@ -102,7 +102,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Raport przygotowany dla Europejskiej Agencji Chemikaliów (ECHA) stwierdza, że Cr(VI) powoduje nowotwory płuc u ludzi i zwierząt przy narażeniu inhalacyjnym. Ten sam dokument wskazuje, że analizowane związki Cr(VI) są sklasyfikowane jako rakotwórcze kategorii 1A lub 1B według rozporządzenia CLP, a trójtlenek chromu – w kategorii 1A. Zgłoszenia w bazie klasyfikacji ECHA dla kwasu chromowego obejmują ponadto działanie mutagenne, działanie uczulające na skórę i drogi oddechowe, działanie żrące oraz toksyczność dla organizmów wodnych."
+      "text": "Raport przygotowany dla Europejskiej Agencji Chemikaliów (ECHA) stwierdza, że Cr(VI) powoduje nowotwory płuc u ludzi i zwierząt przy narażeniu inhalacyjnym. Ten sam dokument wskazuje, że analizowane związki Cr(VI) są sklasyfikowane jako rakotwórcze kategorii 1A lub 1B według rozporządzenia CLP, a trójtlenek chromu - w kategorii 1A. Zgłoszenia w bazie klasyfikacji ECHA dla kwasu chromowego obejmują ponadto działanie mutagenne, działanie uczulające na skórę i drogi oddechowe, działanie żrące oraz toksyczność dla organizmów wodnych."
     },
     {
       "type": "p",
@@ -220,7 +220,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Wyjątki z załącznika II dyrektywy ELV dla powłok antykorozyjnych obejmują jedynie części zamienne do pojazdów wprowadzonych do obrotu przed 1 lipca 2007 roku, a dla połączeń śrubowych podwozia – przed 1 lipca 2008 roku. Dla Cr(VI) przyjęto tolerancję do 0,1% wagowo w materiale jednorodnym."
+      "text": "Wyjątki z załącznika II dyrektywy ELV dla powłok antykorozyjnych obejmują jedynie części zamienne do pojazdów wprowadzonych do obrotu przed 1 lipca 2007 roku, a dla połączeń śrubowych podwozia - przed 1 lipca 2008 roku. Dla Cr(VI) przyjęto tolerancję do 0,1% wagowo w materiale jednorodnym."
     },
     {
       "type": "h3",
@@ -377,7 +377,7 @@ const article: BlogArticle = {
     {
       "type": "h2",
       "id": "ekologia-w-praktyce-co-metalizacja-prozniowa-zmienia-w-procesie-a-czego-nie",
-      "text": "Ekologia w praktyce – co metalizacja próżniowa zmienia w procesie, a czego nie?"
+      "text": "Ekologia w praktyce - co metalizacja próżniowa zmienia w procesie, a czego nie?"
     },
     {
       "type": "p",
@@ -413,7 +413,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Uzyskanie wysokiej próżni wymaga pomp i zasilania, a utwardzanie lakierów – ciepła lub promieniowania UV. Uczciwe porównanie zużycia energii z galwaniką wymagałoby analizy cyklu życia konkretnego wyrobu, bo zależy od wielkości wsadu, czasu cyklu i sposobu suszenia. Dlatego nie podajemy tu liczb, których nie da się rzetelnie uogólnić."
+      "text": "Uzyskanie wysokiej próżni wymaga pomp i zasilania, a utwardzanie lakierów - ciepła lub promieniowania UV. Uczciwe porównanie zużycia energii z galwaniką wymagałoby analizy cyklu życia konkretnego wyrobu, bo zależy od wielkości wsadu, czasu cyklu i sposobu suszenia. Dlatego nie podajemy tu liczb, których nie da się rzetelnie uogólnić."
     },
     {
       "type": "p",
@@ -575,12 +575,12 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Najczęstszym błędem jest przeniesienie specyfikacji chromu galwanicznego jeden do jednego, bez analizy, które wymagania są naprawdę potrzebne. Drugim jest pominięcie lakieru w ocenie środowiskowej, co prowadzi do zbyt optymistycznych deklaracji. Trzecim – brak testów na rzeczywistych detalach, a nie tylko na płytkach próbnych."
+      "text": "Najczęstszym błędem jest przeniesienie specyfikacji chromu galwanicznego jeden do jednego, bez analizy, które wymagania są naprawdę potrzebne. Drugim jest pominięcie lakieru w ocenie środowiskowej, co prowadzi do zbyt optymistycznych deklaracji. Trzecim - brak testów na rzeczywistych detalach, a nie tylko na płytkach próbnych."
     },
     {
       "type": "h2",
       "id": "ekologiczna-alternatywa-dla-chromu-szesciowartosciowego-bez-greenwashingu",
-      "text": "Ekologiczna alternatywa dla chromu sześciowartościowego – bez greenwashingu"
+      "text": "Ekologiczna alternatywa dla chromu sześciowartościowego - bez greenwashingu"
     },
     {
       "type": "p",
@@ -640,7 +640,7 @@ const article: BlogArticle = {
       "url": "https://www.echa.europa.eu/documents/10162/17233/carcinogenicity_dose_response_cr_vi_report_en.pdf/7158ab67-0801-4307-bf5b-30c75c15518e"
     },
     {
-      "label": "ECHA, baza klasyfikacji i oznakowania – kwas chromowy",
+      "label": "ECHA, baza klasyfikacji i oznakowania - kwas chromowy",
       "url": "https://echa.europa.eu/fr/information-on-chemicals/cl-inventory-database/-/discli/substance/external/100.028.910"
     },
     {
@@ -648,7 +648,7 @@ const article: BlogArticle = {
       "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1517613"
     },
     {
-      "label": "Dyrektywa (UE) 2017/2398, załącznik – wartości dopuszczalne",
+      "label": "Dyrektywa (UE) 2017/2398, załącznik - wartości dopuszczalne",
       "url": "https://legislation.gov.uk/eudr/2017/2398/annex/paragraph/1?view=plain"
     },
     {
@@ -698,7 +698,7 @@ const article: BlogArticle = {
   ],
   "related": [
     {
-      "label": "Metalizacja próżniowa vs galwanizacja – porównanie technologii",
+      "label": "Metalizacja próżniowa vs galwanizacja - porównanie technologii",
       "url": "/porownanie/metalizacja-prozniowa-vs-galwanizacja"
     },
     {
@@ -706,7 +706,7 @@ const article: BlogArticle = {
       "url": "/news/lakierowanie-tworzyw-sztucznych"
     },
     {
-      "label": "Powłoka PVD – naparowanie a sputtering",
+      "label": "Powłoka PVD - naparowanie a sputtering",
       "url": "/news/powloka-pvd-sputtering-roznice"
     },
     {

@@ -2,9 +2,10 @@
 import type { BlogArticle } from './types'
 import post0 from './lakierowanie-tworzyw-sztucznych'
 import post1 from './powloka-pvd-sputtering-roznice'
+import post2 from './chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa'
 
 /** Wszystkie artykuły, od najnowszego. */
-export const BLOG_POSTS: BlogArticle[] = [post0, post1].sort((a, b) =>
+export const BLOG_POSTS: BlogArticle[] = [post0, post1, post2].sort((a, b) =>
   b.datePublished.localeCompare(a.datePublished),
 )
 
