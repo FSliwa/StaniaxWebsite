@@ -71,6 +71,10 @@
    - PL: [Chrom sześciowartościowy - czy metalizacja próżniowa to alternatywa?](https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa)
    - EN: [Hexavalent Chromium Cr(VI) REACH Ban & PVD Alternative](https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative)
    - DE: [Sechswertiges Chrom Cr(VI) unter REACH & Vakuummetallisierung](https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative)
+7. **Vacuum Metallization Case Studies - B2B Coating Projects Across Industries:**
+   - PL: [Case study metalizacji próżniowej - realizacje dla różnych branż](https://www.staniax.pl/news/case-study-metalizacja-prozniowa-realizacje-branze)
+   - EN: [Vacuum Metallization Case Studies Across B2B Industries](https://www.staniax.pl/en/news/vacuum-metallization-case-studies-industries)
+   - DE: [Fallstudien Vakuummetallisierung nach Industriebranchen](https://www.staniax.pl/de/news/vakuummetallisierung-fallstudien-branchen)
 
 ## Pricing, Interactive Calculator & Local Production Hub (PL / EN / DE)
 1. **Headlight Reflector Restoration Pricing & Calculator (from 150 PLN / unit, 3-5 year durability):**

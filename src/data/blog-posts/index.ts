@@ -8,18 +8,24 @@ import post1De from './powloka-pvd-sputtering-roznice-de'
 import post2Pl from './chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa'
 import post2En from './chrom-szesciowartosciowy-en'
 import post2De from './chrom-szesciowartosciowy-de'
+import post3Pl from './case-study-metalizacja-prozniowa-realizacje-branze'
+import post3En from './case-study-metalizacja-prozniowa-realizacje-branze-en'
+import post3De from './case-study-metalizacja-prozniowa-realizacje-branze-de'
 
 /** Wszystkie artykuły eksperckie (PL / EN / DE), posortowane od najnowszego. */
 export const BLOG_POSTS: BlogArticle[] = [
+  post3Pl,
+  post3En,
+  post3De,
+  post2Pl,
+  post2En,
+  post2De,
   post0Pl,
   post0En,
   post0De,
   post1Pl,
   post1En,
   post1De,
-  post2Pl,
-  post2En,
-  post2De,
 ].sort((a, b) => b.datePublished.localeCompare(a.datePublished))
 
 export function getBlogPost(slug: string): BlogArticle | undefined {

@@ -2,6 +2,16 @@
 // używana w routingu, przełączniku języka, hreflang oraz generatorze map witryny.
 export const BLOG_POST_GROUPS: Array<{ pl: string; en: string; de: string }> = [
   {
+    pl: '/news/case-study-metalizacja-prozniowa-realizacje-branze',
+    en: '/en/news/vacuum-metallization-case-studies-industries',
+    de: '/de/news/vakuummetallisierung-fallstudien-branchen',
+  },
+  {
+    pl: '/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa',
+    en: '/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative',
+    de: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
+  },
+  {
     pl: '/news/lakierowanie-tworzyw-sztucznych',
     en: '/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409',
     de: '/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409',
@@ -10,11 +20,6 @@ export const BLOG_POST_GROUPS: Array<{ pl: string; en: string; de: string }> = [
     pl: '/news/powloka-pvd-sputtering-roznice',
     en: '/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization',
     de: '/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung',
-  },
-  {
-    pl: '/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa',
-    en: '/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative',
-    de: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
   },
 ]
 
