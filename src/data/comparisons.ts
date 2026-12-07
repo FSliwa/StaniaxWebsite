@@ -94,7 +94,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       metaDesc:
         'Porównanie inżynieryjne PVD i galwanizacji plastiku: grubość warstw 50-150 nm, zgodność REACH, obróbka ABS/PP/szkła oraz koszty serii B2B w STANIAX.',
       badge: 'Porównanie technologii B2B',
-      h1: 'Metalizacja próżniowa PVD vs galwanizacja tworzyw sztucznych',
+      h1: 'Metalizacja próżniowa PVD vs galwanizacja tworzyw sztucznych i galwanizacja plastiku',
       subtitle:
         'Analiza techniczna i ekonomiczna dwóch przemysłowych metod nadawania metalicznej powłoki na plastikach i kompozytach.',
       sideALabel: 'Metalizacja próżniowa PVD (STANIAX)',

@@ -180,7 +180,7 @@ export const LEGAL_DATA = {
         ],
       },
       de: {
-        title: 'Cookie-Richtlinie | STANIAX',
+        title: 'Cookie-Richtlinie (TDDDG & DSGVO) | STANIAX',
         desc: 'Cookie-Richtlinie der STANIAX Sp. z o.o. (staniax.pl): Informationen zu Local Storage, Google Consent Mode v2, GA4-Analyse und § 25 TDDDG.',
         h1: 'Cookie- und Local-Storage-Richtlinie für staniax.pl',
         lead: 'Diese Richtlinie erläutert den Einsatz von Cookies, lokalem Browser-Speicher (localStorage) und dem Google Consent Mode v2 auf staniax.pl gemäß § 25 TDDDG (Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz), Art. 399 des polnischen Gesetzes über elektronische Kommunikation (PKE) sowie der DSGVO.',

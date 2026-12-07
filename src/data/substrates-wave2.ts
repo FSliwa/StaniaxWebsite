@@ -38,7 +38,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         'Regeneracja wypalonych odbłyśników i soczewek reflektorów Bi-Xenon, Xenon (Hella, Valeo, Koito) oraz lamp LED: PVD od 150 zł/szt., trwałość 3-5 lat.',
       badge: 'Optyka Automotive: Bi-Xenon / LED / H7',
       polymerCode: 'BMC / Magnez / Stal / PC-HT',
-      h1: 'Regeneracja soczewek reflektorów Bi-Xenon, lamp ksenonowych i LED',
+      h1: 'Regeneracja soczewek reflektorów Bi-Xenon, regeneracja lamp Xenon i LED',
       subtitle:
         'Próżniowe napylanie aluminium 99,99% z powłoką ochronną UV dla wypalonych odbłyśników projektorowych Hella, Valeo, Bosch AL, ZKW oraz Koito.',
       directAnswerQuestion: 'Jak przebiega regeneracja wypalonego odbłyśnika soczewki Bi-Xenon lub lampy LED?',
@@ -53,14 +53,14 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       ],
       sections: [
         {
-          heading: 'Diagnostyka wypalonego odbłyśnika: dlaczego wymiana żarników Xenon nie pomaga?',
+          heading: 'Wypalony odbłyśnik soczewki: dlaczego sama wymiana żarników Xenon nie pomaga?',
           paragraphs: [
             'Kierowcy zlecający hasła „regeneracja lamp xenon” lub „wypalony odbłyśnik” często wcześniej kupują komplet drogich żarników D1S/D2S i ze zdziwieniem odkrywają, że światła mijania nadal nie oświetlają mokrej jezdni. Przyczyną jest degradacja lustrzanej warstwy w górnej części czaszy soczewki - dokładnie tam, gdzie skupia się największa temperatura łuku elektrycznego i promieniowanie UV.',
             'Szczególnie podatne na zmatowienie są fabryczne projektory Koito (Toyota Avensis T25/T27, Lexus IS/RX), Valeo (VW Passat B6, Audi A4/Q7), Hella E55 (Audi A6 C6, BMW E60/E65, Mercedes W211) oraz ZKW. Napylanie świeżego aluminium PVD w komorze STANIAX całkowicie eliminuje brązowy nalot i przywraca fabryczny zasięg wiązki.',
           ],
           bullets: [
             'Zachowanie 100% fabrycznej homologacji ECE oraz mechanizmów skrętnych AFS / Dynamic',
-            'Czyszczenie optyczne szklanej soczewki z mlecznego osadu w cenie przeglądu modułu',
+            'Czyszczenie optyczne dostarczonej szklanej soczewki z mlecznego osadu przed montażem w warsztacie',
             'Bezpieczna wysyłka samych wymontowanych projektorów kurierem z całej Polski do Józefowa',
           ],
         },
@@ -544,7 +544,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
     en: {
       metaTitle: '3D Print Metallization (PVD) & Coating SLS/SLA | STANIAX',
       metaDesc:
-        'Industrial PVD vacuum metallization and 2K/UV coating for 3D-printed prototypes and show mockups (SLA/DLP resins, prepared SLS/FDM): chrome, gold-tinted & RAL finishes.',
+        'Industrial PVD vacuum metallization & 2K/UV coating for 3D-printed prototypes (SLA/DLP resins, prepared SLS/FDM): chrome, gold-tinted & RAL finishes.',
       badge: 'Additive Manufacturing Post-Processing',
       polymerCode: 'SLA/DLP Resins · Prepared SLS PA12 · ABS/ASA',
       h1: 'PVD Vacuum Metallization & Industrial Coating for 3D-Printed Parts',
@@ -756,12 +756,12 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         { label: 'Matryca: Powlekanie tworzywa ABS i PC/ABS', path: '/rozwiazania/powlekanie-tworzywa-abs' },
         { label: 'Matryca: Wydruki 3D SLS / SLA', path: '/rozwiazania/metalizacja-wydrukow-3d-sls-sla' },
       ],
-      breadLabel: 'Powłoki EMI / RFI i ESD',
+      breadLabel: 'Ekranowanie EMI / RFI (PVD)',
     },
     en: {
       metaTitle: 'EMI/RFI Shielding & Enclosure Metallization | STANIAX',
       metaDesc:
-        'Selective high-vacuum PVD aluminum metallization (99.99% Al) and technical 2K painting for ABS, PC, and PA electronics enclosures on individual B2B inquiry at STANIAX.',
+        'Selective high-vacuum PVD aluminum metallization (99.99% Al) & 2K RAL painting for ABS, PC, and PA electronics enclosures on B2B inquiry at STANIAX.',
       badge: 'R&D & Electronics: Selective Al PVD',
       polymerCode: 'Conductive 99.99% Al PVD on ABS / PC / PA (Trial-Based)',
       h1: 'EMI/RFI Shielding Metallization & Technical Coating for Plastic Enclosures',
@@ -827,12 +827,12 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         { label: 'Substrate: ABS & PC/ABS Coating', path: '/en/solutions/abs-plastic-coating-pvd' },
         { label: 'Solution: 3D Print Metallization', path: '/en/solutions/3d-print-metallization-sls-sla' },
       ],
-      breadLabel: 'EMI / RFI & ESD Coatings',
+      breadLabel: 'EMI / RFI Shielding (PVD)',
     },
     de: {
       metaTitle: 'EMI/RFI-Abschirmung & Gehäuse-Metallisierung | STANIAX',
       metaDesc:
-        'Selektive PVD-Aluminium-Innenmetallisierung (99,99 % Al) und technische 2K-Lackierung für Kunststoffgehäuse aus ABS, PC und PA auf individuelle B2B-Anfrage bei STANIAX.',
+        'Selektive PVD-Aluminium-Innenmetallisierung (99,99 % Al) & 2K-Lackierung für Kunststoffgehäuse aus ABS, PC und PA auf individuelle B2B-Anfrage bei STANIAX.',
       badge: 'F&E & Elektronik: Selektives Al-PVD',
       polymerCode: 'Leitfähiges 99,99 % Al-PVD auf ABS / PC / PA (nach Bemusterung)',
       h1: 'EMV-, EMI- & RFI-Abschirmung durch selektive Aluminium-Metallisierung auf Kunststoffen',
@@ -898,7 +898,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         { label: 'Material: ABS & PC/ABS beschichten', path: '/de/loesungen/abs-kunststoff-beschichtung' },
         { label: 'Lösung: 3D-Druck Metallisierung', path: '/de/loesungen/3d-druck-metallisierung-sls-sla' },
       ],
-      breadLabel: 'EMV- & ESD-Beschichtung',
+      breadLabel: 'EMV-Abschirmung (PVD)',
     },
   },
 }

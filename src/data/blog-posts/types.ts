@@ -30,7 +30,13 @@ export interface BlogLink {
 export interface BlogArticle {
   /** Adres strony, np. '/news/lakierowanie-tworzyw-sztucznych' */
   slug: string
-  lang: 'pl'
+  lang: 'pl' | 'en' | 'de'
+  /** Odpowiedniki językowe artykułu do tagów hreflang i przełącznika języka */
+  alternates?: {
+    pl: string
+    en: string
+    de: string
+  }
   /** Tytuł H1 */
   heading: string
   metaTitle: string

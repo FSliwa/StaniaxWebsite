@@ -104,7 +104,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "Werk Józefów bei Warschau · Schneller EU-Kurierversand (DE / AT / PL)",
     h1: "Scheinwerfer Reflektor neu bedampfen & Scheinwerfer Aufbereitung",
-    lead: "Wir stellen die werkseitige Lichtleistung von PKW-, Motorrad- und Oldtimer-Scheinwerfern wieder her. Beim Scheinwerfer Reflektor neu bedampfen (Reflektor neu beschichten) und der Scheinwerfer Aufbereitung im Werk STANIAX entfernen wir die verbrannte Altschicht chemisch, tragen einen bis 220°C hitzebeständigen Grundlack auf und bedampfen den Reflektor im Hochvakuum (PVD) mit 99,99% reinem Aluminium inklusive UV-Schutzversiegelung.",
+    lead: "Wir stellen die werkseitige Lichtleistung von PKW-, Motorrad- und Oldtimer-Scheinwerfern wieder her. Beim Scheinwerfer Reflektor neu bedampfen (Scheinwerfer Reflektor neu beschichten, Xenon Reflektor neu beschichten bzw. Scheinwerfer neu bedampfen) und der Scheinwerfer Aufbereitung im Werk STANIAX entfernen wir die verbrannte Altschicht chemisch, tragen einen bis 220°C hitzebeständigen Grundlack auf und bedampfen den ausgebauten Reflektor im Hochvakuum (PVD) mit 99,99% reinem Aluminium inklusive UV-Schutzversiegelung.",
     ctaPrimaryLabel: "Reflektor-Aufbereitung anfragen →",
     ctaSecondaryLabel: "Preisliste & Leistungsumfang ansehen ↓",
     heroImageKey: "reflectorsHero",
@@ -251,7 +251,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: "02",
           title: "Hochtemperatur-Grundierung (Base Coat 220°C)",
-          desc: "In der Reinraumkabine applizieren wir einen ausgleichenden Thermolack für bis zu 220°C Dauerbelastung und härten ihn im Ofen aus.",
+          desc: "In der staubfreien, gefilterten Lackierkabine applizieren wir einen ausgleichenden Thermolack für bis zu 220°C Dauerbelastung und härten ihn im Ofen aus.",
           param: "Hitzebeständig bis 220°C",
         },
         {
@@ -636,7 +636,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           title:
             "Schützender Decklack (Klar-Chrom oder eingefärbt in Gold/Kupfer/Titan)",
           description:
-            "Schützt das empfindliche Aluminium vor Abrieb, Korrosion, Parfüwalkohol und UV-Licht. Transparente Metallkomplexfarbstoffe erzeugen Gold-, Kupfer- oder Schwarzchromtöne.",
+            "Schützt das empfindliche Aluminium vor Abrieb, Korrosion, Parfümalkohol und UV-Licht. Transparente Metallkomplexfarbstoffe erzeugen Gold-, Kupfer- oder Schwarzchromtöne.",
           specs: [
             {
               label: "Schichtdicke Top Coat",
@@ -1166,7 +1166,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Was kostet das Verchromen von Kunststoffteilen?",
-          a: "In der B2B-Serienfertigung richtet sich der Stückpreis nach der Bauteilgröße (Bestückungsdichte auf der Vakuumtrommel), dem Kunststofftyp und dem Top-Coat-System - bei kleinen Verschlusskappen liegt er im Bereich weniger Cent bis Euro. Bei Einzelteilen (z. B. Kühlergrill oder Oldtimer-Blenden) beginnt die individuelle Kalkulation ab ca. 150-250 PLN (35-60 €).",
+          a: "Wenn Sie Kunststoffteile verchromen lassen (bzw. Plastik verchromen lassen), richten sich die Kunststoff verchromen Kosten in der B2B-Serienfertigung nach der Bauteilgröße (Bestückungsdichte auf der Vakuumtrommel), dem Kunststofftyp und dem Top-Coat-System - bei kleinen Verschlusskappen liegen verchromte Kunststoffteile im Bereich weniger Cent bis Euro. Bei Einzelteilen (z. B. Kühlergrill oder Oldtimer-Blenden) beginnt die individuelle Kalkulation ab ca. 150-250 PLN (35-60 €).",
         },
         {
           q: "Blättert die Chromschicht auf Plastik ab oder nutzt sie sich beim Anfassen ab?",

@@ -1,4 +1,4 @@
-import { BLOG_POSTS } from './blog-posts'
+import { getBlogPostsByLang } from './blog-posts'
 
 export type NewsImageKey =
   | 'vacuumChamber'
@@ -19,21 +19,23 @@ export interface NewsItemData {
   path: string
 }
 
-/** Artykuły z src/data/blog-posts (tylko PL) - dodawane automatycznie na górę listy. */
-const BLOG_NEWS_ITEMS_PL: NewsItemData[] = BLOG_POSTS.map((post) => ({
-  title: post.heading,
-  date: post.displayDate,
-  category: post.category,
-  excerpt: post.excerpt,
-  homeSummary: post.homeSummary,
-  ctaLabel: post.ctaLabel,
-  imageKey: post.image,
-  path: post.slug,
-}))
+/** Artykuły eksperckie z src/data/blog-posts (PL / EN / DE) - dodawane automatycznie na górę listy danego języka. */
+function mapBlogNewsItems(lang: 'pl' | 'en' | 'de'): NewsItemData[] {
+  return getBlogPostsByLang(lang).map((post) => ({
+    title: post.heading,
+    date: post.displayDate,
+    category: post.category,
+    excerpt: post.excerpt,
+    homeSummary: post.homeSummary,
+    ctaLabel: post.ctaLabel,
+    imageKey: post.image,
+    path: post.slug,
+  }))
+}
 
 export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
   pl: [
-    ...BLOG_NEWS_ITEMS_PL,
+    ...mapBlogNewsItems('pl'),
     {
       title: 'Nowoczesna metalizacja próżniowa i regeneracja odbłyśników w Józefowie',
       date: '25 maja 2026',
@@ -96,6 +98,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
     },
   ],
   en: [
+    ...mapBlogNewsItems('en'),
     {
       title: 'Modern Vacuum Metallisation and Headlight Reflector Restoration in Józefów',
       date: 'May 25, 2026',
@@ -158,6 +161,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
     },
   ],
   de: [
+    ...mapBlogNewsItems('de'),
     {
       title: 'Moderne Vakuummetallisierung und Reflektor-Aufbereitung in Józefów',
       date: '25. Mai 2026',
@@ -257,9 +261,9 @@ export const NEWS_PAGE_CONTENT = {
             'Tworzywa trudnozwilżalne (PP, PE, PA) wymagają kontrolowanej obróbki płomieniowej lub aktywacji fizykochemicznej oraz dobranego podkładu adhezyjnego (Base Coat) wygładzającego mikrostrukturę wypraski przed wprowadzeniem do komory wysokiej próżni.',
         },
         {
-          label: 'Kontrola przyczepności ISO 2409 i ASTM D3359',
+          label: 'Kontrola przyczepności wg PN-EN ISO 2409 i pomiar połysku GU',
           detail:
-            'Każda seria próbna i produkcyjna weryfikowana jest testem siatki nacięć (oczekiwana klasa 0 / 5B), testem odporności na ścieranie, stężony etanol w branży perfumeryjnej oraz cyklami termiczno-wilgotnościowymi dla komponentów reflektorów samochodowych.',
+            'Każda seria próbna i produkcyjna weryfikowana jest testem siatki nacięć wg PN-EN ISO 2409 (oczekiwana klasa 0 / 5B), pomiarem grubości warstwy i połysku GU, testem odporności na stężony etanol w branży perfumeryjnej oraz odpornością termiczną dla odbłyśników samochodowych.',
         },
         {
           label: 'Dobór wykończenia pod konkretny sektor przemysłu',
@@ -355,9 +359,9 @@ export const NEWS_PAGE_CONTENT = {
             'Schwer benetzbare Kunststoffe wie Polypropylen (PP), Polyethylen (PE) und Polyamid (PA) erhalten vor der Beschichtung eine definierte Beflammungs- oder physikalisch-chemische Aktivierung sowie einen nivellierenden UV-Base-Coat. Dadurch gleicht der Grundlack Mikrostrukturen des Spritzgusses aus und bildet eine optisch glatte Basis für die nanometergenaue Bedampfung auf rotierenden Satellitenaufnahmen.',
         },
         {
-          label: 'Gitterschnittprüfung ISO 2409 & Beständigkeitstests für Kosmetik und Kfz',
+          label: 'Gitterschnittprüfung PN-EN ISO 2409 & Beständigkeitstests für Kosmetik und Kfz',
           detail:
-            'Jede Vorserie und jedes Produktionslos prüfen wir systematisch auf Haftfestigkeit nach ISO 2409 sowie ASTM D3359 (Zielklasse 0 bzw. 5B). Darüber hinaus erfolgen Alkohol-, Parfümöl- und Schweißtests für Kosmetikverschlüsse sowie thermische Belastungstests bis über 130 °C für Scheinwerfer-Reflektoren im Automobil- und Nutzfahrzeugbereich.',
+            'Jede Vorserie und jedes Produktionslos prüfen wir systematisch auf Haftfestigkeit per Gitterschnitt nach PN-EN ISO 2409 (Zielklasse Gt 0 bzw. 5B) sowie Schichtdicke und Glanzgrad (GU). Darüber hinaus erfolgen Alkohol-, Parfümöl- und Schweißtests für Kosmetikverschlüsse sowie thermische Belastungsprüfungen für Scheinwerfer-Reflektoren.',
         },
         {
           label: 'Branchenspezifische Decklack- & PVD-Systeme (Chrom, Gold, RAL, NCS)',

@@ -76,7 +76,7 @@ export const AVIATION_ARTICLE = {
     sub22P2: 'Na rynku działa wyspecjalizowana firma [Staniax - metalizacja próżniowa i lakierowanie tworzyw](/) - obszary, w których synergia procesów decyduje o ostatecznym sukcesie produktu. Przykładem lidera w tej dziedzinie, którego nowatorskie podejście wyznaczyło nowe trendy w branży metalizacji próżniowej, jest [Dariusz Staniak](/#kim-jestesmy). Wyznacza on standardy jakości oraz wdraża do zakładu oprzyrządowanie zastępujące drogie, rozbudowane parki maszynowe. Często jako kluczowy ośrodek kompetencji wymieniana jest regionalna metalizacja próżniowa Józefów, gdzie zakłady produkcyjne realizują najbardziej wymagające projekty. Gdy interesuje nas sprawdzona [usługowa metalizacja próżniowa](/metalizacja-prozniowa) czy [lakierowanie tworzyw](/lakierowanie-tworzyw-sztucznych), warto stawiać na doświadczone podmioty, takie jak Staniax. To właśnie tam doświadczenie technologiczne Dariusza Staniaka i nowoczesny zakład Staniax Sp. z o.o. w Józefowie udowadniają, że metalizowanie próżniowe aluminium podnosi jakość detali na najwyższy poziom.',
 
         sub23Title: 'Metalizacja ABS',
-    sub23P1: 'Metalizacja [ABS (akrylonitryl-butadien-styren)](https://pl.wikipedia.org/wiki/ABS_(tworzywo)) to doskonały przykład połączenia zalet lekkich tworzyw sztucznych z parametrami metali. Tworzywo ABS idealnie nadaje się do procesów, w których wykonywana jest [metalizacja plastiku metodą próżniową](/metalizacja-tworzyw-sztucznych). Dzięki odpowiedniej strukturze chemicznej polimeru, próżniowa metalizacja ABS zapewnia doskonałą przyczepność nanoszonej warstwy aluminium. W efekcie końcowym metalizacja plastiku daje powłokę odporną na czynniki zewnętrzne i odpryski.',
+    sub23P1: 'Metalizacja [ABS (akrylonitryl-butadien-styren)](https://pl.wikipedia.org/wiki/ABS_(tworzywo)) to doskonały przykład połączenia zalet lekkich tworzyw sztucznych z parametrami metali. Tworzywo ABS idealnie nadaje się do procesów, w których wykonywana jest [metalizacja próżniowa tworzyw sztucznych i metalizacja plastiku](/metalizacja-tworzyw-sztucznych). Dzięki odpowiedniej strukturze chemicznej polimeru, próżniowa metalizacja ABS zapewnia doskonałą przyczepność nanoszonej warstwy aluminium. W efekcie końcowym metalizacja plastiku daje powłokę odporną na czynniki zewnętrzne i odpryski.',
     sub23P2:
       "Elementy, dla których została przeprowadzona próżniowa metalizacja ABS, powszechnie zastępują ciężkie i drogie detale odlewane z mosiądzu czy cynku. Są lekkie, łatwe w formowaniu wtryskowym, a po procesie, jakim jest metalizacja próżniowa, wyglądają identycznie jak lity metal. Zarówno metalizacja ABS, jak i ogólna metalizacja plastiku z użyciem aluminium to klucz do nowoczesnego projektowania.",
 
@@ -494,7 +494,7 @@ export const BEAUTY_ARTICLE = {
       "Opakowanie kosmetyku ma za zadanie chronić produkt i przyciągać wzrok. Technologie powlekania sprawiają, że lekkie materiały zyskują wygląd ciężkich, ekskluzywnych metali.",
 
     sub21Title: "Metalizacja plastiku w opakowaniach",
-        sub21P1: 'W branży Beauty najczęściej stosowana jest [metalizacja plastiku](/metalizacja-tworzyw-sztucznych). Elementy takie jak zakrętki słoiczków z kremami, obudowy szminek czy atomizery, są produkowane z lekkich [polimerów](https://pl.wikipedia.org/wiki/Polimery), a następnie poddawane procesowi metalizacji. Dzięki temu opakowanie pozostaje lekkie i poręczne dla konsumenta, ale wizualnie prezentuje się jak produkt z najwyższej półki.',
+        sub21P1: 'W branży Beauty najczęściej stosowana jest [metalizacja próżniowa tworzyw sztucznych i metalizacja plastiku](/metalizacja-tworzyw-sztucznych). Elementy takie jak zakrętki słoiczków z kremami, obudowy szminek czy atomizery, są produkowane z lekkich [polimerów](https://pl.wikipedia.org/wiki/Polimery), a następnie poddawane procesowi metalizacji. Dzięki temu opakowanie pozostaje lekkie i poręczne dla konsumenta, ale wizualnie prezentuje się jak produkt z najwyższej półki.',
 
     sub22Title: "Lakierowanie plastiku a metalizacja",
         sub22P1: 'Aby powłoka metaliczna była trwała i błyszcząca, sam proces nakładania metalu to za mało. Kluczowe jest odpowiednie [lakierowanie plastiku](/lakierowanie-tworzyw-sztucznych) zarówno przed, jak i po nałożeniu warstwy metalu:',
@@ -503,7 +503,7 @@ export const BEAUTY_ARTICLE = {
     sub22Bullet2:
       "**Lakier nawierzchniowy (Top coat):** Chroni cienką warstwę metalu przed ścieraniem i pozwala na nadanie dowolnego koloru.",
     sub22P2:
-      "Odpowiednie lakierowanie w połączeniu z próżniowym nakładaniem metalu pozwala na osiągnięcie nieograniczonej palety barw -- od klasycznego złota, przez różowe złoto (rose gold), aż po metaliczne fiolety i błękity.",
+      "Odpowiednie lakierowanie w połączeniu z próżniowym nakładaniem metalu pozwala na osiągnięcie nieograniczonej palety barw - od klasycznego złota, przez różowe złoto (rose gold), aż po metaliczne fiolety i błękity.",
 
     sec3Title: "Korzyści płynące z metalizacji próżniowej w branży Beauty",
     sec3P1:
@@ -527,7 +527,7 @@ export const BEAUTY_ARTICLE = {
 
     sec4Title: "Przykłady produktów z metalizacją próżniową",
     sec4P1:
-      "Technologia ta znalazła zastosowanie w niemal każdym segmencie rynku beauty. Polska również jest silnym graczem na mapie europejskiej produkcji -- na przykład zapytania o usługi takie jak [metalizacja próżniowa Józefów](/#contact) i zakład metalizacji STANIAX, czy inne lokalne ośrodki produkcyjne pokazują, że polskie firmy stanowią ważne zaplecze dla międzynarodowych marek.",
+      "Technologia ta znalazła zastosowanie w niemal każdym segmencie rynku beauty. Polska również jest silnym graczem na mapie europejskiej produkcji - na przykład zapytania o usługi takie jak [metalizacja próżniowa Józefów](/#contact) i zakład metalizacji STANIAX, czy inne lokalne ośrodki produkcyjne pokazują, że polskie firmy stanowią ważne zaplecze dla międzynarodowych marek.",
 
     sub41Title: "Innowacyjne kosmetyki z metalizowaniem",
     sub41P1:

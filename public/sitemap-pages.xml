@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.staniax.pl/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/" />
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/" />
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/" />
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/gallery</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/gallery" />
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/gallery</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/gallery" />
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/gallery</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/gallery" />

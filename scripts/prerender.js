@@ -2486,21 +2486,55 @@ function renderArticleReflectors(lang, currentPath, bridge, resolveAsset) {
   return { seoConfig, bodyHtml };
 }
 
-/* Artykuły z src/data/blog-posts (generowane ze .docx przez scripts/docx-to-article.mjs) */
+/* Artykuły eksperckie z src/data/blog-posts (PL / EN / DE) */
 function renderBlogArticle(post, bridge, resolveAsset) {
   const { SERVICE_SLUGS, SERVICES, resolveLanguageAlternates } = bridge;
-  const labels = getLayoutLabels("pl");
+  const lang = post.lang || "pl";
+  const labels = getLayoutLabels(lang);
+  const ui =
+    lang === "en"
+      ? {
+          newsBread: "Knowledge Base",
+          servicePrompt: "Looking for a B2B service quote?",
+          serviceLinkPrefix: "Explore service specification:",
+          tocTitle: "Table of contents",
+          defaultFaqTitle: "Frequently Asked Questions",
+          relatedTitle: "Related guides & services",
+          sourcesTitle: "References & sources",
+          contactCta: "Request a quote →",
+        }
+      : lang === "de"
+        ? {
+            newsBread: "Wissensdatenbank",
+            servicePrompt: "Sie suchen ein konkretes B2B-Angebot?",
+            serviceLinkPrefix: "Zur Leistungsbeschreibung:",
+            tocTitle: "Inhaltsverzeichnis",
+            defaultFaqTitle: "Häufig gestellte Fragen",
+            relatedTitle: "Verwandte Fachartikel & Leistungen",
+            sourcesTitle: "Quellen & Normen",
+            contactCta: "Anfrage senden →",
+          }
+        : {
+            newsBread: "Baza wiedzy",
+            servicePrompt: "Szukasz wyceny usługi?",
+            serviceLinkPrefix: "Przejdź do strony usługi:",
+            tocTitle: "Spis treści",
+            defaultFaqTitle: "Najczęściej zadawane pytania",
+            relatedTitle: "Powiązane artykuły i usługi",
+            sourcesTitle: "Źródła",
+            contactCta: "Wyślij zapytanie →",
+          };
   const heroImg = resolveAsset(NEWS_IMAGE_PREFIXES[post.image]);
-  const linkResolver = createArticleLinkResolver("pl", bridge);
+  const linkResolver = createArticleLinkResolver(lang, bridge);
   const opts = { linkResolver };
   const md = (t) => renderInlineMarkdown(t, opts);
-  const servicePath = post.serviceId ? SERVICE_SLUGS[post.serviceId].pl : null;
+  const servicePath = post.serviceId ? SERVICE_SLUGS[post.serviceId][lang] : null;
   const serviceName = post.serviceId
-    ? SERVICES[post.serviceId].locales.pl.navLabel
+    ? SERVICES[post.serviceId].locales[lang].navLabel
     : null;
   const breadcrumbs = [
     { name: labels.home, path: labels.serviceLinks.home },
-    { name: "Aktualności", path: labels.serviceLinks.news },
+    { name: ui.newsBread, path: labels.serviceLinks.news },
     { name: post.heading, path: post.slug },
   ];
 
@@ -2528,6 +2562,7 @@ function renderBlogArticle(post, bridge, resolveAsset) {
   };
 
   const toc = post.blocks.filter((b) => b.type === "h2");
+  const contactHref = `${labels.serviceLinks.home === "/" ? "" : labels.serviceLinks.home}/#contact`.replace("//#", "/#");
 
   const bodyHtml = `
   ${renderBreadcrumbsHtml(breadcrumbs)}
@@ -2536,10 +2571,10 @@ function renderBlogArticle(post, bridge, resolveAsset) {
       <p class="text-xs font-bold uppercase tracking-widest text-blue-700">${escapeHtml(post.category)} · ${escapeHtml(post.datePublished)} · ${escapeHtml(post.readTime)}</p>
       <h1 class="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">${escapeHtml(post.heading)}</h1>
       <p class="text-lg text-slate-700 leading-relaxed">${md(post.lead)}</p>
-      ${renderArticleAuthorBoxHtml("pl", post.datePublished, post.dateModified)}
+      ${renderArticleAuthorBoxHtml(lang, post.datePublished, post.dateModified)}
       ${
         servicePath
-          ? `<div class="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm font-semibold text-slate-900">Szukasz wyceny usługi? <a href="${escapeHtml(servicePath)}" class="text-blue-700 underline font-bold">Przejdź do strony usługi: ${escapeHtml(serviceName)} →</a></div>`
+          ? `<div class="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm font-semibold text-slate-900">${escapeHtml(ui.servicePrompt)} <a href="${escapeHtml(servicePath)}" class="text-blue-700 underline font-bold">${escapeHtml(ui.serviceLinkPrefix)} ${escapeHtml(serviceName)} →</a></div>`
           : ""
       }
       <img src="${escapeHtml(heroImg)}" alt="${escapeHtml(post.imageAlt)}" ${imgSizeAttrs(heroImg)} class="w-full h-80 object-cover rounded-2xl border border-slate-200" />
@@ -2547,9 +2582,9 @@ function renderBlogArticle(post, bridge, resolveAsset) {
 
     ${
       toc.length
-        ? `<nav aria-label="Spis treści" class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
-      <p class="text-sm font-bold uppercase tracking-wider text-slate-950 mb-3">Spis treści</p>
-      <ol class="list-decimal pl-6 space-y-1 text-sm">${toc.map((h) => `<li><a href="#${escapeHtml(h.id)}" class="text-blue-700 hover:underline">${escapeHtml(h.text)}</a></li>`).join("")}${post.faq.length ? `<li><a href="#faq" class="text-blue-700 hover:underline">${escapeHtml(post.faqTitle || "Najczęściej zadawane pytania")}</a></li>` : ""}</ol>
+        ? `<nav aria-label="${escapeHtml(ui.tocTitle)}" class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+      <p class="text-sm font-bold uppercase tracking-wider text-slate-950 mb-3">${escapeHtml(ui.tocTitle)}</p>
+      <ol class="list-decimal pl-6 space-y-1 text-sm">${toc.map((h) => `<li><a href="#${escapeHtml(h.id)}" class="text-blue-700 hover:underline">${escapeHtml(h.text)}</a></li>`).join("")}${post.faq.length ? `<li><a href="#faq" class="text-blue-700 hover:underline">${escapeHtml(post.faqTitle || ui.defaultFaqTitle)}</a></li>` : ""}</ol>
     </nav>`
         : ""
     }
@@ -2559,7 +2594,7 @@ function renderBlogArticle(post, bridge, resolveAsset) {
     ${
       post.faq.length
         ? `<section class="space-y-4">
-      <h2 id="faq" class="text-2xl lg:text-3xl font-black text-slate-950">${escapeHtml(post.faqTitle || "Najczęściej zadawane pytania")}</h2>
+      <h2 id="faq" class="text-2xl lg:text-3xl font-black text-slate-950">${escapeHtml(post.faqTitle || ui.defaultFaqTitle)}</h2>
       ${post.faq
         .map(
           (f) => `
@@ -2576,7 +2611,7 @@ function renderBlogArticle(post, bridge, resolveAsset) {
     ${
       post.related.length
         ? `<section class="space-y-2">
-      <h2 class="text-xl font-black text-slate-950">Powiązane artykuły</h2>
+      <h2 class="text-xl font-black text-slate-950">${escapeHtml(ui.relatedTitle)}</h2>
       <ul class="list-disc pl-6 space-y-1">${post.related.map((r) => `<li><a href="${escapeHtml(r.url)}" class="text-blue-700 underline">${escapeHtml(r.label)}</a></li>`).join("")}</ul>
     </section>`
         : ""
@@ -2585,7 +2620,7 @@ function renderBlogArticle(post, bridge, resolveAsset) {
     ${
       post.sources.length
         ? `<section class="space-y-2">
-      <h2 class="text-base font-bold text-slate-950">Źródła</h2>
+      <h2 class="text-base font-bold text-slate-950">${escapeHtml(ui.sourcesTitle)}</h2>
       <ul class="list-disc pl-6 space-y-1 text-sm">${post.sources.map((r) => `<li>${md(`[${r.label}](${r.url})`)}</li>`).join("")}</ul>
     </section>`
         : ""
@@ -2595,20 +2630,19 @@ function renderBlogArticle(post, bridge, resolveAsset) {
       post.closingCta
         ? `<section class="rounded-2xl border border-slate-200 bg-slate-50 p-6 space-y-3">
       <p class="text-slate-900 leading-relaxed">${md(post.closingCta)}</p>
-      <p><a href="/#contact" class="text-sm font-bold text-blue-700 underline">Wyślij zapytanie →</a></p>
+      <p><a href="${escapeHtml(contactHref)}" class="text-sm font-bold text-blue-700 underline">${escapeHtml(ui.contactCta)}</a></p>
     </section>`
         : ""
     }
   </article>`;
 
   const seoConfig = {
-    lang: "pl",
+    lang,
     path: post.slug,
     title: post.metaTitle,
     description: post.metaDescription,
     ogType: "article",
-    alternates: resolveLanguageAlternates(post.slug),
-    singleLanguage: true,
+    alternates: post.alternates || resolveLanguageAlternates(post.slug),
     breadcrumbs,
     faq: post.faq.map((f) => ({ q: stripMarkdown(f.q), a: stripMarkdown(f.a) })),
     articleSchema: {
@@ -3083,13 +3117,12 @@ function generateSitemaps(bridge) {
       changefreq: "monthly",
       alternates: reflectorsGroup,
     })),
-    // Artykuły z src/data/blog-posts (tylko PL)
+    // Artykuły eksperckie z src/data/blog-posts (PL / EN / DE)
     ...bridge.BLOG_POSTS.map((post) => ({
       path: post.slug,
-      priority: "0.7",
+      priority: "0.75",
       changefreq: "monthly",
-      alternates: { pl: post.slug, en: post.slug, de: post.slug },
-      singleLanguage: true,
+      alternates: post.alternates || bridge.resolveLanguageAlternates(post.slug),
       lastmod: post.dateModified,
     })),
   ];
@@ -3282,7 +3315,7 @@ async function run() {
 
   for (const post of bridge.BLOG_POSTS) {
     const { seoConfig, bodyHtml } = renderBlogArticle(post, bridge, resolveAsset);
-    routes.push({ path: post.slug, lang: "pl", seoConfig, bodyHtml });
+    routes.push({ path: post.slug, lang: post.lang || "pl", seoConfig, bodyHtml });
   }
 
   for (const lang of ["pl", "en", "de"]) {

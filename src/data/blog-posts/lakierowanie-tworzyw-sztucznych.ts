@@ -5,6 +5,11 @@ import type { BlogArticle } from './types'
 const article: BlogArticle = {
   "slug": "/news/lakierowanie-tworzyw-sztucznych",
   "lang": "pl",
+  "alternates": {
+    "pl": "/news/lakierowanie-tworzyw-sztucznych",
+    "en": "/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409",
+    "de": "/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409"
+  },
   "heading": "Lakierowanie tworzyw sztucznych - metody, przygotowanie powierzchni i dobór powłoki",
   "metaTitle": "Jak lakierować tworzywa? Metody i dobór powłoki | STANIAX",
   "metaDescription": "Lakierowanie tworzyw sztucznych: przyczepność do ABS, PC i PP, przygotowanie detalu, natrysk a proszek, lakiery UV, wykończenia i testy jakości powłoki.",
@@ -13,9 +18,9 @@ const article: BlogArticle = {
   "displayDate": "17 listopada 2026",
   "excerpt": "Praktyczny poradnik B2B: aktywacja ABS, PC i PP, dobór lakierów UV/2K PU oraz kontrola ISO 2409.",
   "homeSummary": "Jak przygotować ABS, PC i PP pod trwały lakier UV lub 2K PU bez ryzyka łuszczenia powłoki.",
-  "ctaLabel": "Czytaj artykuł",
+  "ctaLabel": "Czytaj poradnik lakierowania tworzyw",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-11-29",
+  "dateModified": "2026-12-06",
   "readTime": "18 min czytania",
   "image": "plasticPainting",
   "imageAlt": "Lakierowanie natryskowe detali z tworzyw sztucznych w lakierni STANIAX",

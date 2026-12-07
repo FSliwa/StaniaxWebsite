@@ -92,7 +92,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       'Bezpośrednie stawki zakładu metalizacji STANIAX dla kierowców indywidualnych, oldtimerów i warsztatów partnerskich z całej Polski oraz UE.',
     directAnswerQuestion: 'Ile kosztuje regeneracja odbłyśnika i pełnego reflektora samochodowego metodą PVD?',
     directAnswer:
-      'Regeneracja pojedynczego wymontowanego odbłyśnika metodą metalizacji próżniowej PVD w STANIAX kosztuje od 150 do 250 zł netto/brutto w zależności od rozmiaru i stanu podłoża (komplet 2 szt. od 300 zł). Wyjęcie lampy z pojazdu i rozklejenie obudowy wykonuje zazwyczaj wyspecjalizowany warsztat samochodowy, a STANIAX realizuje metalizację i powłoki ochronne dostarczonych odbłyśników (łączny koszt rynkowy pełnej regeneracji to zwykle 350-700 zł za lampę).',
+      'Regeneracja pojedynczego wymontowanego odbłyśnika metodą metalizacji próżniowej PVD w STANIAX kosztuje od 150 do 250 zł za sztukę (paragon lub faktura VAT) w zależności od rozmiaru i stanu podłoża (komplet 2 szt. od 300 zł). Wyjęcie lampy z pojazdu i rozklejenie obudowy wykonuje zazwyczaj wyspecjalizowany warsztat samochodowy, a STANIAX realizuje metalizację i powłoki ochronne dostarczonych odbłyśników (łączny koszt rynkowy pełnej regeneracji to zwykle 350-700 zł za lampę).',
     calcTitle: 'Kalkulator orientacyjnego kosztu regeneracji',
     calcIntro:
       'Dobierz typ odbłyśnika, liczbę sztuk oraz opcjonalne lakierowanie klosza poliwęglanowego warstwą UV, aby oszacować budżet przed wysyłką.',
@@ -639,7 +639,7 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
     ],
     sections: [
       {
-        heading: 'Dlaczego warszawskie serwisy i kierowcy dostarczają odbłyśniki bezpośrednio do STANIAX?',
+        heading: 'Metalizacja próżniowa Warszawa i Józefów - dlaczego serwisy dostarczają odbłyśniki bezpośrednio do STANIAX?',
         paragraphs: [
           'Frazy takie jak metalizacja próżniowa Warszawa, regeneracja lamp Warszawa czy regeneracja reflektorów Otwock prowadzą bezpośrednio do naszej hali pod Warszawą, ponieważ większość studiów detailingu w stolicy nie posiada własnych komór próżniowych - po zdemontowaniu reflektora wysyła same odbłyśniki do wyspecjalizowanej metalizerni przemysłowej i dolicza własną marżę pośrednika.',
           'Dostarczając wyjęte odbłyśniki (soczewki H7, Bi-Xenon, czasze motocyklowe lub lampy klasyków) bezpośrednio pod adres naszego zakładu w Józefowie przy ul. Wyszyńskiego 116A, omijasz pośredników i masz bezpośredni kontakt z technologami obsługującymi linie PVD od 1993 roku.',
@@ -651,13 +651,13 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
         ],
       },
       {
-        heading: 'Współpraca B2B z warsztatami z Warszawy, Mazowsza i powiatu otwockiego',
+        heading: 'Regeneracja lamp Warszawa i regeneracja reflektorów Otwock - współpraca B2B z warsztatami',
         paragraphs: [
           'Dla serwisów samochodowych, zakładów blacharsko-lakierniczych i specjalistów od retrofitów oświetlenia z aglomeracji warszawskiej prowadzimy obsługę cykliczną partii tygodniowych. Odbłyśniki wracają z Józefowa standardowo w 5-7 dni roboczych z odnowionym lustrem PVD i trwałością efektu do 5 lat.',
         ],
       },
       {
-        heading: 'Naprawa lamp samochodowych i czyszczenie reflektorów w Warszawie - kto wykonuje który etap?',
+        heading: 'Naprawa reflektorów w warsztacie a metalizacja próżniowa Józefów - kto wykonuje który etap?',
         paragraphs: [
           'Kompleksowa naprawa lamp samochodowych i naprawa reflektorów samochodowych obejmuje demontaż lampy z auta, rozklejenie obudowy, czyszczenie lamp samochodowych od wewnątrz, regenerację odbłyśników, ewentualną wymianę uszczelek i ponowne sklejenie. Prace mechaniczne przy lampie wykonuje wyspecjalizowany warsztat, a zakład STANIAX w Józefowie odpowiada za część powierzchniową: metalizację próżniową odbłyśników i powłoki ochronne UV.',
           'Dzięki takiemu podziałowi renowacja lamp samochodowych dla klientów z Warszawy i Otwocka kosztuje zwykle 350-700 zł za lampę (sam dostarczony odbłyśnik od 150 zł/szt.), czyli wielokrotnie mniej niż nowy reflektor. Samo czyszczenie reflektorów samochodowych i polerowanie klosza poprawia przejrzystość, ale nie przywraca jasności, jeśli odbłyśnik za soczewką jest wypalony.',

@@ -5,6 +5,11 @@ import type { BlogArticle } from './types'
 const article: BlogArticle = {
   "slug": "/news/powloka-pvd-sputtering-roznice",
   "lang": "pl",
+  "alternates": {
+    "pl": "/news/powloka-pvd-sputtering-roznice",
+    "en": "/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization",
+    "de": "/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung"
+  },
   "heading": "Powłoka PVD - naparowanie a sputtering w metalizacji próżniowej",
   "metaTitle": "Powłoka PVD: naparowanie a sputtering | STANIAX",
   "metaDescription": "Powłoka PVD: sprawdź, czym naparowanie różni się od sputteringu, jak działa metalizacja próżniowa i kiedy wybrać ją zamiast twardej powłoki.",
@@ -13,9 +18,9 @@ const article: BlogArticle = {
   "displayDate": "17 listopada 2026",
   "excerpt": "Porównanie naparowania próżniowego Al i sputteringu magnetronowego w projektach B2B i optyce.",
   "homeSummary": "Czym różni się dekoracyjno-optyczne naparowanie PVD aluminium od twardych powłok narzędziowych.",
-  "ctaLabel": "Czytaj artykuł",
+  "ctaLabel": "Porównaj naparowanie PVD i sputtering",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-11-17",
+  "dateModified": "2026-12-06",
   "readTime": "16 min czytania",
   "image": "vacuumPart",
   "imageAlt": "Detal po metalizacji próżniowej PVD w zakładzie STANIAX",
@@ -486,7 +491,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "W STANIAX stosujemy lakiery utwardzane promieniowaniem UV, które szybko sieciują i dają twardą, odporną warstwę. Szczegóły samego lakierowania opisujemy w artykule [Lakierowanie tworzyw sztucznych](/news/lakierowanie-tworzyw-sztucznych) oraz w opisie usługi [lakierowania tworzyw](/lakierowanie-tworzyw-sztucznych)."
+      "text": "W STANIAX stosujemy lakiery utwardzane promieniowaniem UV, które szybko sieciują i dają twardą, odporną warstwę. Szczegóły samego lakierowania opisujemy w [poradniku technologicznym lakierowania tworzyw sztucznych](/news/lakierowanie-tworzyw-sztucznych) oraz w opisie usługi [lakierowanie tworzyw sztucznych](/lakierowanie-tworzyw-sztucznych)."
     },
     {
       "type": "h3",
@@ -751,7 +756,7 @@ const article: BlogArticle = {
   ],
   "related": [
     {
-      "label": "Lakierowanie tworzyw sztucznych",
+      "label": "Poradnik: lakierowanie tworzyw sztucznych - metody i dobór powłoki",
       "url": "/news/lakierowanie-tworzyw-sztucznych"
     },
     {

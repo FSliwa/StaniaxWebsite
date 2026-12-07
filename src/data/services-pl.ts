@@ -342,7 +342,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           badge: "RENOWACJA KLASYKÓW I MOTOCYKLI",
-          h3: "Odbudowa stalowych i mosiężnych luster zabytkowych",
+          h3: "Renowacja reflektorów zabytkowych oraz stalowych i mosiężnych luster klasyków",
           body: "Przywracamy blask oryginalnym reflektorom Bosch, Hella, Cibie, Carello i Zelmot. Usuwamy korozję i odtwarzamy powłokę lustrzaną z zachowaniem historycznej oryginalności części.",
           spec: "Pełne przygotowanie podłoża antykorozyjnego przed PVD",
         },
@@ -877,13 +877,13 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     navLabel: "Metalizacja tworzyw sztucznych",
     shortSummary:
       "Chromowanie plastiku i metalizacja próżniowa wyprasek z ABS, PC, PP, PMMA i PA - efekt chromu, złota, satyny i czarnego chromu.",
-        metaTitle: 'Metalizacja Tworzyw i Chromowanie Plastiku | STANIAX',
+        metaTitle: 'Metalizacja Próżniowa Tworzyw Sztucznych i Chrom | STANIAX',
     metaDesc:
-      "Profesjonalna metalizacja tworzyw sztucznych (metalizacja plastiku i chromowanie plastiku) w STANIAX. Lustrzany chrom, złoto i satyna na ABS, PC, PP, PMMA.",
+      "Metalizacja próżniowa tworzyw sztucznych, chromowanie tworzyw sztucznych i chromowanie plastiku w STANIAX. Lustrzany chrom, złoto i satyna na ABS, PC, PP.",
     breadcrumbLabel: "Metalizacja tworzyw sztucznych (chromowanie plastiku)",
     heroBadge:
       "Ekologiczna alternatywa dla galwanizacji ABS · 0% Cr6+ · Dowolny polimer",
-    h1: "Metalizacja tworzyw sztucznych - próżniowe chromowanie plastiku",
+    h1: "Metalizacja próżniowa tworzyw sztucznych - chromowanie tworzyw sztucznych i plastiku",
     lead: "Metalizacja tworzyw sztucznych (określana potocznie jako chromowanie plastiku lub metalizacja plastiku) pozwala nadać lekkim wypraskom wtryskowym oraz elementom drukowanym 3D perfekcyjny wygląd litego metalu. W zakładzie STANIAX nakładamy powłoki lustrzanego chromu, złota, miedzi oraz satynowego inoxu na detale z ABS, PC, PC/ABS, PMMA, PS, PA oraz poliolefin (PP/PE) bez ograniczeń klasycznej galwanizacji.",
     ctaPrimaryLabel: "Wyceń metalizację tworzyw sztucznych →",
     ctaSecondaryLabel: "Sprawdź tabelę kompatybilności tworzyw ↓",
@@ -1384,7 +1384,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         ],
       },
       {
-        h2: "Lakierowanie funkcjonalne: EMI/RFI, odporność UV i powłoki pod grawer laserowy",
+        h2: "Lakierowanie funkcjonalne plastiku: ochrona UV, renowacja Soft-Touch i maskowanie stref",
         paragraphs: [
           "Poza funkcją dekoracyjną lakierowanie elementów plastikowych pełni w nowoczesnym przemyśle kluczowe zadania ochronne i inżynieryjne.",
         ],
@@ -1574,7 +1574,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Lakierowanie poliamidu (PA6 / PA66 + GF)",
         "Lakierowanie PMMA (pleksi) i PS",
         "Powłoki gumowane Soft-Touch PUR",
-        "Lakierowanie pod grawer laserowy (Day/Night)",
+        "Renowacja lepiących powłok Soft-Touch we wnętrzach aut",
         "Maskowanie selektywne gwintów i styków",
       ],
       b2bCards: [
@@ -1971,7 +1971,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       b2bCards: [
         {
           badge: "PERFUMERIA I KOSMETYKI",
-          h3: "Personalizacja flakonów i słoiczków już od krótkich serii",
+          h3: "Lakierowanie flakonów i słoiczków kosmetycznych już od krótkich serii",
           body: "Nie musisz zamawiać 200 000 butelek w hucie szkła. Dostarcz do nas standardowe bezbarwne szkło, a stworzymy dla Twojej marki unikalne wykończenie ombre, matowe lub złote.",
           spec: "Wzorce przedprodukcyjne (sampling) w trybie ekspresowym 2-3 dni",
         },
@@ -2098,11 +2098,11 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     navLabel: "Lakierowanie natryskowe",
     shortSummary:
       "Usługowa lakiernia przemysłowa (mokro na mokro / 2K PUR / epoksyd / akryl) w pełnej palecie RAL i NCS na metalu, tworzywach, szkle i kompozytach.",
-        metaTitle: 'Lakiernia i Lakierowanie Przemysłowe RAL | STANIAX',
-    metaDesc: 'Lakierowanie natryskowe i lakiernia przemysłowa STANIAX (Józefów k. Warszawy). Malowanie na mokro metali, odlewów, tworzyw i kompozytów w palecie RAL i NCS.',
+        metaTitle: 'Lakiernia: Lakierowanie Przemysłowe i Ozdobne RAL | STANIAX',
+    metaDesc: 'Lakierowanie natryskowe, przemysłowe i lakierowanie ozdobne w STANIAX (Józefów k. Warszawy). Malowanie na mokro metali, odlewów i tworzyw w palecie RAL i NCS.',
     breadcrumbLabel: 'Lakierowanie natryskowe i przemysłowe',
     heroBadge: 'Lakiernia przemysłowa na mokro · 213 kolorów RAL Classic + NCS · Metale i tworzywa',
-    h1: 'Lakiernia przemysłowa i lakierowanie natryskowe RAL / NCS',
+    h1: 'Lakiernia przemysłowa - lakierowanie natryskowe i lakierowanie ozdobne RAL / NCS',
     lead: "Lakiernia przemysłowa STANIAX w Józefowie pod Warszawą świadczy kompleksowe usługi lakierowania natryskowego (malowania na mokro) komponentów metalowych, odlewów aluminiowych i znalowych, laminatów kompozytowych, tworzyw sztucznych oraz drewna/MDF. W przeciwieństwie do malowania proszkowego nasza technologia natrysku hydrodynamicznego i pneumatycznego pozwala lakierować materiały wrażliwe na wysoką temperaturę, uzyskiwać gładkość klasy automotive (A-Class Surface) oraz łączyć na jednym wyrobie detale z różnych surowców w identycznym odcieniu RAL, NCS lub Pantone.",
     ctaPrimaryLabel: "Wyceń lakierowanie natryskowe →",
     ctaSecondaryLabel: "Otwórz interaktywny wzornik RAL i wykończeń ↓",

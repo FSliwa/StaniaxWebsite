@@ -1013,7 +1013,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
               type="button"
               onClick={closeLightbox}
               className="absolute top-6 right-6 z-10 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"
-              aria-label="Zamknij podgląd"
+              aria-label={activeLang === 'pl' ? 'Zamknij podgląd' : activeLang === 'de' ? 'Vorschau schließen' : 'Close preview'}
             >
               <X className="w-6 h-6" />
             </button>
@@ -1024,7 +1024,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                 goToPrevious();
               }}
               className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"
-              aria-label="Poprzednie zdjęcie"
+              aria-label={activeLang === 'pl' ? 'Poprzednie zdjęcie' : activeLang === 'de' ? 'Vorheriges Bild' : 'Previous image'}
             >
               <CaretLeft className="w-6 h-6" />
             </button>
@@ -1035,7 +1035,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                 goToNext();
               }}
               className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"
-              aria-label="Następne zdjęcie"
+              aria-label={activeLang === 'pl' ? 'Następne zdjęcie' : activeLang === 'de' ? 'Nächstes Bild' : 'Next image'}
             >
               <CaretRight className="w-6 h-6" />
             </button>

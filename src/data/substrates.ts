@@ -531,7 +531,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     pl: {
       metaTitle: 'Lakierowanie i metalizacja polipropylenu PP | STANIAX',
       metaDesc:
-        'Skuteczne lakierowanie i PVD polipropylenu PP, PE oraz EPDM: aktywacja płomieniowa lub fizykochemiczna, podkład adhezyjny i ISO 2409 klasa 0 bez łuszczenia powłoki.',
+        'Lakierowanie i PVD polipropylenu PP, PE oraz EPDM w STANIAX: aktywacja płomieniowa / fizykochemiczna, primer CPO i ISO 2409 klasa 0 bez łuszczenia powłoki.',
       badge: 'Matryca materiałów: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Lakierowanie i metalizacja PVD polipropylenu (PP / PP+EPDM)',
@@ -602,7 +602,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     en: {
       metaTitle: 'Polypropylene PP Coating & PVD Metallizing | STANIAX',
       metaDesc:
-        'Industrial painting and PVD metallizing of polypropylene PP, PP+EPDM, and HDPE at STANIAX: flame / physicochemical activation (>44 mN/m), CPO primer & ISO 2409 Class 0.',
+        'Industrial painting & PVD metallizing of polypropylene PP, PP+EPDM, and PE at STANIAX: flame / physicochemical activation (>44 mN/m), CPO primer & ISO 2409.',
       badge: 'Substrate Matrix: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Industrial Coating & PVD Metallizing of Polypropylene (PP)',
@@ -674,7 +674,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     de: {
       metaTitle: 'Polypropylen PP Lackierung & PVD-Beschichtung | STANIAX',
       metaDesc:
-        'Professionelle Beschichtung von Polypropylen (PP), PP+EPDM und PE bei STANIAX: Flamm- / physikalisch-chemische Vorbehandlung >44 mN/m, Haftprimer und ISO 2409 Gt 0.',
+        'Beschichtung von Polypropylen (PP), PP+EPDM und PE bei STANIAX: Flamm- & physikalisch-chemische Vorbehandlung >44 mN/m, CPO-Haftprimer und ISO 2409 Gt 0.',
       badge: 'Materialmatrix: PP / PE / EPDM',
       polymerCode: 'PP / PP+EPDM / HDPE',
       h1: 'Lackierung und PVD-Beschichtung von Polypropylen (PP)',
@@ -1050,14 +1050,14 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       breadLabel: 'Szkło i butelki',
     },
     en: {
-      metaTitle: 'Glass Bottle Painting & PVD Coating | STANIAX',
+      metaTitle: 'Glass Bottle Coatings, Colour & PVD Coating | STANIAX',
       metaDesc:
-        'Spray coating & PVD metallizing of glass perfume flacons and spirits bottles at STANIAX: silane adhesion, 96% ethanol resistance, HF-free frost & ombre.',
+        'Glass bottle coatings, colour spray coating & PVD metallizing of perfume flacons and spirits bottles at STANIAX: 96% ethanol resistance, frost & ombre.',
       badge: 'Substrate Matrix: Glass & Ceramics',
       polymerCode: 'Soda-Lime & Borosilicate Glass',
-      h1: 'Glass Bottle Spray Coating & PVD Vacuum Metallization',
+      h1: 'Glass Bottle Coatings, Colour Spray Coating & PVD Vacuum Metallization',
       subtitle:
-        'Silane-promoted waterborne, UV, and PVD finishes transforming clear flint stock glass into frosted, ombre, Pantone, or full-mirror packaging.',
+        'Silane-promoted waterborne, UV, and PVD finishes transforming clear flint stock glass into coated glass bottles: frosted, ombre, custom colour, or full-mirror packaging.',
       directAnswerQuestion: 'How do spray coatings and PVD metallization adhere permanently to smooth perfume glass?',
       directAnswer:
         'Smooth glass rejects regular paints unless bonded chemically. STANIAX prepares glass via silane organofunctional adhesion promoters and thermal/UV curing cycles compatible with 99.99% aluminum PVD and Pantone spray lacquers. Finishes pass ISO 2409 Class 0 cross-hatch tests and withstand 96% perfumery ethanol without softening.',
@@ -1162,7 +1162,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Logistik & Palettenhandling für europäische Abfüller',
           paragraphs: [
-            'Glasflakons und schwere Spirituosenflaschen liefern Abfüller aus Polen, Deutschland und Österreich direkt auf Zwischenlagen nach Józefów. Nach der Einbrenn- bzw. UV-Vernetzung durchläuft jede Charge eine visuelle Lichtkontrolle auf Läufer, Staubeinschlüsse und exakte Spektralwerte wysokiej powtarzalności.',
+            'Glasflakons und schwere Spirituosenflaschen liefern Abfüller aus Polen, Deutschland und Österreich direkt auf Zwischenlagen nach Józefów. Nach der Einbrenn- bzw. UV-Vernetzung durchläuft jede Charge eine visuelle Lichtkontrolle auf Läufer, Staubeinschlüsse sowie exakte Farb- und Glanzgradkonstanz anhand verbindlicher Referenzmuster.',
             'Darüber hinaus unterziehen wir Rückstellmuster jeder Produktionscharge einem verschärften Immersionstest mit 96-prozentigem Parfümethanol, einem Kondenswassertest sowie einer Abriebprüfung für den automatisierten Karton- und Etikettierdurchlauf. Durch staubfreie Neuverpackung in Zellstoff-Gefachen oder thermoformierten Trays können die veredelten Flakons ohne Zwischenreinigung direkt in Ihre Abfülllinie eingespeist werden. Auf Wunsch realisieren unsere Lackierer mehrstufige Farbverläufe, transparente Edelstein-Lasuren, matte Soft-Feel-Haptiken oder kombinierte Gold- und Platin-PVD-Spiegelzonen mit gestochen scharfen Sichtfenstern für die Füllstandskontrolle. Für Markenhersteller und Lohnabfüller aus dem DACH-Raum bemustern wir Ihre Originalflakons kurzfristig in mehreren Farb- und Glanzabstufungen nach Pantone-, RAL- oder NCS-Vorgabe.',
           ],
         },

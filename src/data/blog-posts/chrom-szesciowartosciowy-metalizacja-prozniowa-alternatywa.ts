@@ -5,6 +5,11 @@ import type { BlogArticle } from './types'
 const article: BlogArticle = {
   "slug": "/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa",
   "lang": "pl",
+  "alternates": {
+    "pl": "/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa",
+    "en": "/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative",
+    "de": "/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative"
+  },
   "heading": "Chrom sześciowartościowy - czy metalizacja próżniowa to alternatywa?",
   "metaTitle": "Chrom sześciowartościowy a metalizacja próżniowa | STANIAX",
   "metaDescription": "Chrom sześciowartościowy pod lupą REACH. Sprawdź, kiedy metalizacja próżniowa to realna i ekologiczna alternatywa dla chromowania detali.",
@@ -13,9 +18,9 @@ const article: BlogArticle = {
   "displayDate": "20 listopada 2026",
   "excerpt": "Chrom sześciowartościowy pod presją REACH, RoHS i ELV. Sprawdzamy, kiedy metalizacja próżniowa realnie zastąpi chromowanie detali z tworzyw.",
   "homeSummary": "Status ograniczenia Cr(VI) w REACH i uczciwe porównanie metalizacji próżniowej z chromowaniem pod kątem środowiska.",
-  "ctaLabel": "Czytaj artykuł",
+  "ctaLabel": "Sprawdź analizę Cr(VI) REACH a PVD",
   "datePublished": "2026-11-20",
-  "dateModified": "2026-11-20",
+  "dateModified": "2026-12-06",
   "readTime": "17 min czytania",
   "image": "vacuumChamber",
   "imageAlt": "Komora próżniowa do metalizacji detali bez chromu sześciowartościowego w zakładzie STANIAX",
@@ -405,7 +410,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Dobór lakieru to zawsze kompromis między odpornością chemiczną, przyczepnością, wyglądem i emisjami. O tym, jak przygotować tworzywo i dobrać system powłokowy, piszemy szerzej w artykule o [lakierowaniu tworzyw sztucznych](/news/lakierowanie-tworzyw-sztucznych)."
+      "text": "Dobór lakieru to zawsze kompromis między odpornością chemiczną, przyczepnością, wyglądem i emisjami. O tym, jak przygotować tworzywo i dobrać system powłokowy, piszemy szerzej w [poradniku technologicznym lakierowania tworzyw sztucznych](/news/lakierowanie-tworzyw-sztucznych)."
     },
     {
       "type": "h3",
@@ -702,7 +707,7 @@ const article: BlogArticle = {
       "url": "/porownanie/metalizacja-prozniowa-vs-galwanizacja"
     },
     {
-      "label": "Lakierowanie tworzyw sztucznych",
+      "label": "Poradnik: lakierowanie tworzyw sztucznych - metody i dobór powłoki",
       "url": "/news/lakierowanie-tworzyw-sztucznych"
     },
     {

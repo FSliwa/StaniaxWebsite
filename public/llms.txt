@@ -61,10 +61,16 @@
    - DE: [PVD-Beschichtung in der Kosmetikverpackungsbranche](https://www.staniax.pl/de/news/vakuummetallisierung-revolutioniert-die-kosmetikbranche)
 4. **Plastic Parts Painting - Methods, Surface Preparation & Coating Selection:**
    - PL: [Lakierowanie tworzyw sztucznych - metody i dobór lakieru](https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych)
+   - EN: [Industrial Plastic Component Painting Guide (ABS, PC, PP, ISO 2409)](https://www.staniax.pl/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409)
+   - DE: [Industrielle Kunststofflackierung - Haftgrund, ABS, PP & UV](https://www.staniax.pl/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409)
 5. **PVD Coating - Thermal Evaporation vs. Sputtering in Vacuum Metallization:**
    - PL: [Powłoka PVD: naparowanie termiczne a sputtering](https://www.staniax.pl/news/powloka-pvd-sputtering-roznice)
+   - EN: [PVD Coating: Thermal Evaporation vs. Magnetron Sputtering](https://www.staniax.pl/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization)
+   - DE: [PVD-Beschichtung: Thermisches Bedampfen vs. Sputtern](https://www.staniax.pl/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung)
 6. **Hexavalent Chromium Cr(VI) Under REACH - Vacuum Metallization as an Alternative:**
    - PL: [Chrom sześciowartościowy - czy metalizacja próżniowa to alternatywa?](https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa)
+   - EN: [Hexavalent Chromium Cr(VI) REACH Ban & PVD Alternative](https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative)
+   - DE: [Sechswertiges Chrom Cr(VI) unter REACH & Vakuummetallisierung](https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative)
 
 ## Pricing, Interactive Calculator & Local Production Hub (PL / EN / DE)
 1. **Headlight Reflector Restoration Pricing & Calculator (from 150 PLN / unit, 3-5 year durability):**

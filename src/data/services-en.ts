@@ -162,7 +162,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: '02',
           title: 'High-Temperature Thermal Base Coat',
-          desc: 'In a cleanroom booth we apply a specialized leveling base coat rated for continuous 220°C operation and cure it in a convection oven.',
+          desc: 'In a dust-free filtered spray booth we apply a specialized leveling base coat rated for continuous 220°C operation and cure it in a convection oven.',
           param: 'Thermal resistance up to 220°C',
         },
         {
@@ -259,7 +259,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       items: [
         {
           q: 'How much does headlight reflector restoration cost?',
-          a: 'Vacuum metallizing a single supplied (disassembled) reflector bowl at STANIAX costs 150-300 PLN (approx. €35-€70) depending on size and substrate condition. Removing the lamp from the car and unsealing the housing is typically performed by a specialized automotive workshop, bringing total market cost of full headlamp restoration (workshop + STANIAX metallization) to roughly 350-700 PLN per lamp.',
+          a: 'Headlight resilvering cost for vacuum metallizing a single supplied (disassembled) reflector bowl at STANIAX is 150-300 PLN (approx. €35-€70) depending on size and substrate condition (whether car headlight reflector restoration involves a plastic BMC bowl or classic steel). Note that dry headlight reflector cleaning with cloths scratches the delicate 80 nm aluminum film, whereas PVD rechroming headlight reflectors restores full >90% reflectance. Removing the lamp from the car and unsealing the housing is performed by an external automotive workshop, bringing total market cost to roughly 350-700 PLN per lamp.',
         },
         {
           q: 'How long does the restoration take and can I ship parts by courier?',
@@ -502,7 +502,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     },
     processSection: {
       h2: '4-Step Industrial Vacuum Metallisation Workflow',
-      subtitle: 'Strict cleanroom handling and inter-operational quality control on every production batch.',
+      subtitle: 'Strict dust-controlled handling and inter-operational quality control on every production batch.',
       steps: [
         {
           num: '01',
@@ -883,7 +883,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'SLA / SLS 3D Print Chrome Plating',
         '24K Gold & Rose Gold on Plastic',
         'Smoked Dark Chrome & Satin Inox',
-        'Laser-Etchable Backlit Button Coatings',
+        'Selective Masking of Threads & Snap-Fits',
       ],
       b2bCards: [
         {
@@ -946,7 +946,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: 'How much does plastic chrome plating cost?',
-          a: 'For serial B2B production, unit pricing depends on part dimensions (how many pieces fit on a vacuum chamber planetary drum), substrate type, and Top Coat specification - ranging from a few euro cents for small cosmetic caps to a few euros for larger housings. For single automotive restoration parts (grilles, emblems), custom quotes start around 150-250 PLN (€35-€60).',
+          a: 'For our B2B plastic chrome plating service, unit pricing for chroming plastic parts depends on part dimensions (how many pieces fit on a vacuum chamber planetary drum), substrate type, and Top Coat specification - ranging from a few euro cents for small cosmetic caps to a few euros for larger housings. For single automotive restoration parts (including chemical plastic chrome removal of degraded factory layers prior to PVD chrome coating plastic grilles or emblems), custom quotes start around 150-250 PLN (€35-€60).',
         },
         {
           q: 'Will chrome plating on plastic peel or rub off during daily use?',
@@ -1006,12 +1006,12 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
 
   'plastic-painting': {
     navLabel: 'Plastic parts painting',
-    shortSummary: 'Industrial plastic spray painting (ABS, PC, PP, PA, PMMA) - Piano Black high gloss, haptic Soft-Touch, deep matte, textured, and custom RAL/NCS colors.',
-    metaTitle: 'Plastic Parts & Component Painting B2B | STANIAX',
-    metaDesc: 'Industrial plastic component & parts painting in Poland (EU shipping, 5-10 days). UV & 2K PU, Soft-Touch, Piano Black, RAL/NCS/Pantone & ISO 2409 QC.',
+    shortSummary: 'Industrial plastic component & parts painting services (ABS, PC, PP, PA, PMMA) - Piano Black high gloss, Soft-Touch, deep matte, textured, and RAL/NCS.',
+    metaTitle: 'Plastic Component & Parts Painting Services B2B | STANIAX',
+    metaDesc: 'Industrial plastic component & parts painting services in Poland (EU shipping, 5-10 days). UV & 2K PU industrial plastic paint, Soft-Touch, RAL/NCS & ISO 2409.',
     breadcrumbLabel: 'Industrial plastic parts painting',
     heroBadge: '2K Polyurethane, Acrylic, Soft-Touch & UV Systems · ISO 2409 5B Adhesion',
-    h1: 'Industrial Plastic Parts Painting & Polymer Surface Coating',
+    h1: 'Plastic Component & Parts Painting Services - Industrial Polymer Coating',
     lead: 'Professional plastic parts painting transforms raw injection-molded components with uniform color, refined tactile haptics, and robust resistance to scratches, UV radiation, and chemicals. At the STANIAX industrial paint shop in Józefów near Warsaw, we coat ABS, PC, PP, PA, PS, and PMMA housings in finishes ranging from mirror-deep Piano Black and velvety Soft-Touch to fine industrial textures and metallic shades.',
     ctaPrimaryLabel: 'Get a plastic painting quote →',
     ctaSecondaryLabel: 'Compare 5 plastic finish systems ↓',
@@ -1038,7 +1038,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       },
     ],
     scopeSection: {
-      h2: 'Plastic Spray Painting Capabilities & Coating Systems',
+      h2: 'Plastic Spray Painting Capabilities & Industrial Plastic Paint Systems',
       intro: 'Raw injection-molded parts often exhibit gloss variations, visible knit/weld lines, or fiberglass surfacing, and molding different polymers in mass never achieves an exact color match across an assembly. Industrial plastic painting at STANIAX upgrades polymer parts to A-Class visual quality while guaranteeing color harmony across multi-material products.',
       cardTitle: 'Capabilities of the STANIAX Plastic Coating Division',
       cardSubtitle: 'Chemical formulations tailored to substrate flexibility, solvent sensitivity, and wear requirements',
@@ -1203,7 +1203,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: '03',
           title: 'Basecoat & Top Coat Spray Application',
-          desc: 'In our cleanroom spray booths we apply the RAL/NCS color base and clear/textured top coat (Piano Black, matte, or Soft-Touch).',
+          desc: 'In our dust-free filtered spray booths we apply the RAL/NCS color base and clear/textured top coat (Piano Black, matte, or Soft-Touch).',
           param: 'Controlled 20-45 µm film build',
         },
         {
@@ -1234,7 +1234,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'Glass-Filled Nylon (PA6 / PA66 + GF) Coating',
         'Acrylic (PMMA) & Polystyrene (PS) Painting',
         'Hydrolysis-Resistant Soft-Touch PUR',
-        'Laser-Etchable Day/Night Switch Coatings',
+        'Multi-Material Color Matching (ABS + PP + Metal)',
         'Precision Masking of Threads & Contacts',
       ],
       b2bCards: [
@@ -1282,7 +1282,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'PROTECTIVE UV COATINGS',
           h3: 'UV-Stabilized Top Coat on Polycarbonate & ABS Parts',
           desc: 'Long-term protection against yellowing and weathering for polymer components exposed to sunlight.',
-          param: 'UV & humidity chamber tested',
+          param: 'UV-stabilized & ISO 2409 5B adhesion verified',
           imageKey: 'plasticPaint3',
           alt: 'Finished plastic components coated with UV protective lacquer at STANIAX',
         },
@@ -1670,10 +1670,10 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           desc: 'Pair your coated glass flacon with a matching gold or chrome vacuum-metallized PP/ABS cap.',
         },
         {
-          path: '/en/vacuum-metallisation',
-          anchorText: 'PVD Vacuum Metallisation on Glass & Ceramics for Mirror Effects',
-          badge: 'MIRROR GLASS PVD',
-          desc: 'Learn how we deposit pure aluminum onto glass bottles for full or semi-transparent mirrors.',
+          path: '/en/solutions/glass-bottle-coating-pvd',
+          anchorText: 'Glass Bottle Coatings, Colour Spray Coating & Perfume Flacon PVD Matrix',
+          badge: 'GLASS BOTTLE COATINGS',
+          desc: 'Silane chemistry, 96% ethanol resistance, colour ombre fades, and PVD mirror specifications for stock glass bottles.',
         },
         {
           path: '/en/news/vacuum-metallization-revolutionizes-beauty-industry',

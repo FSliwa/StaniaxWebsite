@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.staniax.pl/news</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/news</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/news</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -33,7 +33,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/news/partnerstwo-z-wiodacym-producentem-lotniczym</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/partnerstwo-z-wiodacym-producentem-lotniczym" />
@@ -43,7 +43,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/news/how-does-metallization-affect-material-performance</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/partnerstwo-z-wiodacym-producentem-lotniczym" />
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/news/wie-beeinflusst-metallisierung-die-materialleistung</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/partnerstwo-z-wiodacym-producentem-lotniczym" />
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/news/metalizacja-prozniowa-rewolucjonizuje-branze-beauty</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/metalizacja-prozniowa-rewolucjonizuje-branze-beauty" />
@@ -73,7 +73,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/news/vacuum-metallization-revolutionizes-beauty-industry</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/metalizacja-prozniowa-rewolucjonizuje-branze-beauty" />
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/news/vakuummetallisierung-revolutioniert-die-kosmetikbranche</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/metalizacja-prozniowa-rewolucjonizuje-branze-beauty" />
@@ -93,7 +93,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/news/regeneracja-odblysnikow-reflektorow-samochodowych</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/regeneracja-odblysnikow-reflektorow-samochodowych" />
@@ -103,7 +103,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/news/reflector-regeneration-and-headlight-polishing</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/regeneracja-odblysnikow-reflektorow-samochodowych" />
@@ -113,7 +113,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/news/scheinwerfer-reflektoren-regeneration-und-polieren</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/regeneracja-odblysnikow-reflektorow-samochodowych" />
@@ -123,20 +123,92 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/chrom-szesciowartosciowy-metalizacja-prozniowa-alternatywa" />
   </url>
   <url>
     <loc>https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/plastic-parts-painting-guide-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakierowanie-tworzyw-sztucznych" />
   </url>
   <url>
     <loc>https://www.staniax.pl/news/powloka-pvd-sputtering-roznice</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/powloka-pvd-sputtering-roznice" />
   </url>
 </urlset>
