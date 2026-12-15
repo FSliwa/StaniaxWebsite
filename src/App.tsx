@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from 'react-router-dom'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import React, { Suspense, lazy, useEffect } from 'react'
 import { ScrollProgress } from './components/ui/ScrollProgress'
 import { CookieBanner } from './components/CookieBanner'
@@ -24,7 +24,6 @@ const LocalWarsawPage = lazy(() =>
   import('./pages/LocalWarsawPage').then((module) => ({ default: module.LocalWarsawPage })),
 )
 const NewsPage = lazy(() => import('./pages/NewsPage'))
-const ArticleLibraryPage = lazy(() => import('./pages/ArticleLibraryPage'))
 const GalleryPage = lazy(() => import('./pages/GalleryPage'))
 const ArticleAviation = lazy(() => import('./pages/ArticleAviation'))
 const ArticleBeauty = lazy(() => import('./pages/ArticleBeauty'))
@@ -124,10 +123,10 @@ function App() {
           <Route path="/en/news" element={<NewsPage lang="en" />} />
           <Route path="/de/news" element={<NewsPage lang="de" />} />
 
-          {/* Biblioteka artykulow */}
-          <Route path="/news/biblioteka" element={<ArticleLibraryPage lang="pl" />} />
-          <Route path="/en/news/library" element={<ArticleLibraryPage lang="en" />} />
-          <Route path="/de/news/bibliothek" element={<ArticleLibraryPage lang="de" />} />
+          {/* Przekierowania 301/SPA z dawnej biblioteki na glowny hub /news */}
+          <Route path="/news/biblioteka" element={<Navigate to="/news" replace />} />
+          <Route path="/en/news/library" element={<Navigate to="/en/news" replace />} />
+          <Route path="/de/news/bibliothek" element={<Navigate to="/de/news" replace />} />
 
           <Route path="/news/partnerstwo-z-wiodacym-producentem-lotniczym" element={<ArticleAviation lang="pl" />} />
           <Route path="/en/news/how-does-metallization-affect-material-performance" element={<ArticleAviation lang="en" />} />

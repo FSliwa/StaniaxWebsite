@@ -267,6 +267,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
             'Darüber hinaus prüfen wir Referenzmuster jeder Spritzgusscharge nach DIN EN ISO 2409 sowie auf Beständigkeit gegen Handschweiß, Kosmetikalkohole und übliche Reinigungsmittel. So erhalten Serienabnehmer langlebige Chrom-, Titan-, Gold- und Klavierlack-Effekte ohne Verzug an dünnwandigen Schnapphaken oder feinen Rastgeometrien. Technische Zeichnungen im STEP- oder IGES-Format werten unsere Ingenieure binnen 24 Stunden für eine präzise Gestell- und Maskierungsauslegung aus.',
           ],
         },
+        {
+          heading: 'Dreischichtiger PVD-Aufbau (Base Coat + 99,99 % Al + UV/2K-Topcoat) und Verpackungslogistik',
+          paragraphs: [
+            'Im Unterschied zur nasschemischen Kunststoffgalvanik wird beim thermischen Verdampfen im Hochvakuum ausschließlich hochreines 99,99-prozentiges Aluminium abgeschieden. Der erste Prozessschritt besteht aus einem nivellierenden Base Coat, der Fließnähte, feine Werkzeugriefen und Mikroporen des ABS- oder PC/ABS-Rohteils zu einer spiegelglatten Basis ausgleicht und gleichzeitig als spannungsfreie Haftbrücke dient.',
+            'Darüber hinaus folgt in der Planeten-Vakuumkammer die nanometergenau gesteuerte Aluminiumschicht, bevor ein transparenter oder gezielt lasierend eingefärbter UV- beziehungsweise 2K-Decklack (Top Coat) den Farbton - etwa Spiegelchrom, Champagner, Gelbgold-, Roségold-, Kupfer- oder Graphitoptik - sowie die mechanische und chemische Kratzfestigkeit einstellt. Für den europaweiten Lohnauftrag verpacken wir oberflächenempfindliche Sichtteile einzeln getrennt in Trays, Schaumzwischenlagen oder Mehrwegbehältern, sodass Ihre Montagelinie in Deutschland, Österreich oder Polen ohne Nachsortierung arbeiten kann. Jede Charge erhält vor der Auslieferung eine dokumentierte Prüfung der Schichtdicke (DFT), des Glanzgrades in GU sowie der Gitterschnitthaftung nach DIN EN ISO 2409 an mitlaufenden Referenzteilen. Auf Wunsch kennzeichnen wir jedes Versandgebinde mit Ihrer Artikelnummer, Werkzeugnest-Zuordnung und Chargennummer.',
+          ],
+        },
       ],
       applications: [
         'Parfümkappen, Cremetiegel-Kappen, Flakonringe und Spenderteile',
@@ -339,6 +346,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Regeneracja oraz zabezpieczanie kloszy poliwęglanowych warstwą UV',
           paragraphs: [
             'Poliwęglan nie posiada wrodzonej odporności na promieniowanie ultrafioletowe i łatwo ulega rysowaniu mechanicznemu. W STANIAX wykonujemy zarówno lustrzaną metalizację wewnętrznych masek i odbłyśników z PC-HT/BMC, jak i przemysłowe lakierowanie bezbarwne kloszy oraz wizjerów twardym lakierem sieciowanym UV.',
+            'Każdą serię elementów optycznych i technicznych z poliwęglanu weryfikujemy w protokole kontroli jakości pod kątem przyczepności siatki nacięć wg PN-EN ISO 2409, grubości suchej warstwy podkładowej i nawierzchniowej (DFT), połysku lustrzanego oraz braku mikropęknięć naprężeniowych przy otworach montażowych i zatrzaskach. Wypraski do prób wdrożeniowych zalecamy dostarczać w czystych przekładkach bez silikonowych środków antyadhezyjnych, co skraca czas uruchomienia serii do 5-10 dni roboczych.',
           ],
         },
       ],
@@ -411,6 +419,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'Internal projector optics require bare-metal reflectance (>92%) coupled with corrosion shielding from headlamp condensation - achieved cleanly via ultra-thin protective topcoat sealing. Exposed polycarbonate housings and lenses receive thicker UV-crosslinked clearcoats blocking road abrasion and yellowing.',
             'Our tooling department fabricates custom silicone shields so complex PC-HT headlamp bezels and light-guide frames receive razor-sharp transitions between high-reflection PVD zones and low-gloss black anti-glare surfaces in a single integrated production flow.',
+            'Before serial release, sample moldings from each polycarbonate or PEI tool cavity are evaluated for residual molding stress, cross-cut tape adhesion per PN-EN ISO 2409, dry-film thickness (DFT), and visual mirror clarity under collimated inspection lighting. Parts should be molded without silicone release sprays and packed in dust-free dividers so high-vacuum aluminum deposition achieves uniform ~90-92% visible reflectance across multi-thousand-piece lighting runs.',
           ],
         },
       ],
@@ -490,6 +499,8 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'Bei stark thermisch belasteten Bauteilen aus PEI Ultem oder duroplastischem BMC überwachen wir die Vakuumkammerkurve elektronisch auf Restdruck und Verdampfungsrate des 99,99 %-Reinaluminiums. Dadurch entsteht eine extrem dichte, korrosionsstabile Spiegelschicht ohne lokale Überhitzung am Spritzgusskörper.',
             'Anschließend wird eine transparente Schutzschicht aufgetragen, welche die hochreflektierende Aluminiumoberfläche vor Kondenswasser, Schwefelverbindungen und Reinigungschemikalien schützt. So erreichen Scheinwerferreflektoren, Kollimatoren und optische Sensoren dauerhaft über 92 Prozent gerichtete Lichtreflexion ohne Mikrorisse oder Delamination im Dauerbetrieb. Jedes Bauteil wird vor dem Verpacken im Prüffeld unter gerichtetem Prüflightspektrum auf makellose Spiegelhomogenität, saubere Kantenabdeckung und Maßhaltigkeit an den Aufnahmepunkten kontrolliert. Für Serienabrufe stellen wir auf Wunsch komplette Erstmusterdokumentationen bereit.',
+            'Darüber hinaus umfasst unser internes Qualitätsprotokoll für Polycarbonat- und PEI-Serien die Messung der Trockenschichtdicke (DFT), den Gitterschnitttest nach DIN EN ISO 2409 sowie die Kontrolle von Glanzgrad und Farbneutralität an Referenzmustern. Für einen störungsfreien Serienstart empfehlen wir silikonfreie Entformung im Spritzgusswerk sowie einzelteilgetrennte Tray-Verpackungen für den Hin- und Rücktransport zwischen Ihrem Werk und unserer Beschichtungsanlage in Józefów.',
+            'Bei der Auslegung neuer Spritzgusswerkzeuge für optische PC- und PC-HT-Bauteile beraten wir Konstrukteure bereits in der Entwicklungsphase zu optimalen Anspritzpunkten, Wandstärkenübergängen und Aufnahmepunkten für die Planetenrotation im Hochvakuum. Dadurch vermeiden Serienzulieferer lokale Eigenspannungen, Abschattungen an tiefen Lichtschächten sowie unnötigen Maskieraufwand an Rastnasen, Steckverbindern und Klebeflanschen. Musterlose aus Erstmusterwerkzeugen bearbeiten wir kurzfristig inklusive vollständiger Rückmeldung zur Beschichtbarkeit. Für wiederkehrende Abrufe im Leuchten- und Fahrzeugbau hinterlegen wir produktspezifische Trocknungs-, Rotations- und Lackierparameter fest in unserer Arbeitsvorbereitung, sodass jede Folgecharge dieselbe optische Gleichmäßigkeit und Haftfestigkeit erreicht.',
           ],
         },
       ],
@@ -566,6 +577,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
             'Coraz więcej marek kosmetycznych i producentów AGD przechodzi na monomateriałowy polipropylen z powodu recyklingu i niższego kosztu granulatu. Dzięki aktywacji w STANIAX elementy z PP mogą uzyskać pełne lustro chromu PVD, elegancką satynę Soft-Touch albo jednolity kolor RAL/Pantone dopasowany do szklanego flakonu.',
           ],
         },
+        {
+          heading: 'Okno czasowe po aktywacji, kontrola ISO 2409 i wymagania dla wtryskowni PP',
+          paragraphs: [
+            'Grupy polarne wytworzone na powierzchni polipropylenu podczas aktywacji płomieniowej lub fizykochemicznej stopniowo tracą reaktywność przy długim magazynowaniu. Dlatego w zakładzie STANIAX w Józefowie proces aktywacji jest bezpośrednio spięty w jednym ciągu technologicznym z natryskiem podkładu poliolefinowego (Base Coat / CPO), po którym nakładamy warstwę aluminium 99,99% w wysokiej próżni oraz bezbarwny lub barwiony lakier nawierzchniowy UV/2K.',
+            'Do każdej partii produkcyjnej prowadzimy kontrolę jakości obejmującą weryfikację energii powierzchniowej tuszami testowymi (minimum 44 mN/m), badanie przyczepności siatką nacięć wg PN-EN ISO 2409 (cel: klasa 0 bez odspojenia krawędzi), pomiar grubości powłoki oraz w aplikacjach kosmetycznych test odporności na 96% etanol. Od wtryskowni oczekujemy wyłącznie wyeliminowania silikonowych środków rozdzielających i separacji detali w transporcie, aby uniknąć zarysowań miękkiego surowego PP przed lakierowaniem. Przed uruchomieniem produkcji wielkoseryjnej przygotowujemy próbki wzorcowe na oryginalnych wypraskach klienta w celu zatwierdzenia odcienia, stopnia połysku GU oraz sposobu mocowania detalu na przyrządach obrotowych.',
+          ],
+        },
       ],
       applications: [
         'Monomateriałowe nakrętki, słoiczki i nasadki PP w branży kosmetycznej',
@@ -636,6 +654,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'European beauty brands migrating to 100% PP jars and caps still require luxury chrome collars or custom Pantone finishes matching glass flacons. Simultaneously, OEM exterior PP+EPDM diffusers demand scratch-resistant matte coatings that survive winter stone chips.',
             'Every production batch is verified via water-immersion and ISO 2409 cross-hatch tape testing to ensure zero edge peeling on living hinges, snap-fit closures, and flexible PP/EPDM automotive exterior trim.',
+          ],
+        },
+        {
+          heading: 'In-Line Activation Window, Three-Layer PVD Architecture & Molding Guidelines',
+          paragraphs: [
+            'Because oxidized polar functional groups on polypropylene decay if left unpainted in storage, STANIAX links surface activation directly with chlorinated polyolefin (CPO) priming and UV Base Coat leveling inside one continuous production schedule. For metallic effects, high-vacuum thermal evaporation deposits 99.99% pure aluminum followed by a clear or dye-tinted UV/2K Top Coat delivering mirror chrome, gold, rose-gold, copper, or graphite shades free of hexavalent chromium.',
+            'Incoming PP and recycled rPP moldings should be produced without silicone mold-release agents and packed in tray dividers or polybags to prevent transit scuffing on soft raw polyolefin skins. Every batch ships with QC protocol verification covering Dyne wettability (>=44 mN/m), PN-EN ISO 2409 cross-cut adhesion, dry-film thickness (DFT), gloss repeatability, and 96% ethanol wipe resistance for fragrance packaging.',
           ],
         },
       ],
@@ -715,6 +740,8 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'Die durch Beflammung oder Vorbehandlung erzeugten polaren Oberflächengruppen verlieren nach mehreren Tagen Lagerung an Reaktivität. Bei STANIAX werden PP-Lose deshalb unmittelbar im verketteten Durchlauf nach der Aktivierung grundiert, um dauerhafte ISO 2409 Gitterschnittwerte von Gt 0 über das gesamte Serienvolumen sicherzustellen.',
             'Zur Absicherung jeder Serienlieferung prüfen unsere Techniker regelmäßig die Oberflächenspannung mittels Testtinten (≥ 44 mN/m) sowie die Gitterschnitthaftung nach Feucht-Wärme-Lagerung. Auf diese Weise lassen sich selbst recycelte Post-Consumer-Polypropylen-Compounds (rPP) prozesssicher mit Hochglanz-Chrom-PVD, Soft-Touch-Lacken oder abriebfesten 2K-Decklacken veredeln. Auch bei dünnwandigen Klappverschlüssen, Spenderköpfen und elastischen Fahrzeugblenden bleibt die volle Biegewechselfestigkeit ohne Rissbildung im Lackfilm über die gesamte Lebensdauer des Bauteils erhalten. Vor Serienfreigabe fertigen wir Musterlose auf Ihren Original-Spritzgusswerkzeugen an.',
+            'Für metallische Oberflächen wird auf den geglätteten Base Coat im Hochvakuum reines 99,99-%-Aluminium thermisch aufgedampft und anschließend mit einem klaren oder lasierend getönten UV- bzw. 2K-Decklack (für Chrom-, Gold-, Roségold-, Kupfer- oder Graphitoptik) dauerhaft versiegelt. Bitte fertigen Sie PP-Rohteile im Spritzguss ohne silikonhaltige Trennmittel; unsere Endkontrolle dokumentiert Schichtdicke (DFT), Glanzgrad, DIN EN ISO 2409 Gitterschnitthaftung sowie 96-%-Ethanolbeständigkeit für Kosmetikverschlüsse.',
+            'Auch bei dickwandigen Tiegeldeckeln, Dosierpumpen, Klappscharnieren und strukturierten Gehäuseblenden aus Neuware-PP oder Rezyklat-Compounds stimmt unser Technologieteam Aufnahmedorne, Rotationstempo und Einbrenntemperatur unterhalb der Erweichungsgrenze exakt auf Ihre Bauteilgeometrie ab. So bleiben Innengewinde, Schnappverbindungen und Dichtlippen absolut maßhaltig, während die Sichtfläche im Verkaufsregal oder Fahrzeugeinsatz dauerhaft vor Kratzern, Handschweiß und Ausbleichen geschützt ist. Für Einkäufer und Projektentwickler aus Deutschland, Österreich und der Schweiz bieten wir kurzfristige Vorversuche auf Ihren Original-PP-Rohteilen an, um Haftung, Farbton und Verpackungskonzept vor dem Serienstart verbindlich freizugeben.',
           ],
         },
       ],
@@ -791,6 +818,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
             'Projektanci przemysłowi zastępują ciężkie korpusy aluminiowe wypraskami z PA6/PA66 GF, a następnie zlecają nam wykończenie metaliczne PVD lub ochronny natrysk 2K. Daje to redukcję masy o 40-55% bez kompromisu wizualnego czy ochronnego.',
           ],
         },
+        {
+          heading: 'Maskowanie wtopek mosiężnych, kontrola jakości PN-EN ISO 2409 i logistyka serii B2B',
+          paragraphs: [
+            'Wypraski konstrukcyjne z poliamidu PA6 i PA66 GF30 bardzo często zawierają zaprasowane tuleje gwintowane, gniazda łożysk oraz przylgnie uszczelniające, na których niedopuszczalny jest nawet kilkunastomikrometrowy naddatek lakieru. Przed wejściem na linię natryskową i do komory próżniowej w STANIAX zabezpieczamy strefy funkcyjne indywidualnie dobranymi zatyczkami silikonowymi oraz szablonami wielokrotnego użytku.',
+            'W przypadku wykończeń metalicznych stosujemy trójwarstwowy układ Base Coat wyrównujący włókno szklane + próżniowa warstwa aluminium 99,99% + lakier nawierzchniowy UV/2K (bezbarwny dla efektu chromu lub barwiony dla złota, miedzi i grafitu). Każde zamówienie B2B przechodzi odbiór jakościowy obejmujący test siatki nacięć wg PN-EN ISO 2409, pomiar grubości powłoki (DFT), kontrolę połysku GU i powtarzalności barwy RAL/NCS względem zatwierdzonego wzorca referencyjnego. Gotowe komponenty pakujemy w przekładki piankowe lub skrzyniopalety klienta z pełnym zabezpieczeniem krawędzi montażowych do bezpośredniego montażu na linii produkcyjnej w Polsce i krajach Unii Europejskiej, zapewniając stały rytm dostaw seryjnych w oknie 5-10 dni roboczych.',
+          ],
+        },
       ],
       applications: [
         'Pokrywy osprzętu silnika, obudowy czujników, wsporniki i kolektory PA66 GF30',
@@ -861,6 +895,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'For pre-smoothed prototypes printed in SLS PA12 nylon, STANIAX validates surface porosity on a sample trial and applies filling primer coats prior to 2K RAL color or aluminum PVD finishing.',
             'This trial-verified primer barrier improves surface uniformity and oil resistance on 3D-printed housings while targeting Class 0 cross-cut adhesion per PN-EN ISO 2409 across complex industrial geometries.',
+          ],
+        },
+        {
+          heading: 'Precision Masking of Brass Inserts, QC Protocol & European B2B Turnaround',
+          paragraphs: [
+            'Engineering moldings in PA6 and PA66 GF30 routinely incorporate overmolded brass threaded inserts, bearing seats, and O-ring sealing faces that must remain completely free of paint build-up. Before priming or vacuum loading at our Józefów plant, technicians fit custom high-temperature silicone plugs and reusable masking jigs tailored to your 3D STEP drawing.',
+            'When decorative or functional metallic finishes are specified on nylon, we apply a leveling Base Coat, deposit 99.99% pure aluminum via thermal evaporation in high vacuum, and seal the stack with a clear or dye-tinted UV/2K Top Coat. Every production lot is inspected for PN-EN ISO 2409 cross-cut adhesion, dry-film thickness (DFT), gloss units (GU), and reference-plaque color consistency, with standard 5-10 business day turnaround and palletized EU courier shipping. Finished PA6/PA66 housings are repacked into partitioned trays or returnable customer totes so assembly lines receive clean, thread-ready components with zero secondary deburring required.',
           ],
         },
       ],
@@ -940,6 +981,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'Lackierte Polyamidgehäuse im Außen- oder Motorbereich durchlaufen Haftfestigkeitstests nach PN-EN ISO 2409 sowie Praxisprüfungen auf Beständigkeit gegen Öle und Reiniger. Unsere 2K-PUR-Systeme versiegeln glasfaserhaltige Schnittkanten zuverlässig vor Unterwanderung und Farbausbleichung.',
             'Für Baugruppen mit eingepressten Messingbuchsen, Gewindeeinsätzen oder Dichtflächen fertigen wir passgenaue Silikonmaskierungen an, damit sämtliche Funktionsmaße ohne nachträgliche mechanische Nacharbeit sofort montagebereit beim Kunden eintreffen. Auch für korrosionsgeschützte PA6-GF30-Schaltgehäuse und Lüfterräder erstellen wir dokumentierte Qualitätsprotokolle inklusive Gitterschnittprüfung nach PN-EN ISO 2409. Vor dem Lackierdurchlauf werden alle Polyamid-Rohteile in temperaturgeregelten Umluftkammern konditioniert, damit im späteren Einbrenn- oder Vakuumprozess keinerlei Mikroblasen an den Glasfaserbrücken auftreten und die Oberfläche dauerhaft glatt, schlagzäh sowie chemikalienbeständig bleibt. Ob einzelnes Prototypgehäuse oder laufende Großserie mit mehreren Tausend Bauteilen pro Woche: Unser Werk in Józefów gewährleistet kurze Durchlaufzeiten von fünf bis zehn Werktagen inklusive sicherer Europaletten-Verpackung für den Direktversand nach Deutschland, Österreich und in die Schweiz.',
+            'Bei metallischen Effektbeschichtungen auf Polyamid kombinieren wir die porenfüllende Grundierung (Base Coat) mit thermisch im Hochvakuum verdampftem 99,99-%-Reinaluminium und einem medienfesten klaren oder getönten UV-/2K-Topcoat. Im Prüfprotokoll jeder Charge werden Trockenschichtdicke (DFT), Glanzgrad in GU, Farbtonkonstanz zum Freigabemuster sowie die Gitterschnittklasse nach DIN EN ISO 2409 festgehalten.',
           ],
         },
       ],
@@ -1088,6 +1130,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
             'Each production lot undergoes strict reference shade and gloss verification, cross-hatch tape adhesion testing after water immersion, and carton-rub abrasion checks so luxury flacons arrive on high-speed filling lines free of scratches or collar-fit issues.',
           ],
         },
+        {
+          heading: 'Neck-Thread Masking, Downstream Decoration Compatibility & EU Pallet Logistics',
+          paragraphs: [
+            'High-speed fragrance crimping and spirits capping lines require uncoated glass neck finishes so pump ferrules and closures seal without torque drift or flaking. STANIAX fits precision neck masks prior to spraying silane-promoted Base Coats, depositing 99.99% pure aluminum in high vacuum for mirror or half-mirror effects, and curing clear or tinted UV/2K Top Coats.',
+            'We also tune topcoat surface energy so downstream decorators can apply UV screen printing, pad printing, hot-foil stamping, or self-adhesive labels with reliable bond strength. Glassware arrives at and departs our Józefów plant on pallet layer pads or partitioned trays with documented QC checks covering PN-EN ISO 2409 adhesion, DFT film thickness, gloss units, and 96% ethanol resistance.',
+          ],
+        },
       ],
       applications: [
         'Perfume & Eau de Parfum glass flacons in frosted, gradient, and mirror gold PVD',
@@ -1164,6 +1213,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           paragraphs: [
             'Glasflakons und schwere Spirituosenflaschen liefern Abfüller aus Polen, Deutschland und Österreich direkt auf Zwischenlagen nach Józefów. Nach der Einbrenn- bzw. UV-Vernetzung durchläuft jede Charge eine visuelle Lichtkontrolle auf Läufer, Staubeinschlüsse sowie exakte Farb- und Glanzgradkonstanz anhand verbindlicher Referenzmuster.',
             'Darüber hinaus unterziehen wir Rückstellmuster jeder Produktionscharge einem verschärften Immersionstest mit 96-prozentigem Parfümethanol, einem Kondenswassertest sowie einer Abriebprüfung für den automatisierten Karton- und Etikettierdurchlauf. Durch staubfreie Neuverpackung in Zellstoff-Gefachen oder thermoformierten Trays können die veredelten Flakons ohne Zwischenreinigung direkt in Ihre Abfülllinie eingespeist werden. Auf Wunsch realisieren unsere Lackierer mehrstufige Farbverläufe, transparente Edelstein-Lasuren, matte Soft-Feel-Haptiken oder kombinierte Gold- und Platin-PVD-Spiegelzonen mit gestochen scharfen Sichtfenstern für die Füllstandskontrolle. Für Markenhersteller und Lohnabfüller aus dem DACH-Raum bemustern wir Ihre Originalflakons kurzfristig in mehreren Farb- und Glanzabstufungen nach Pantone-, RAL- oder NCS-Vorgabe.',
+            'Bei metallisierten Glasflakons entsteht der Chrom-, Gold-, Roségold- oder Kupferglanz durch thermisches Aufdampfen von 99,99-%-Reinaluminium auf einen silanvernetzten Grundlack und anschließende Versiegelung mit einem klaren oder lasierend eingefärbten UV-/2K-Topcoat, dokumentiert nach DIN EN ISO 2409, Schichtdicke (DFT) und Glanzgrad.',
           ],
         },
       ],

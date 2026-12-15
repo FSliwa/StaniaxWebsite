@@ -1,13 +1,48 @@
 import type { Lang } from '@/lib/translations'
 import { SERVICES, SERVICE_SLUGS, type ServiceId } from './services'
-import { COMPARISON_ORDER, COMPARISON_SLUGS, COMPARISONS } from './comparisons'
-import { SUBSTRATE_ORDER, SUBSTRATE_SLUGS, SUBSTRATES } from './substrates'
+import { COMPARISON_ORDER, COMPARISON_SLUGS, COMPARISONS, type ComparisonId } from './comparisons'
+import { SUBSTRATE_ORDER, SUBSTRATE_SLUGS, SUBSTRATES, type SubstrateId } from './substrates'
+import { BLOG_POSTS } from './blog-posts'
+import { BLOG_POST_GROUPS } from './blog-posts/slugs'
 import {
   HEADLIGHT_PRICING_PAGE,
   LOCAL_WARSAW_PAGE,
   LOCAL_WARSAW_SLUGS,
   PRICING_SLUGS,
 } from './specialty-pages'
+
+export const SUBSTRATE_PARENT_SERVICE: Record<SubstrateId, ServiceId> = {
+  abs: 'plastic-metallization',
+  pc: 'vacuum-metallization',
+  pp: 'plastic-painting',
+  pa: 'plastic-painting',
+  glass: 'glass-painting',
+  'xenon-led-lenses': 'reflectors',
+  'cosmetic-packaging': 'plastic-metallization',
+  '3d-prints': 'vacuum-metallization',
+  'emi-esd': 'vacuum-metallization',
+}
+
+export const COMPARISON_PARENT_SERVICE: Record<ComparisonId, ServiceId> = {
+  'pvd-vs-galvanic': 'vacuum-metallization',
+  'pvd-vs-spray-chrome': 'vacuum-metallization',
+  'pvd-vs-powder-coating': 'spray-painting',
+  'pvd-vs-hydrographics': 'plastic-metallization',
+  'reflector-vs-aftermarket': 'reflectors',
+  'polishing-vs-internal-pvd': 'reflectors',
+  'pvd-vs-biled-retrofit': 'reflectors',
+  'uv-hardcoat-vs-acetone-vapor': 'reflectors',
+}
+
+export function getParentServiceBreadcrumb(
+  serviceId: ServiceId,
+  lang: Lang,
+): { name: string; path: string } {
+  return {
+    name: SERVICES[serviceId].locales[lang].breadcrumbLabel,
+    path: SERVICE_SLUGS[serviceId][lang],
+  }
+}
 
 export interface HubLinkEntry {
   title: string
@@ -93,12 +128,7 @@ const HUB_COPY: Record<
 export function getHomeEngineeringHub(lang: Lang): HomeEngineeringHub {
   const c = HUB_COPY[lang]
   const galleryPath = lang === 'pl' ? '/gallery' : `/${lang}/gallery`
-  const libraryPath =
-    lang === 'pl'
-      ? '/news/biblioteka'
-      : lang === 'de'
-        ? '/de/news/bibliothek'
-        : '/en/news/library'
+  const libraryPath = lang === 'pl' ? '/news' : `/${lang}/news`
 
   return {
     eyebrow: c.eyebrow,
@@ -190,6 +220,16 @@ export function getServiceClusterLinks(
     path: LOCAL_WARSAW_SLUGS[lang],
   }
 
+  const blogGuide = (groupIdx: number): HubLinkEntry => {
+    const slug = BLOG_POST_GROUPS[groupIdx][lang]
+    const post = BLOG_POSTS.find((p) => p.slug === slug)
+    return {
+      title: post ? post.heading : slug,
+      meta: post ? post.category : 'B2B Guide',
+      path: slug,
+    }
+  }
+
   const map: Record<ServiceId, HubLinkEntry[]> = {
     reflectors: [
       pricingEntry,
@@ -198,6 +238,7 @@ export function getServiceClusterLinks(
       cmp('reflector-vs-aftermarket'),
       cmp('pvd-vs-biled-retrofit'),
       cmp('uv-hardcoat-vs-acetone-vapor'),
+      blogGuide(0),
     ],
     'vacuum-metallization': [
       cmp('pvd-vs-galvanic'),
@@ -206,6 +247,9 @@ export function getServiceClusterLinks(
       sub('3d-prints'),
       sub('emi-esd'),
       sub('abs'),
+      blogGuide(3),
+      blogGuide(1),
+      blogGuide(0),
     ],
     'plastic-metallization': [
       sub('cosmetic-packaging'),
@@ -214,6 +258,8 @@ export function getServiceClusterLinks(
       sub('abs'),
       sub('pp'),
       sub('3d-prints'),
+      blogGuide(1),
+      blogGuide(3),
     ],
     'plastic-painting': [
       sub('abs'),
@@ -222,12 +268,14 @@ export function getServiceClusterLinks(
       sub('emi-esd'),
       sub('3d-prints'),
       cmp('uv-hardcoat-vs-acetone-vapor'),
+      blogGuide(2),
     ],
     'glass-painting': [
       sub('glass'),
       sub('cosmetic-packaging'),
       cmp('pvd-vs-spray-chrome'),
       cmp('pvd-vs-powder-coating'),
+      blogGuide(0),
     ],
     'spray-painting': [
       sub('emi-esd'),
@@ -236,6 +284,7 @@ export function getServiceClusterLinks(
       cmp('pvd-vs-spray-chrome'),
       sub('pa'),
       sub('abs'),
+      blogGuide(2),
     ],
   }
 

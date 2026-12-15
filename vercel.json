@@ -12,6 +12,21 @@
       ],
       "destination": "https://www.staniax.pl/:path*",
       "permanent": true
+    },
+    {
+      "source": "/news/biblioteka",
+      "destination": "/news",
+      "permanent": true
+    },
+    {
+      "source": "/en/news/library",
+      "destination": "/en/news",
+      "permanent": true
+    },
+    {
+      "source": "/de/news/bibliothek",
+      "destination": "/de/news",
+      "permanent": true
     }
   ],
   "headers": [

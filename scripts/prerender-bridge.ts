@@ -40,4 +40,7 @@ export {
 export {
   getHomeEngineeringHub,
   getServiceClusterLinks,
+  SUBSTRATE_PARENT_SERVICE,
+  COMPARISON_PARENT_SERVICE,
+  getParentServiceBreadcrumb,
 } from '../src/data/hub-links'

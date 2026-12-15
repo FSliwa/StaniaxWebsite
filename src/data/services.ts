@@ -131,7 +131,6 @@ export const STATIC_ROUTE_EQUIVALENTS: Array<Record<Lang, string>> = [
   { pl: '/', en: '/en', de: '/de' },
   ...SERVICE_ORDER.map((id) => SERVICE_SLUGS[id]),
   { pl: '/news', en: '/en/news', de: '/de/news' },
-  { pl: '/news/biblioteka', en: '/en/news/library', de: '/de/news/bibliothek' },
   {
     pl: '/news/partnerstwo-z-wiodacym-producentem-lotniczym',
     en: '/en/news/how-does-metallization-affect-material-performance',

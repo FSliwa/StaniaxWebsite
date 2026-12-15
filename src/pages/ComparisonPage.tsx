@@ -6,6 +6,10 @@ import {
   COMPARISONS,
   type ComparisonId,
 } from '@/data/comparisons'
+import {
+  COMPARISON_PARENT_SERVICE,
+  getParentServiceBreadcrumb,
+} from '@/data/hub-links'
 import { applySeoHead } from '@/lib/seo'
 import { SiteHeader } from '@/components/SiteHeader'
 import { BigFooter } from '@/components/BigFooter'
@@ -52,12 +56,14 @@ export function ComparisonPage({ comparisonId, lang }: ComparisonPageProps) {
   const slugs = COMPARISON_SLUGS[comparisonId]
   const labels = LABELS[lang]
   const homePath = lang === 'pl' ? '/' : `/${lang}`
-  const libraryPath =
-    lang === 'pl' ? '/news/biblioteka' : `/${lang}/news/${lang === 'de' ? 'bibliothek' : 'library'}`
+  const parentServiceCrumb = getParentServiceBreadcrumb(
+    COMPARISON_PARENT_SERVICE[comparisonId],
+    lang,
+  )
 
   const breadcrumbs: BreadcrumbEntry[] = [
     { name: labels.home, path: homePath },
-    { name: labels.compareHub, path: libraryPath },
+    parentServiceCrumb,
     { name: page.breadLabel, path: slugs[lang] },
   ]
 
@@ -77,7 +83,7 @@ export function ComparisonPage({ comparisonId, lang }: ComparisonPageProps) {
       ogType: 'article',
       breadcrumbs: [
         { name: labels.home, path: homePath },
-        { name: labels.compareHub, path: libraryPath },
+        parentServiceCrumb,
         { name: page.breadLabel, path: slugs[lang] },
       ],
       faq: page.faq,
@@ -87,7 +93,7 @@ export function ComparisonPage({ comparisonId, lang }: ComparisonPageProps) {
         description: page.metaDesc,
       },
     })
-  }, [comparisonId, lang, page, slugs, labels, homePath, libraryPath])
+  }, [comparisonId, lang, page, slugs, labels, homePath, parentServiceCrumb.name, parentServiceCrumb.path])
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-900 font-sans selection:bg-blue-600 selection:text-white">

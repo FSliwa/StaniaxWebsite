@@ -141,6 +141,13 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'Modern factory LED headlamps rely on multi-faceted PC-HT reflector cups that oxidize from moisture ingress or heatsink thermal spikes. Recoating the OEM cup saves €1,000-€2,500 over buying a complete replacement LED headlamp.',
           ],
         },
+        {
+          heading: 'How to Prepare Dismounted Reflector Bowls for EU Courier Shipment to Józefów',
+          paragraphs: [
+            'STANIAX operates strictly as an industrial PVD vacuum metallization and coating plant - vehicle bumper removal, headlamp ungluing, and re-sealing are performed by your automotive workshop or lighting specialist before shipping the dismounted reflector bowls to our facility at ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów.',
+            'Before packing, remove bulbs, igniters, solenoids, and rubber grommets, and never wipe the fragile remaining factory aluminum layer with paper towels or degreasing solvents. Wrap each bowl individually in soft bubble wrap inside a rigid double-wall carton with at least 5 cm cushioning on all sides. Every restored bowl undergoes thermal barrier priming, 99.99% pure aluminum thermal evaporation (~90-92% visible reflectance), thin protective sealing, and optical surface inspection prior to insured return dispatch. Include your workshop return address, VAT invoice details, and phone contact inside the parcel so our reception team in Józefów can register the batch immediately upon courier arrival and return the restored optics within 5-7 business days with 3-5 year durability.',
+          ],
+        },
       ],
       applications: [
         'D1S, D2S, D3S, D4S Bi-Xenon projector bowls (Hella, Valeo, Bosch AL, Koito)',
@@ -213,6 +220,13 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'Auch bei modernen Voll-LED-Scheinwerfern erblinden hochbelastete PC-HT-Spiegelkassetten durch Kondensat oder Überhitzung. Unsere Niedertemperatur-PVD-Bedampfung rettet das Originalbauteil und erspart vierstellige Neuteilkosten.',
             'Weil das Hochtemperatur-Polycarbonat (PC-HT) moderner Matrix- und Voll-LED-Module empfindlich auf aggressive Beizchemie reagiert, setzt STANIAX auf ein substratschonendes Reinigungs- und UV-Primersystem unter 65 °C. So bleiben feinste optische Facetten, Rastnasen und Referenzpunkte für das Steuergerät hundertprozentig maßhaltig.',
             'Für freie Kfz-Meisterbetriebe, Oldtimer-Restauratoren, Speditionen und Flottenbetreiber aus Deutschland, Österreich und der Schweiz bieten wir transparente Festpreise je Spiegelschale sowie eine dokumentierte Endkontrolle jedes einzelnen Reflektors vor dem versicherten Rückversand.',
+          ],
+        },
+        {
+          heading: 'Versandvorbereitung ausgebauter Reflektoren für Werkstätten aus dem DACH-Raum',
+          paragraphs: [
+            'Bitte beachten Sie die klare Arbeitsteilung: STANIAX ist ein spezialisiertes PVD-Vakuum- und Lackierwerk (kein Kfz-Demontagebetrieb) - Ausbau des Scheinwerfers am Fahrzeug sowie das Öffnen und spätere Neuabdichten des Gehäuses erfolgen in Ihrer Fachwerkstatt, bevor Sie die ausgebauten Reflektorschalen an unser Werk in der ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów senden.',
+            'Entfernen Sie vor dem Versand Leuchtmittel, Zündgeräte, Klappenmagnete und Kabelbäume und wischen Sie die empfindliche Restverspiegelung keinesfalls trocken ab. Verpacken Sie jede Schale einzeln in Luftpolsterfolie im stabilen Umkarton; nach schonender Entschichtung, hitzefester Grundierung, 99,99-%-Reinaluminium-Bedampfung und Schutzversiegelung erfolgt der versicherte Rückversand innerhalb von 5-7 Werktagen.',
           ],
         },
       ],
@@ -289,6 +303,13 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'Obsługujemy zarówno serie wdrożeniowe od kilkuset do kilku tysięcy sztuk przy premierach niszowych perfum, jak i stałe kontrakty wielkoseryjne dla polskich oraz europejskich przetwórców wtryskowych i rozlewni.',
           ],
         },
+        {
+          heading: 'Budowa trójwarstwowej powłoki PVD i protokół kontroli jakości dla branży beauty',
+          paragraphs: [
+            'W technologii STANIAX efekt lustrzanego chromu, szampana, żółtego złota, różowego złota, miedzi lub ciemnego grafitu na opakowaniach kosmetycznych powstaje w precyzyjnym układzie trójwarstwowym: lakier podkładowy wyrównujący (Base Coat) + napylana termicznie w wysokiej próżni warstwa aluminium 99,99% + bezbarwny lub transparentnie barwiony lakier nawierzchniowy UV/2K (Top Coat). Takie rozwiązanie jest całkowicie wolne od chromu sześciowartościowego Cr(VI) i pozwala precyzyjnie stroić odcień pod wzorzec marki.',
+            'Każda partia nakrętek, słoików i flakonów przechodzi udokumentowaną kontrolę obejmującą test siatki nacięć wg PN-EN ISO 2409, pomiar grubości powłoki (DFT), weryfikację jednostek połysku (GU), odporność na 96% etanol perfumeryjny i olejki zapachowe oraz czystość gwintów wewnętrznych przed spakowaniem na tacki lub w przekładki kartonowe. Na etapie wdrożenia nowego opakowania przygotowujemy zestaw próbek referencyjnych o różnym nasyceniu koloru i stopniu połysku (lustro, satyna, mat), co ułatwia działom marketingu i zakupów precyzyjną akceptację wzorca produkcyjnego przed startem serii.',
+          ],
+        },
       ],
       applications: [
         'Nakrętki perfumeryjne, pierścienie atomizerów i nasadki z PP, ABS oraz Surlynu',
@@ -358,6 +379,13 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Scalable European Contract Coating from Pilot SKUs to High Volume',
           paragraphs: [
             'Whether finishing 1,000 collector flacons for a niche fragrance house or 100,000+ injection-molded jars per month, our central EU facility delivers documented batch quality within 5-10 business days.',
+          ],
+        },
+        {
+          heading: 'Three-Layer Al PVD + Tinted UV/2K Top Coat Architecture & Perfumery QC Protocol',
+          paragraphs: [
+            'Every metallic shade on cosmetic closures and glass containers - mirror chrome, champagne, yellow gold, rose gold, copper, or dark gunmetal - is engineered through STANIAX three-stage architecture: a leveling Base Coat, high-vacuum thermal evaporation of 99.99% pure aluminum, and a clear or precision dye-tinted UV/2K Top Coat. No heavy-metal electroplating baths or hexavalent chromium compounds are used at any step.',
+            'Prior to dispatch, each packaging lot undergoes standardized quality control documented on its batch protocol: cross-cut adhesion testing per PN-EN ISO 2409 (Class 0 target), dry-film thickness (DFT), gloss unit (GU) and master-plaque shade repeatability, 96% perfumery ethanol and essential-oil rub/immersion testing, and dust-free tray repacking ready for automated capping lines. During new SKU onboarding our laboratory prepares graded shade and gloss approval samples directly on your molded caps and flint bottles so brand managers and filling plants sign off on identical physical master references before high-volume European fulfillment begins.',
           ],
         },
       ],
@@ -432,6 +460,8 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'Auf Ihren Original-Werkzeugmustern fertigen wir kurzfristig Freigabemuster in unterschiedlichen Glanz- und Goldabstufungen bei regulären Serienlaufzeiten von 5-10 Werktagen.',
             'Jede Produktionscharge durchläuft standardisierte Qualitätsprüfungen für die Kosmetikindustrie: Gitterschnittprüfung nach DIN EN ISO 2409, Alkohol-Reibtest mit 96-prozentigem Parfümethanol sowie Glanz- und Farbtonkontrolle anhand verbindlicher Referenzmuster. Dadurch vermeiden Kosmetikhersteller und Lohnabfüller zuverlässig Transportschäden, Abrieb im Faltschachtelkarton oder Spannungsrisse an dickwandigen SAN- und PETG-Tiegeln.',
             'Neben vollflächigem Hochglanz-Chrom und Champagnergold realisieren wir halbtransparente Rauchglas-Lasuren zur optischen Füllstandskontrolle, samtige Soft-Touch-Haptiklacke für exklusive Hautpflegeserien sowie fließende Zweifarb-Ombré-Verläufe auf dickwandigen Parfümflaschen und Raumduft-Diffusoren. Jede Palette verlässt unser Werk in Józefów mit Chargenprotokoll und staubgeschützter Einzelteil-Trennung für höchste Linieneffizienz beim Abfüller.',
+            'Technologisch basiert jeder Gold-, Roségold-, Kupfer-, Platin- oder Chromton auf unserem REACH-konformen Dreischichtsystem aus glättendem Base Coat, im Hochvakuum thermisch verdampftem 99,99-%-Reinaluminium und einem klaren oder lasierend eingefärbten UV-/2K-Decklack (Top Coat), geprüft auf Schichtdicke (DFT), Glanzgrad (GU) und Gitterschnitt nach DIN EN ISO 2409.',
+            'Für einen reibungslosen Serienanlauf empfehlen wir Spritzgusswerken eine absolut silikonfreie Entformung sowie staubdicht verschlossene Gebinde oder Tiefziehtrays für die Rohwarenanlieferung. Auf Ihren Originalteilen bemustern wir vor Produktionsbeginn mehrere Farbnuancen und Glanzstufen von Spiegelhochglanz bis Seidenmatt, hinterlegen verbindliche Grenzmuster im Prüffeld und sichern so konstante Nachlieferungen über mehrjährige Kosmetik-Produktzyklen im gesamten europäischen Markt. Auf Wunsch stimmen wir Kartonmaße, Zwischenlagen und Etikettierung der Versandpaletten exakt auf die Warenannahme Ihrer Lohnabfüllung in Deutschland, Österreich, Frankreich oder Polen ab, sodass kein zusätzliches Umpacken vor der Abfüllmaschine erforderlich ist.',
           ],
         },
       ],
@@ -651,6 +681,14 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'Vor der Serien- oder Kleinserienfreigabe erstellen wir auf Wunsch ein verbindliches Referenzmuster direkt auf Ihrem angelieferten 3D-Druckteil.',
           ],
         },
+        {
+          heading: 'Anlieferungsrichtlinien für 3D-Druckteile und Dreischicht-PVD-Qualitätskontrolle',
+          paragraphs: [
+            'Damit SLA-, DLP- oder vorbehandelte SLS-Prototypen im Hochvakuum ein fehlerfreies Spiegelbild erreichen, sollten Stützstrukturen bündig verschliffen, Harzreste in Sacklöchern vollständig mit Isopropanol ausgespült und Bauteile ohne Silikonöle oder Wachspolituren angeliefert werden. Bei hohlen Harzmodellen empfehlen wir definierte Entlüftungsöffnungen, damit beim Evakuieren auf 10⁻⁴ mbar kein Innendruck entsteht.',
+            'Für Chrom-, Gold-, Roségold- oder Graphit-Effekte appliziert STANIAX zunächst einen porenfüllenden Base Coat, bedampft das Bauteil thermisch mit 99,99-%-Reinaluminium und schützt die Spiegelschicht mit einem klaren oder eingefärbten UV-/2K-Topcoat. Jede Prototypen- und Kleinserienlieferung wird auf Schichtdicke (DFT), Glanzgrad und Haftfestigkeit nach DIN EN ISO 2409 am Referenzmuster geprüft und bruchsicher nach Deutschland, Österreich oder Polen versendet.',
+            'Bitte übermitteln Sie uns bei Ihrer Anfrage neben dem 3D-STEP-Modell auch das genaue Druckmaterial (z. B. Standard-SLA-Harz, High-Temp-Photopolymer, PA12-Lasersinter oder ASA-Filament) sowie die Information, ob Funktionsgewinde, Passsitze oder transparente Lichtfenster maskiert bleiben sollen. Auf dieser Basis legen unsere Ingenieure Aufnahmepunkte, Trocknungstemperatur unter 60 °C und Schichtdicke so aus, dass selbst filigrane Designstudien und Messeexponate verzugsfrei mit Serienanmutung ausgeliefert werden. Für Designagenturen, Verpackungsentwickler und Forschungsabteilungen aus dem DACH-Raum koordinieren wir zudem Express-Musterläufe innerhalb von zwei bis drei Werktagen vor wichtigen Präsentationsterminen oder Fotoproduktionen.',
+          ],
+        },
       ],
       applications: [
         'Messe- und Fotomuster für Flakons, Verschlüsse und Konsumgüter aus SLA-Harz',
@@ -723,6 +761,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Indywidualne próby technologiczne i krótkie serie B2B w Józefowie',
           paragraphs: [
             'W zakładzie STANIAX w Józefowie obsługujemy elastycznie prototypy, wdrożenia B+R oraz krótkie i średnie serie obudów po uzgodnieniu wymagań technicznych i wykonaniu wzorców referencyjnych do badań EMC po stronie zamawiającego.',
+            'Podczas odbioru partii technicznej kontrolujemy przyczepność układu powłokowego metodą siatki nacięć wg PN-EN ISO 2409, grubość warstw lakierniczych (DFT), ciągłość pokrycia wewnętrznych ścianek warstwą aluminium 99,99% oraz brak zapylenia na maskowanych polach styku, tulejach gwintowanych i oknach optycznych.',
           ],
         },
       ],
@@ -794,6 +833,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Trial-Based R&D & Agile B2B Batches Near Warsaw',
           paragraphs: [
             'At our Józefów facility we support R&D pilot samples and small-to-medium B2B batches once geometry, masking requirements, and client-side EMC test samples have been mutually validated.',
+            'Every enclosure batch undergoes in-house inspection covering PN-EN ISO 2409 cross-cut adhesion, dry-film thickness (DFT), visual continuity of the internal 99.99% aluminum PVD film across ribs and corners, and clean masking boundaries around grounding pads, brass inserts, and display apertures.',
           ],
         },
       ],
@@ -865,6 +905,14 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Technische Erstbemusterung anhand Ihrer STEP-Zeichnung',
           paragraphs: [
             'Unser Technologieteam in Józefów prüft anhand Ihrer 3D-Daten die Maskierbarkeit, erstellt Musterteile zur Freigabe für Ihre kundenseitigen EMV-Prüfungen und kalkuliert Klein- sowie Mittelserien transparent.',
+          ],
+        },
+        {
+          heading: 'Konstruktionshinweise für Kunststoffgehäuse, Kontaktzonen und Qualitätsprotokoll',
+          paragraphs: [
+            'Für eine gleichmäßige Aluminium-Abscheidung bis in tiefe Gehäusekassetten sollten scharfe Hinterschneidungen möglichst vermieden und innere Versteifungsrippen mit großzügigen Entformungsschrägen ausgelegt werden. Umlaufende Kontaktstege zur Deckelkontaktierung sowie Messing-Gewindeeinsätze berücksichtigen wir bereits bei der Auslegung der Silikonmasken und Aufnahmegestelle.',
+            'Im Unterschied zu kupfer- oder silberhaltigen Leitlacken bringt die im Hochvakuum thermisch verdampfte 99,99-%-Reinaluminiumschicht kaum Zusatzgewicht in tragbare Handmessgeräte oder Sensorgehäuse ein. Jede gefertigte Serie wird in unserem Prüffeld auf Gitterschnitthaftung nach DIN EN ISO 2409, Trockenschichtdicke (DFT) des äußeren 2K-PUR-Aufbaus, saubere Maskierkanten sowie visuelle Schichtdurchgängigkeit dokumentiert kontrolliert und transportsicher auf Paletten oder in ESD-gerechten Kundentrays zurückgesendet.',
+            'Für die Angebotserstellung und Erstbemusterung senden Entwicklungsabteilungen ihre 3D-STEP-Baugruppe inklusive markierter Kontakt- und Isolationsflächen sowie der verwendeten Kunststofftype (z. B. PC/ABS, flammgeschütztes ABS oder glasfaserverstärktes PA66) per E-Mail an unser Werk. Nach Freigabe der ersten Mustergehäuse durch Ihr eigenes Prüflabor reproduzieren wir Maskierung, Innenbedampfung und äußere RAL- oder Soft-Touch-Lackierung mit festen Durchlaufzeiten von fünf bis zehn Werktagen für wiederkehrende B2B-Serienabrufe. Durch spezielle Aufnahmerahmen in unseren Planeten-Vakuumkammern lassen sich sowohl kompakte Handgeräte-Halbschalen als auch größere Steuerungsdeckel und Frontblenden wirtschaftlich ohne Werkzeugumbau am Spritzgusswerkzeug veredeln und chargenrein etikettiert direkt an Ihre Elektronikfertigung in Europa liefern.',
           ],
         },
       ],

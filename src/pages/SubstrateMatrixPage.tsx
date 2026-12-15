@@ -6,6 +6,10 @@ import {
   SUBSTRATES,
   type SubstrateId,
 } from '@/data/substrates'
+import {
+  SUBSTRATE_PARENT_SERVICE,
+  getParentServiceBreadcrumb,
+} from '@/data/hub-links'
 import { applySeoHead } from '@/lib/seo'
 import { SiteHeader } from '@/components/SiteHeader'
 import { BigFooter } from '@/components/BigFooter'
@@ -65,12 +69,14 @@ export function SubstrateMatrixPage({ substrateId, lang }: SubstrateMatrixPagePr
   const slugs = SUBSTRATE_SLUGS[substrateId]
   const labels = LABELS[lang]
   const homePath = lang === 'pl' ? '/' : `/${lang}`
-  const libraryPath =
-    lang === 'pl' ? '/news/biblioteka' : `/${lang}/news/${lang === 'de' ? 'bibliothek' : 'library'}`
+  const parentServiceCrumb = getParentServiceBreadcrumb(
+    SUBSTRATE_PARENT_SERVICE[substrateId],
+    lang,
+  )
 
   const breadcrumbs: BreadcrumbEntry[] = [
     { name: labels.home, path: homePath },
-    { name: labels.hub, path: libraryPath },
+    parentServiceCrumb,
     { name: page.breadLabel, path: slugs[lang] },
   ]
 
@@ -89,7 +95,7 @@ export function SubstrateMatrixPage({ substrateId, lang }: SubstrateMatrixPagePr
       },
       breadcrumbs: [
         { name: labels.home, path: homePath },
-        { name: labels.hub, path: libraryPath },
+        parentServiceCrumb,
         { name: page.breadLabel, path: slugs[lang] },
       ],
       faq: page.faq,
@@ -99,7 +105,7 @@ export function SubstrateMatrixPage({ substrateId, lang }: SubstrateMatrixPagePr
         description: page.metaDesc,
       },
     })
-  }, [substrateId, lang, page, slugs, labels, homePath, libraryPath])
+  }, [substrateId, lang, page, slugs, labels, homePath, parentServiceCrumb.name, parentServiceCrumb.path])
 
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-900 font-sans selection:bg-blue-600 selection:text-white">

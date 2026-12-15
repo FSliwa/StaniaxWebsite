@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { execFileSync } from "child_process";
 import { fileURLToPath, pathToFileURL } from "url";
 import * as esbuild from "esbuild";
 
@@ -15,7 +16,63 @@ if (!fs.existsSync(indexPath)) {
   process.exit(1);
 }
 
-const LASTMOD = new Date().toISOString().slice(0, 10);
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+
+const BASELINE_SOURCE_LASTMOD = {
+  "src/pages/HomePage.tsx": "2026-11-29",
+  "src/lib/translations.ts": "2026-11-29",
+  "src/pages/GalleryPage.tsx": "2026-12-07",
+  "src/data/services-pl.ts": "2026-12-07",
+  "src/data/services-en.ts": "2026-12-07",
+  "src/data/services-de.ts": "2026-12-07",
+  "src/data/news.ts": "2026-12-07",
+  "src/data/articles.ts": "2026-12-07",
+  "src/data/comparisons.ts": "2026-12-07",
+  "src/data/comparisons-wave2.ts": "2026-11-29",
+  "src/data/substrates.ts": "2026-12-15",
+  "src/data/substrates-wave2.ts": "2026-12-15",
+  "src/data/specialty-pages.ts": "2026-12-15",
+};
+
+const sourceLastmodCache = new Map();
+function getSourceLastmod(relFiles) {
+  const list = Array.isArray(relFiles) ? relFiles : [relFiles];
+  const cacheKey = list.join("|");
+  if (sourceLastmodCache.has(cacheKey)) return sourceLastmodCache.get(cacheKey);
+
+  let best = list.reduce((acc, f) => {
+    const base = BASELINE_SOURCE_LASTMOD[f] || "2026-11-29";
+    return base > acc ? base : acc;
+  }, "2026-11-17");
+
+  const gitDir = path.join(rootDir, ".git");
+  if (fs.existsSync(gitDir)) {
+    try {
+      const dirty = execFileSync(
+        "git",
+        ["status", "--porcelain", "--", ...list],
+        { cwd: rootDir, encoding: "utf-8", stdio: ["ignore", "pipe", "ignore"] },
+      ).trim();
+      if (dirty) {
+        best = BUILD_DATE > best ? BUILD_DATE : best;
+      } else {
+        const gitDate = execFileSync(
+          "git",
+          ["log", "-1", "--format=%cs", "--", ...list],
+          { cwd: rootDir, encoding: "utf-8", stdio: ["ignore", "pipe", "ignore"] },
+        ).trim();
+        if (/^\d{4}-\d{2}-\d{2}$/.test(gitDate) && gitDate > best) {
+          best = gitDate;
+        }
+      }
+    } catch {
+      // Fallback safely to baseline map when git binary or shallow history is unavailable
+    }
+  }
+
+  sourceLastmodCache.set(cacheKey, best);
+  return best;
+}
 
 const HERO_IMAGE_PREFIXES = {
   reflectorsHero: "odblysniki-nowe-1",
@@ -1037,15 +1094,20 @@ function renderBofuCtaHtml(lang, contextLabel) {
 }
 
 function renderComparisonPage(comparisonId, lang, bridge) {
-  const { COMPARISONS, COMPARISON_SLUGS, STATIC_ROUTE_EQUIVALENTS } = bridge;
+  const {
+    COMPARISONS,
+    COMPARISON_SLUGS,
+    COMPARISON_PARENT_SERVICE,
+    getParentServiceBreadcrumb,
+  } = bridge;
   const page = COMPARISONS[comparisonId][lang];
   const slugs = COMPARISON_SLUGS[comparisonId];
   const copy = getGeoChromeCopy(lang);
   const labels = getLayoutLabels(lang);
-  const libGroup = STATIC_ROUTE_EQUIVALENTS.find(
-    (g) => g.pl === "/news/biblioteka",
+  const parentServiceCrumb = getParentServiceBreadcrumb(
+    COMPARISON_PARENT_SERVICE[comparisonId],
+    lang,
   );
-  const libraryPath = (libGroup && libGroup[lang]) || "/news/biblioteka";
   const currentPath = slugs[lang];
 
   const rowsHtml = page.comparisonRows
@@ -1062,7 +1124,7 @@ function renderComparisonPage(comparisonId, lang, bridge) {
   const bodyHtml = `
   ${renderBreadcrumbsHtml([
     { name: labels.home, path: labels.serviceLinks.home },
-    { name: copy.compareHub, path: libraryPath },
+    parentServiceCrumb,
     { name: page.breadLabel, path: currentPath },
   ])}
 
@@ -1128,7 +1190,7 @@ function renderComparisonPage(comparisonId, lang, bridge) {
     ogType: "article",
     breadcrumbs: [
       { name: labels.home, path: labels.serviceLinks.home },
-      { name: copy.compareHub, path: libraryPath },
+      parentServiceCrumb,
       { name: page.breadLabel, path: currentPath },
     ],
     faq: page.faq,
@@ -1143,15 +1205,20 @@ function renderComparisonPage(comparisonId, lang, bridge) {
 }
 
 function renderSubstrateMatrixPage(substrateId, lang, bridge) {
-  const { SUBSTRATES, SUBSTRATE_SLUGS, STATIC_ROUTE_EQUIVALENTS } = bridge;
+  const {
+    SUBSTRATES,
+    SUBSTRATE_SLUGS,
+    SUBSTRATE_PARENT_SERVICE,
+    getParentServiceBreadcrumb,
+  } = bridge;
   const page = SUBSTRATES[substrateId][lang];
   const slugs = SUBSTRATE_SLUGS[substrateId];
   const copy = getGeoChromeCopy(lang);
   const labels = getLayoutLabels(lang);
-  const libGroup = STATIC_ROUTE_EQUIVALENTS.find(
-    (g) => g.pl === "/news/biblioteka",
+  const parentServiceCrumb = getParentServiceBreadcrumb(
+    SUBSTRATE_PARENT_SERVICE[substrateId],
+    lang,
   );
-  const libraryPath = (libGroup && libGroup[lang]) || "/news/biblioteka";
   const currentPath = slugs[lang];
 
   const rowsHtml = page.specs
@@ -1167,7 +1234,7 @@ function renderSubstrateMatrixPage(substrateId, lang, bridge) {
   const bodyHtml = `
   ${renderBreadcrumbsHtml([
     { name: labels.home, path: labels.serviceLinks.home },
-    { name: copy.subHub, path: libraryPath },
+    parentServiceCrumb,
     { name: page.breadLabel, path: currentPath },
   ])}
 
@@ -1227,7 +1294,7 @@ function renderSubstrateMatrixPage(substrateId, lang, bridge) {
     alternates: { pl: slugs.pl, en: slugs.en, de: slugs.de, xDefault: slugs.pl },
     breadcrumbs: [
       { name: labels.home, path: labels.serviceLinks.home },
-      { name: copy.subHub, path: libraryPath },
+      parentServiceCrumb,
       { name: page.breadLabel, path: currentPath },
     ],
     faq: page.faq,
@@ -1796,10 +1863,6 @@ function renderNewsHubPage(lang, bridge, resolveAsset) {
   const items = NEWS_ITEMS_BY_LANG[lang];
   const labels = getLayoutLabels(lang);
   const currentPath = labels.serviceLinks.news;
-  const libGroup = STATIC_ROUTE_EQUIVALENTS.find(
-    (g) => g.pl === "/news/biblioteka",
-  );
-  const libraryPath = (libGroup && libGroup[lang]) || "/news/biblioteka";
   const featured = items[0];
   const others = items.slice(1);
 
@@ -1818,10 +1881,10 @@ function renderNewsHubPage(lang, bridge, resolveAsset) {
     <p class="text-xs font-bold uppercase tracking-widest text-blue-700">${escapeHtml(t.newsCenter)}</p>
     <h1 class="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">${escapeHtml(t.h1)}</h1>
     <p class="text-lg text-slate-700 max-w-3xl leading-relaxed">${escapeHtml(t.newsDesc)}</p>
-    <p><a href="${escapeHtml(libraryPath)}" class="inline-block rounded-lg border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-bold text-blue-700 hover:bg-blue-100">${escapeHtml(t.libraryLinkLabel)} →</a></p>
+    <p><a href="#biblioteka" class="inline-block rounded-lg border border-blue-200 bg-blue-50 px-4 py-2 text-sm font-bold text-blue-700 hover:bg-blue-100">${escapeHtml(t.libraryLinkLabel)} →</a></p>
   </section>
 
-  <section class="container mx-auto max-w-6xl px-6 pb-10 space-y-4">
+  <section id="biblioteka" class="container mx-auto max-w-6xl px-6 pb-10 space-y-4">
     <h2 class="text-2xl font-black text-slate-950">${escapeHtml(t.featuredNews)}</h2>
     <article class="rounded-2xl border border-slate-200 bg-slate-50 p-6 grid gap-6 md:grid-cols-2 items-center">
       <img src="${escapeHtml(featuredImg)}" alt="${escapeHtml(featured.title)}" ${imgSizeAttrs(featuredImg)} class="w-full h-64 object-cover rounded-xl" />
@@ -2074,7 +2137,7 @@ function renderArticleAviation(lang, currentPath, bridge, resolveAsset) {
       <p class="text-xs font-bold uppercase tracking-widest text-blue-700">${escapeHtml(t.articleBadge)} · 2025-08-20 · ${escapeHtml(t.readTime)}</p>
       <h1 class="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">${escapeHtml(t.heading)}</h1>
       <p class="text-lg text-slate-700 leading-relaxed">${escapeHtml(t.lead)}</p>
-      ${renderArticleAuthorBoxHtml(lang, "2025-08-20", LASTMOD)}
+      ${renderArticleAuthorBoxHtml(lang, "2025-08-20", getSourceLastmod("src/data/articles.ts"))}
       <img src="${escapeHtml(heroImg)}" alt="${escapeHtml(t.imageAlt)}" ${imgSizeAttrs(heroImg)} class="w-full h-80 object-cover rounded-2xl border border-slate-200" />
     </header>
 
@@ -2172,7 +2235,7 @@ function renderArticleAviation(lang, currentPath, bridge, resolveAsset) {
       headline: t.heading,
       description: t.metaDesc,
       datePublished: "2025-08-20",
-      dateModified: LASTMOD,
+      dateModified: getSourceLastmod("src/data/articles.ts"),
       image: heroImg,
     },
   };
@@ -2202,7 +2265,7 @@ function renderArticleBeauty(lang, currentPath, bridge, resolveAsset) {
       <p class="text-xs font-bold uppercase tracking-widest text-blue-700">${escapeHtml(t.articleBadge)} · 2025-08-20 · ${escapeHtml(t.readTime)}</p>
       <h1 class="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">${escapeHtml(t.heading)}</h1>
       <p class="text-lg text-slate-700 leading-relaxed">${escapeHtml(t.lead)}</p>
-      ${renderArticleAuthorBoxHtml(lang, "2025-08-20", LASTMOD)}
+      ${renderArticleAuthorBoxHtml(lang, "2025-08-20", getSourceLastmod("src/data/articles.ts"))}
       <img src="${escapeHtml(heroImg)}" alt="${escapeHtml(t.imageAlt)}" ${imgSizeAttrs(heroImg)} class="w-full h-80 object-cover rounded-2xl border border-slate-200" />
     </header>
 
@@ -2317,7 +2380,7 @@ function renderArticleBeauty(lang, currentPath, bridge, resolveAsset) {
       headline: t.heading,
       description: t.metaDesc,
       datePublished: "2025-08-20",
-      dateModified: LASTMOD,
+      dateModified: getSourceLastmod("src/data/articles.ts"),
       image: heroImg,
     },
   };
@@ -2347,7 +2410,7 @@ function renderArticleReflectors(lang, currentPath, bridge, resolveAsset) {
       <p class="text-xs font-bold uppercase tracking-widest text-blue-700">${escapeHtml(t.articleBadge)} · 2026-06-10 · ${escapeHtml(t.readTime)}</p>
       <h1 class="text-3xl sm:text-5xl font-black text-slate-950 tracking-tight">${escapeHtml(t.heading)}</h1>
       <p class="text-lg text-slate-700 leading-relaxed">${escapeHtml(t.lead)}</p>
-      ${renderArticleAuthorBoxHtml(lang, "2026-06-10", LASTMOD)}
+      ${renderArticleAuthorBoxHtml(lang, "2026-06-10", getSourceLastmod("src/data/articles.ts"))}
       <div class="rounded-xl border border-blue-200 bg-blue-50 p-4 text-sm font-semibold text-slate-900">
         <a href="${escapeHtml(reflectorServicePath)}" class="text-blue-700 underline font-bold">${escapeHtml(t.ctaBtn)} →</a>
       </div>
@@ -2478,7 +2541,7 @@ function renderArticleReflectors(lang, currentPath, bridge, resolveAsset) {
       headline: t.heading,
       description: t.metaDesc,
       datePublished: "2026-06-10",
-      dateModified: LASTMOD,
+      dateModified: getSourceLastmod("src/data/articles.ts"),
       image: heroImg,
     },
   };
@@ -2562,7 +2625,7 @@ function renderBlogArticle(post, bridge, resolveAsset) {
   };
 
   const toc = post.blocks.filter((b) => b.type === "h2");
-  const contactHref = `${labels.serviceLinks.home === "/" ? "" : labels.serviceLinks.home}/#contact`.replace("//#", "/#");
+  const contactHref = lang === "pl" ? "/#contact" : `/${lang}#contact`;
 
   const bodyHtml = `
   ${renderBreadcrumbsHtml(breadcrumbs)}
@@ -3019,7 +3082,7 @@ function buildUrlSetXml(entries, bridge) {
     <xhtml:link rel="alternate" hreflang="x-default" href="${escapeHtml(normalizeUrl(xDef))}" />`;
       return `  <url>
     <loc>${escapeHtml(normalizeUrl(p))}</loc>
-    <lastmod>${lastmod || LASTMOD}</lastmod>
+    <lastmod>${lastmod || BUILD_DATE}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>${hreflangXml}
   </url>`;
@@ -3053,21 +3116,30 @@ function generateSitemaps(bridge) {
     (g) => g.pl === "/gallery",
   );
 
+  const homeLastmod = getSourceLastmod(["src/pages/HomePage.tsx", "src/lib/translations.ts"]);
+  const galleryLastmod = getSourceLastmod("src/pages/GalleryPage.tsx");
   const pagesEntries = [
     ...["pl", "en", "de"].map((l) => ({
       path: homeGroup[l],
       priority: "1.0",
       changefreq: "weekly",
       alternates: homeGroup,
+      lastmod: homeLastmod,
     })),
     ...["pl", "en", "de"].map((l) => ({
       path: galleryGroup[l],
       priority: "0.8",
       changefreq: "monthly",
       alternates: galleryGroup,
+      lastmod: galleryLastmod,
     })),
   ];
 
+  const serviceLastmodByLang = {
+    pl: getSourceLastmod("src/data/services-pl.ts"),
+    en: getSourceLastmod("src/data/services-en.ts"),
+    de: getSourceLastmod("src/data/services-de.ts"),
+  };
   const serviceEntries = [];
   for (const id of SERVICE_ORDER) {
     const group = SERVICE_SLUGS[id];
@@ -3077,6 +3149,7 @@ function generateSitemaps(bridge) {
         priority: "0.9",
         changefreq: "monthly",
         alternates: group,
+        lastmod: serviceLastmodByLang[l],
       });
     }
   }
@@ -3092,30 +3165,36 @@ function generateSitemaps(bridge) {
     (g) => g.pl === "/news/regeneracja-odblysnikow-reflektorow-samochodowych",
   );
 
+  const newsHubLastmod = getSourceLastmod("src/data/news.ts");
+  const articlesLastmod = getSourceLastmod("src/data/articles.ts");
   const newsEntries = [
     ...["pl", "en", "de"].map((l) => ({
       path: newsGroup[l],
       priority: "0.8",
       changefreq: "weekly",
       alternates: newsGroup,
+      lastmod: newsHubLastmod,
     })),
     ...["pl", "en", "de"].map((l) => ({
       path: aviationGroup[l],
       priority: "0.7",
       changefreq: "monthly",
       alternates: aviationGroup,
+      lastmod: articlesLastmod,
     })),
     ...["pl", "en", "de"].map((l) => ({
       path: beautyGroup[l],
       priority: "0.7",
       changefreq: "monthly",
       alternates: beautyGroup,
+      lastmod: articlesLastmod,
     })),
     ...["pl", "en", "de"].map((l) => ({
       path: reflectorsGroup[l],
       priority: "0.7",
       changefreq: "monthly",
       alternates: reflectorsGroup,
+      lastmod: articlesLastmod,
     })),
     // Artykuły eksperckie z src/data/blog-posts (PL / EN / DE)
     ...bridge.BLOG_POSTS.map((post) => ({
@@ -3127,26 +3206,43 @@ function generateSitemaps(bridge) {
     })),
   ];
 
+  const wave1Comparisons = new Set([
+    "pvd-vs-galvanic",
+    "pvd-vs-spray-chrome",
+    "reflector-vs-aftermarket",
+    "polishing-vs-internal-pvd",
+  ]);
+  const wave1Substrates = new Set(["abs", "pc", "pp", "pa", "glass"]);
+  const cmpW1Lastmod = getSourceLastmod("src/data/comparisons.ts");
+  const cmpW2Lastmod = getSourceLastmod("src/data/comparisons-wave2.ts");
+  const subW1Lastmod = getSourceLastmod("src/data/substrates.ts");
+  const subW2Lastmod = getSourceLastmod("src/data/substrates-wave2.ts");
+  const specialtyLastmod = getSourceLastmod("src/data/specialty-pages.ts");
+
   const solutionsEntries = [];
   for (const id of COMPARISON_ORDER) {
     const group = COMPARISON_SLUGS[id];
+    const lm = wave1Comparisons.has(id) ? cmpW1Lastmod : cmpW2Lastmod;
     for (const l of ["pl", "en", "de"]) {
       solutionsEntries.push({
         path: group[l],
         priority: "0.85",
         changefreq: "monthly",
         alternates: group,
+        lastmod: lm,
       });
     }
   }
   for (const id of SUBSTRATE_ORDER) {
     const group = SUBSTRATE_SLUGS[id];
+    const lm = wave1Substrates.has(id) ? subW1Lastmod : subW2Lastmod;
     for (const l of ["pl", "en", "de"]) {
       solutionsEntries.push({
         path: group[l],
         priority: "0.85",
         changefreq: "monthly",
         alternates: group,
+        lastmod: lm,
       });
     }
   }
@@ -3156,6 +3252,7 @@ function generateSitemaps(bridge) {
       priority: "0.9",
       changefreq: "monthly",
       alternates: PRICING_SLUGS,
+      lastmod: specialtyLastmod,
     });
   }
   for (const l of ["pl", "en", "de"]) {
@@ -3164,26 +3261,30 @@ function generateSitemaps(bridge) {
       priority: "0.9",
       changefreq: "monthly",
       alternates: LOCAL_WARSAW_SLUGS,
+      lastmod: specialtyLastmod,
     });
   }
+
+  const maxEntryLastmod = (arr) =>
+    arr.reduce((acc, e) => ((e.lastmod || BUILD_DATE) > acc ? e.lastmod || BUILD_DATE : acc), "2026-11-17");
 
   const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>${SITE_ORIGIN}/sitemap-pages.xml</loc>
-    <lastmod>${LASTMOD}</lastmod>
+    <lastmod>${maxEntryLastmod(pagesEntries)}</lastmod>
   </sitemap>
   <sitemap>
     <loc>${SITE_ORIGIN}/sitemap-services.xml</loc>
-    <lastmod>${LASTMOD}</lastmod>
+    <lastmod>${maxEntryLastmod(serviceEntries)}</lastmod>
   </sitemap>
   <sitemap>
     <loc>${SITE_ORIGIN}/sitemap-news.xml</loc>
-    <lastmod>${LASTMOD}</lastmod>
+    <lastmod>${maxEntryLastmod(newsEntries)}</lastmod>
   </sitemap>
   <sitemap>
     <loc>${SITE_ORIGIN}/sitemap-solutions.xml</loc>
-    <lastmod>${LASTMOD}</lastmod>
+    <lastmod>${maxEntryLastmod(solutionsEntries)}</lastmod>
   </sitemap>
 </sitemapindex>
 `;
@@ -3251,20 +3352,6 @@ async function run() {
     const p = lang === "pl" ? "/news" : `/${lang}/news`;
     const { seoConfig, bodyHtml } = renderNewsHubPage(
       lang,
-      bridge,
-      resolveAsset,
-    );
-    routes.push({ path: p, lang, seoConfig, bodyHtml });
-  }
-
-  const libGroup = STATIC_ROUTE_EQUIVALENTS.find(
-    (g) => g.pl === "/news/biblioteka",
-  );
-  for (const lang of ["pl", "en", "de"]) {
-    const p = libGroup[lang];
-    const { seoConfig, bodyHtml } = renderLibraryPage(
-      lang,
-      p,
       bridge,
       resolveAsset,
     );

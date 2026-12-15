@@ -734,6 +734,13 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
           'Every incoming reflector bowl and headlamp housing is logged at reception with thermal substrate verification, ensuring transparent B2B turnaround and 3-5 year PVD coating durability backed by quality inspection.',
         ],
       },
+      {
+        heading: 'Scope of Industrial Plant Service & Packing Instructions for Courier Parcels',
+        paragraphs: [
+          'STANIAX operates as an industrial vacuum metallization and coating plant rather than a roadside car repair garage: vehicle bumper removal, headlamp ungluing, and housing resealing are completed by your mechanic or lighting retrofit shop prior to delivering the dismounted reflector bowls or polycarbonate lenses to Józefów.',
+          'When shipping reflector bowls from anywhere in Poland or the European Union, strip all bulbs, igniters, wiring harnesses, and rubber seals, wrap each reflector separately in clean bubble wrap without touching the inner mirror surface, and enclose your return contact details inside a rigid double-wall box.',
+        ],
+      },
     ],
     faq: [
       {
@@ -804,6 +811,14 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
           'Oldtimer-Restauratoren, Karosseriebetriebe und Lkw-Werkstätten aus Deutschland nutzen unsere zentrale EU-Anbindung an S2/A2 für planbare wöchentliche Serienrückläufe.',
           'Gegenüber kostspieligen Neuanschaffungen beim Vertragshändler senkt die direkte Werkskooperation in Józefów die Instandsetzungskosten pro Fahrzeugachse um über 60 Prozent bei identischer HU/TÜV-Lichtverteilung. Auf Wunsch koordinieren wir feste Abholtage mit Ihren Werkstattleitern sowie innergemeinschaftliche Sammelrechnungen für deutsche, österreichische und schweizerische Flottenpartner.',
           'Jede eingehende Sendung erhält im Wareneingang eine eindeutige Chargennummer, mit der sämtliche Prozessschritte vom chemischen Entschichten über die Hochtemperatur-Grundierung bis zur 99,99-%-Aluminiumbedampfung und UV-Schutzschicht lückenlos dokumentiert werden. So lassen sich selbst Mischsendungen aus H7-Parabolreflektoren, Bi-Xenon-Linsenhaltern und Oldtimer-Stahlschalen fehlerfrei zuordnen und termingerecht an Partner in ganz Europa zurücksenden.',
+        ],
+      },
+      {
+        heading: 'Klare Werkstattleistung & sichere Paketverpackung für Einsendungen ans Werk Józefów',
+        paragraphs: [
+          'Als industrielles PVD-Beschichtungs- und Lackierwerk führt STANIAX keine Fahrzeugdemontagen und kein Öffnen verklebter Komplettscheinwerfer durch: Ausbau am Pkw sowie Zerlegen und späteres Abdichten des Scheinwerfergehäuses erfolgen in Ihrer Kfz-Werkstatt, bevor die ausgebauten Reflektorschalen oder Streuscheiben bei uns in Józefów angeliefert werden.',
+          'Für den Paketversand per DHL, DPD oder UPS demontieren Sie bitte sämtliche Leuchtmittel, Vorschaltgeräte, Stellmotoren und Gummidichtungen, berühren die alte Spiegelfläche nicht mit Tüchern und umwickeln jede Schale einzeln mehrlagig mit Luftpolsterfolie in einem druckfesten Umkarton samt Auftragsformular und Rücksendeadresse.',
+          'Gewerbliche Einsender aus Deutschland, Österreich und anderen EU-Mitgliedstaaten erhalten bei Angabe einer gültigen USt-IdNr. selbstverständlich eine ordnungsgemäße innergemeinschaftliche B2B-Rechnung. Vor dem Rückversand prüft unsere Qualitätssicherung jede regenerierte Spiegelschale auf homogene 99,99-%-Aluminiumverspiegelung (~90-92 % gerichtete Reflexion), saubere Halteraufnahmen und temperaturfeste Schutzversiegelung für drei bis fünf Jahre zuverlässigen Fahrbetrieb. Bei Fragen zur Teilevorbereitung oder Terminabstimmung erreichen Sie unser Werksteam telefonisch oder per E-Mail an metalizacja@staniax.pl.',
         ],
       },
     ],

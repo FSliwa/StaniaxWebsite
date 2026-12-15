@@ -84,13 +84,6 @@ function NewsPage({ lang = "pl" as Lang }: { lang?: Lang }) {
     return `/${activeLang}${basePath}`;
   };
 
-  const libraryPath =
-    activeLang === "pl"
-      ? "/news/biblioteka"
-      : activeLang === "de"
-        ? "/de/news/bibliothek"
-        : "/en/news/library";
-
   const scrollToContact = () => {
     navigate(`${homePath}#contact`);
   };
@@ -130,8 +123,8 @@ function NewsPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                 <p className="text-lg text-muted-foreground font-medium max-w-xl">
                   {text.newsDesc}
                 </p>
-                <Link
-                  to={libraryPath}
+                <a
+                  href="#biblioteka"
                   className={cn(
                     buttonVariants({ size: "lg" }),
                     "font-semibold w-fit",
@@ -143,7 +136,7 @@ function NewsPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                       ? "Vollständiges Artikelarchiv durchsuchen"
                       : "Browse full article archive"}
                   <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
+                </a>
               </div>
               <Card className="border border-border/60 bg-card/80 backdrop-blur-xl">
                 <CardHeader className="space-y-3">
