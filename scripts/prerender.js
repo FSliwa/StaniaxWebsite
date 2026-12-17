@@ -22,7 +22,7 @@ const BASELINE_SOURCE_LASTMOD = {
   "src/pages/HomePage.tsx": "2026-12-17",
   "src/components/VideoGalleryTransition.tsx": "2026-12-17",
   "src/lib/translations.ts": "2026-11-29",
-  "src/pages/GalleryPage.tsx": "2026-12-07",
+  "src/pages/GalleryPage.tsx": "2026-12-17",
   "src/data/services-pl.ts": "2026-12-17",
   "src/data/services-en.ts": "2026-12-17",
   "src/data/services-de.ts": "2026-12-17",
@@ -2743,8 +2743,8 @@ function renderGalleryPage(lang, currentPath, bridge, galleryItems) {
     lang === "pl"
       ? {
           title: "Galeria Realizacji: Metalizacja PVD i Lakierowanie | STANIAX",
-          desc: "Zobacz ponad 115 zdjęć realizacji STANIAX: regeneracja odbłyśników reflektorów, metalizacja próżniowa PVD opakowań beauty oraz lakierowanie szkła i tworzyw.",
-          badge: "Portfolio 115+ realizacji",
+          desc: "Zobacz 129 zdjęć realizacji STANIAX: regeneracja odbłyśników reflektorów, metalizacja próżniowa PVD opakowań beauty oraz lakierowanie szkła i tworzyw.",
+          badge: "Portfolio 129 realizacji",
           h1: "GALERIA REALIZACJI METALIZACJI PVD I LAKIEROWANIA",
           subH2: "Realizacje PVD w odcieniach Złota, Chromu i Dekoracyjnych",
           breadName: "Galeria realizacji",
@@ -2764,8 +2764,8 @@ function renderGalleryPage(lang, currentPath, bridge, galleryItems) {
       : lang === "de"
         ? {
             title: "Projektgalerie: PVD-Metallisierung & Lackierung | STANIAX",
-            desc: "Über 115 Referenzfotos aus dem STANIAX-Werk in Józefów: Scheinwerfer-Reflektor-Aufbereitung, PVD-Vakuummetallisierung in Gold/Chrom sowie Glaslackierung.",
-            badge: "Portfolio mit 115+ Projekten",
+            desc: "129 Referenzfotos aus dem STANIAX-Werk in Józefów: Scheinwerfer-Reflektor-Aufbereitung, PVD-Vakuummetallisierung in Gold/Chrom sowie Glaslackierung.",
+            badge: "Portfolio mit 129 Projekten",
             h1: "PROJEKTGALERIE PVD-METALLISIERUNG & LACKIERUNG",
             subH2: "PVD-Referenzen in Gold, Chrom und Dekor-Farben",
             breadName: "Projektgalerie",
@@ -2784,8 +2784,8 @@ function renderGalleryPage(lang, currentPath, bridge, galleryItems) {
           }
         : {
             title: "Project Gallery: PVD Metallization & Coating | STANIAX",
-            desc: "Browse 115+ photos of STANIAX projects: headlight reflector restoration, gold and chrome PVD vacuum metallization for cosmetics, and industrial glass coating.",
-            badge: "Portfolio of 115+ Projects",
+            desc: "Browse 129 photos of STANIAX projects: headlight reflector restoration, gold and chrome PVD vacuum metallization for cosmetics, and industrial glass coating.",
+            badge: "Portfolio of 129 Projects",
             h1: "PROJECT GALLERY PVD METALLIZATION & COATING",
             subH2: "PVD Finishes in Gold, Chrome & Decorative Coating Series",
             breadName: "Project Gallery",

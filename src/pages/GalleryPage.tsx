@@ -126,6 +126,20 @@ import gallery112 from "@/assets/gallery/gallery-112.jpg";
 import gallery113 from "@/assets/gallery/gallery-113.jpg";
 import gallery114 from "@/assets/gallery/gallery-114.jpg";
 import gallery115 from "@/assets/gallery/gallery-115.jpg";
+import gallery116 from "@/assets/gallery/gallery-116.jpg";
+import gallery117 from "@/assets/gallery/gallery-117.jpg";
+import gallery118 from "@/assets/gallery/gallery-118.jpg";
+import gallery119 from "@/assets/gallery/gallery-119.jpg";
+import gallery120 from "@/assets/gallery/gallery-120.jpg";
+import gallery121 from "@/assets/gallery/gallery-121.jpg";
+import gallery122 from "@/assets/gallery/gallery-122.jpg";
+import gallery123 from "@/assets/gallery/gallery-123.jpg";
+import gallery124 from "@/assets/gallery/gallery-124.jpg";
+import gallery125 from "@/assets/gallery/gallery-125.jpg";
+import gallery126 from "@/assets/gallery/gallery-126.jpg";
+import gallery127 from "@/assets/gallery/gallery-127.jpg";
+import gallery128 from "@/assets/gallery/gallery-128.jpg";
+import gallery129 from "@/assets/gallery/gallery-129.jpg";
 
 const rawGalleryItems = [
   {
@@ -699,6 +713,76 @@ const rawGalleryItems = [
     alt: "Złota seria produkcyjna opakowań kosmetycznych w zakładzie STANIAX",
     category: "Złoto",
   },
+  {
+    src: gallery116,
+    alt: "Złote wykończenie PVD na wyprofilowanym elemencie kosmetycznym",
+    category: "Złoto",
+  },
+  {
+    src: gallery117,
+    alt: "Cylindryczne pojemniki dekoracyjne z lustrzaną metalizacją w odcieniu złotym",
+    category: "Złoto",
+  },
+  {
+    src: gallery118,
+    alt: "Czerwone matowe nakrętki kosmetyczne przygotowane na osprzęcie lakierniczym",
+    category: "Dekoracyjne",
+  },
+  {
+    src: gallery119,
+    alt: "Szmaragdowy relief dekoracyjny po procesie lakierowania i wykończenia powierzchniowego",
+    category: "Dekoracyjne",
+  },
+  {
+    src: gallery120,
+    alt: "Złote cylindryczne nasadki kosmetyczne na zbiorczym uchwycie po metalizacji próżniowej PVD",
+    category: "Złoto",
+  },
+  {
+    src: gallery121,
+    alt: "Szklany słoik kosmetyczny z metalizowaną złotą nakrętką PVD",
+    category: "Złoto",
+  },
+  {
+    src: gallery122,
+    alt: "Srebrne krążki i drobne nakrętki z tworzywa na stelażu po metalizacji próżniowej PVD",
+    category: "Chrom",
+  },
+  {
+    src: gallery123,
+    alt: "Bordowe metaliczne pojemniki dekoracyjne po lakierowaniu nawierzchniowym na tacy produkcyjnej",
+    category: "Dekoracyjne",
+  },
+  {
+    src: gallery124,
+    alt: "Fasetowane nakrętki kosmetyczne w odcieniu różowego złota po metalizacji PVD na bębnie",
+    category: "Złoto",
+  },
+  {
+    src: gallery125,
+    alt: "Srebrna gwiazda dekoracyjna pokryta lustrzaną powłoką w procesie metalizacji próżniowej PVD",
+    category: "Chrom",
+  },
+  {
+    src: gallery126,
+    alt: "Złote dekoracyjne korony po metalizacji próżniowej PVD z połyskiem lustrzanym",
+    category: "Złoto",
+  },
+  {
+    src: gallery127,
+    alt: "Elementy ekspozytorów POS oraz ramki kosmetyczne w wykończeniu lustrzanego złota PVD",
+    category: "Złoto",
+  },
+  {
+    src: gallery128,
+    alt: "Odbłyśniki reflektorów samochodowych na stelażu produkcyjnym po regeneracji próżniowej Al 99,99%",
+    category: "Chrom",
+  },
+  {
+    src: gallery129,
+    alt: "Żłobkowane nakrętki kosmetyczne w odcieniu miedzianego złota po metalizacji próżniowej PVD",
+    category: "Złoto",
+  },
 ];
 
 const categories = ['Wszystkie', 'Złoto', 'Chrom', 'Dekoracyjne'] as const
@@ -762,10 +846,10 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
         : 'Project Gallery: PVD Metallization & Coating | STANIAX'
   const pageDesc =
     activeLang === 'pl'
-      ? 'Zobacz ponad 115 zdjęć realizacji STANIAX: regeneracja odbłyśników reflektorów, metalizacja próżniowa PVD opakowań beauty oraz lakierowanie szkła i tworzyw.'
+      ? 'Zobacz 129 zdjęć realizacji STANIAX: regeneracja odbłyśników reflektorów, metalizacja próżniowa PVD opakowań beauty oraz lakierowanie szkła i tworzyw.'
       : activeLang === 'de'
-        ? 'Über 115 Referenzfotos aus dem STANIAX-Werk in Józefów: Scheinwerfer-Reflektor-Aufbereitung, PVD-Vakuummetallisierung in Gold/Chrom sowie Glaslackierung.'
-        : 'Browse 115+ photos of STANIAX projects: headlight reflector restoration, gold and chrome PVD vacuum metallization for cosmetics, and industrial glass coating.'
+        ? '129 Referenzfotos aus dem STANIAX-Werk in Józefów: Scheinwerfer-Reflektor-Aufbereitung, PVD-Vakuummetallisierung in Gold/Chrom sowie Glaslackierung.'
+        : 'Browse 129 photos of STANIAX projects: headlight reflector restoration, gold and chrome PVD vacuum metallization for cosmetics, and industrial glass coating.'
 
   useEffect(() => {
     setIsLoaded(true);
@@ -874,10 +958,10 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
               <Sparkle className="w-4 h-4 text-blue-600" weight="fill" />
               <span className="text-xs uppercase tracking-[0.3em] text-blue-700 font-semibold">
                 {activeLang === "pl"
-                  ? "Portfolio 115+ realizacji"
+                  ? "Portfolio 129 realizacji"
                   : activeLang === "de"
-                    ? "Portfolio mit 115+ Projekten"
-                    : "Portfolio of 115+ Projects"}
+                    ? "Portfolio mit 129 Projekten"
+                    : "Portfolio of 129 Projects"}
               </span>
             </div>
 
