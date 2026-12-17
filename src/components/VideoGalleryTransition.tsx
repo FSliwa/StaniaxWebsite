@@ -11,7 +11,7 @@ import bentoTile3 from "@/assets/bento-tile-3.jpeg";
 import whatsapp104311 from "@/assets/whatsapp-10-43-11.jpeg";
 import bentoRedCaps from "@/assets/bento-red-caps.jpg";
 import bentoSilverStar from "@/assets/bento-silver-star.jpg";
-import bentoBurgundyVessels from "@/assets/bento-burgundy-vessels.jpg";
+import bentoColorfulHolders from "@/assets/bento-colorful-holders.jpg";
 import bentoGoldLargeCaps from "@/assets/bento-gold-large-caps.jpg";
 
 const fadeUp = {
@@ -199,7 +199,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.22 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={bentoBurgundyVessels} width={768} height={1024} alt={lang === 'en' ? 'Burgundy metallic decorative vessels with PVD metallization and tinted topcoat' : lang === 'de' ? 'Weinrote metallisierte Dekorgefäße mit PVD-Beschichtung und getöntem Decklack' : 'Bordowe wydmuszki i pojemniki dekoracyjne z metalizacją próżniową i barwionym lakierem'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoColorfulHolders} width={1024} height={920} alt={lang === 'en' ? 'Multi-colored metallic coated plastic components by STANIAX' : lang === 'de' ? 'Mehrfarbig metallisch lackierte Kunststoffbauteile von STANIAX' : 'Wielobarwne detale z tworzyw sztucznych z powłoką metaliczną i lakierniczą STANIAX'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     <motion.div
