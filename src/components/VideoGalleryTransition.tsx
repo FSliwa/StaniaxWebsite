@@ -7,15 +7,12 @@ import { t, type Lang } from "@/lib/translations";
 // Import assets
 import videoSrc from "@/assets/hand_effect_video.mp4";
 import centerImage from "@/assets/bento-center-image.jpeg";
-import bentoTile1 from "@/assets/bento-tile-1.jpeg";
-import bentoTile2 from "@/assets/bento-tile-2.jpeg";
 import bentoTile3 from "@/assets/bento-tile-3.jpeg";
-import bentoTile4 from "@/assets/bento-tile-4.jpeg";
-import bentoTile5 from "@/assets/bento-tile-5.jpeg";
-import zamiennik1 from "@/assets/zamiennik-1.jpeg";
-import zamiennik2 from "@/assets/zamiennik-2.jpeg";
 import whatsapp104311 from "@/assets/whatsapp-10-43-11.jpeg";
-import vacuumMetalizationImg from "@/assets/vacuum-metalization.jpg";
+import bentoRedCaps from "@/assets/bento-red-caps.jpg";
+import bentoSilverStar from "@/assets/bento-silver-star.jpg";
+import bentoBurgundyVessels from "@/assets/bento-burgundy-vessels.jpg";
+import bentoGoldLargeCaps from "@/assets/bento-gold-large-caps.jpg";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 40 },
@@ -165,7 +162,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={vacuumMetalizationImg} width={1024} height={650} alt={lang === 'en' ? 'PVD vacuum metallization chamber process' : lang === 'de' ? 'PVD-Vakuummetallisierung in der Prozesskammer' : 'Komora do metalizacji próżniowej PVD STANIAX'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoRedCaps} width={768} height={1024} alt={lang === 'en' ? 'Matte red cosmetic caps after industrial spray coating at STANIAX' : lang === 'de' ? 'Matte rote Kosmetikverschlüsse nach industrieller Lackierung bei STANIAX' : 'Czerwone matowe korki kosmetyczne po lakierowaniu przemysłowym STANIAX'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     {/* Second stats tile */}
@@ -191,7 +188,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.18 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={zamiennik1} width={800} height={600} alt={lang === 'en' ? 'Chrome-like metallized cosmetic closures' : lang === 'de' ? 'Verchromte Kosmetikverschlüsse nach Metallisierung' : 'Detale z efektem lustrzanego chromu po metalizacji próżniowej'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoSilverStar} width={768} height={1024} alt={lang === 'en' ? 'Decorative silver star with mirror PVD vacuum metallization coating' : lang === 'de' ? 'Dekorativer silberner Stern mit spiegelnder PVD-Vakuummetallisierung' : 'Srebrna gwiazdka dekoracyjna z lustrzaną powłoką metalizacji próżniowej PVD'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     {/* Bottom row - 4 image tiles */}
@@ -202,7 +199,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.22 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={zamiennik2} width={600} height={800} alt={lang === 'en' ? 'PVD vacuum metallization batch fixture' : lang === 'de' ? 'PVD-Vakuummetallisierung auf Aufnahmerahmen' : 'Proces metalizacji'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoBurgundyVessels} width={768} height={1024} alt={lang === 'en' ? 'Burgundy metallic decorative vessels with PVD metallization and tinted topcoat' : lang === 'de' ? 'Weinrote metallisierte Dekorgefäße mit PVD-Beschichtung und getöntem Decklack' : 'Bordowe wydmuszki i pojemniki dekoracyjne z metalizacją próżniową i barwionym lakierem'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     <motion.div
@@ -222,7 +219,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.32 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={bentoTile5} width={800} height={355} alt={lang === 'en' ? 'Industrial spray coating and topcoat finish' : lang === 'de' ? 'Industrielle Spritzlackierung und Schutzlack' : 'Lakierowanie przemysłowe'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoGoldLargeCaps} width={1024} height={768} alt={lang === 'en' ? 'Large gold cosmetic caps and closures with PVD vacuum metallization finish' : lang === 'de' ? 'Große goldene Kosmetikverschlüsse nach PVD-Vakuummetallisierung' : 'Duże złote korki i nakrętki kosmetyczne po metalizacji próżniowej PVD'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     <motion.div

@@ -406,7 +406,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Car interiors use Piano Black decors and Soft-Touch coatings, which must resist touch, skin-care products and light. Outside, plastics are exposed to weather - an article in [PCI Magazine](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) describes how polycarbonate headlamp lenses need protective hardcoats, because the plastic itself degrades under UV, heat and water and scratches easily. Both heat-cured and radiation-cured systems are used there."
+      "text": "Car interiors use Piano Black decors and Soft-Touch coatings, which must resist touch, skin-care products and light. Outside, plastics are exposed to weather - an article in [PCI Magazine - Hardcoats](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) describes how polycarbonate headlamp lenses need protective hardcoats, because the plastic itself degrades under UV, heat and water and scratches easily. Both heat-cured and radiation-cured systems are used there."
     },
     {
       "type": "h3",

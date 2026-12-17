@@ -75,6 +75,10 @@
    - PL: [Case study metalizacji próżniowej - realizacje dla różnych branż](https://www.staniax.pl/news/case-study-metalizacja-prozniowa-realizacje-branze)
    - EN: [Vacuum Metallization Case Studies Across B2B Industries](https://www.staniax.pl/en/news/vacuum-metallization-case-studies-industries)
    - DE: [Fallstudien Vakuummetallisierung nach Industriebranchen](https://www.staniax.pl/de/news/vakuummetallisierung-fallstudien-branchen)
+8. **UV-Cured vs. 2K Polyurethane Industrial Coatings - Curing, Geometry & Applications:**
+   - PL: [Lakiery UV czy lakiery 2K - różnice i zastosowania na detalach](https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania)
+   - EN: [UV-Cured vs 2K Coatings - Differences and Applications on Industrial Parts](https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications)
+   - DE: [UV-Lack oder 2K-Lack - Unterschiede und Anwendungen auf Bauteilen](https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen)
 
 ## Pricing, Interactive Calculator & Local Production Hub (PL / EN / DE)
 1. **Headlight Reflector Restoration Pricing & Calculator (from 150 PLN / unit, 3-5 year durability):**

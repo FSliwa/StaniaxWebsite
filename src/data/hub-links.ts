@@ -269,6 +269,7 @@ export function getServiceClusterLinks(
       sub('3d-prints'),
       cmp('uv-hardcoat-vs-acetone-vapor'),
       blogGuide(2),
+      blogGuide(4),
     ],
     'glass-painting': [
       sub('glass'),
@@ -284,6 +285,7 @@ export function getServiceClusterLinks(
       cmp('pvd-vs-spray-chrome'),
       sub('pa'),
       sub('abs'),
+      blogGuide(4),
       blogGuide(2),
     ],
   }

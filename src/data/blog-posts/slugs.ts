@@ -21,6 +21,12 @@ export const BLOG_POST_GROUPS: Array<{ pl: string; en: string; de: string }> = [
     en: '/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization',
     de: '/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung',
   },
+  // index 4 - dopisuj nowe artykuły NA KOŃCU (hub-links.ts odwołuje się do indeksów)
+  {
+    pl: '/news/lakiery-uv-lakiery-2k-roznice-zastosowania',
+    en: '/en/news/uv-cured-vs-2k-coatings-differences-applications',
+    de: '/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen',
+  },
 ]
 
 export const BLOG_POST_SLUGS: string[] = BLOG_POST_GROUPS.flatMap((g) => [g.pl, g.en, g.de])

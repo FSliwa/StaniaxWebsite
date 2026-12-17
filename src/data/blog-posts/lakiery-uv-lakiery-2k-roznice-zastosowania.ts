@@ -406,7 +406,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "We wnętrzu samochodu stosuje się dekory Piano Black i powłoki Soft-Touch, które muszą być odporne na dotyk, kosmetyki do skóry i światło. Na zewnątrz tworzywa narażone są na warunki atmosferyczne - artykuł w [PCI Magazine](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) opisuje, że klosze reflektorów z poliwęglanu wymagają powłok ochronnych (hardcoatów), bo samo tworzywo degraduje pod wpływem UV, ciepła i wody oraz łatwo się rysuje. Stosuje się tam zarówno systemy termoutwardzalne, jak i utwardzane promieniowaniem."
+      "text": "We wnętrzu samochodu stosuje się dekory Piano Black i powłoki Soft-Touch, które muszą być odporne na dotyk, kosmetyki do skóry i światło. Na zewnątrz tworzywa narażone są na warunki atmosferyczne - artykuł w [PCI Magazine - Hardcoats](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) opisuje, że klosze reflektorów z poliwęglanu wymagają powłok ochronnych (hardcoatów), bo samo tworzywo degraduje pod wpływem UV, ciepła i wody oraz łatwo się rysuje. Stosuje się tam zarówno systemy termoutwardzalne, jak i utwardzane promieniowaniem."
     },
     {
       "type": "h3",

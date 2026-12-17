@@ -20,12 +20,13 @@ const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 const BASELINE_SOURCE_LASTMOD = {
   "src/pages/HomePage.tsx": "2026-11-29",
+  "src/components/VideoGalleryTransition.tsx": "2026-12-17",
   "src/lib/translations.ts": "2026-11-29",
   "src/pages/GalleryPage.tsx": "2026-12-07",
   "src/data/services-pl.ts": "2026-12-07",
   "src/data/services-en.ts": "2026-12-07",
   "src/data/services-de.ts": "2026-12-07",
-  "src/data/news.ts": "2026-12-07",
+  "src/data/news.ts": "2026-12-17",
   "src/data/articles.ts": "2026-12-07",
   "src/data/comparisons.ts": "2026-12-07",
   "src/data/comparisons-wave2.ts": "2026-11-29",
@@ -110,6 +111,7 @@ const NEWS_IMAGE_PREFIXES = {
   newReflectors: "odblysniki-nowe-1",
   plasticPainting: "lakierowanie-tworzyw-1",
   vacuumPart: "vacuum-metalization",
+  sprayPainting: "lakierowanie-natryskowe-4",
 };
 
 async function loadBridgeData() {
@@ -3116,7 +3118,11 @@ function generateSitemaps(bridge) {
     (g) => g.pl === "/gallery",
   );
 
-  const homeLastmod = getSourceLastmod(["src/pages/HomePage.tsx", "src/lib/translations.ts"]);
+  const homeLastmod = getSourceLastmod([
+    "src/pages/HomePage.tsx",
+    "src/lib/translations.ts",
+    "src/components/VideoGalleryTransition.tsx",
+  ]);
   const galleryLastmod = getSourceLastmod("src/pages/GalleryPage.tsx");
   const pagesEntries = [
     ...["pl", "en", "de"].map((l) => ({

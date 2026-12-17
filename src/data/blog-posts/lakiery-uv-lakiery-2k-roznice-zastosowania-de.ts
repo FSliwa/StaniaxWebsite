@@ -406,7 +406,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Im Fahrzeuginnenraum werden Piano-Black-Dekore und Soft-Touch-Beschichtungen eingesetzt, die Berührung, Hautpflegemittel und Licht aushalten müssen. Außen sind Kunststoffe der Witterung ausgesetzt - ein Artikel in [PCI Magazine](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) beschreibt, dass Scheinwerferabdeckungen aus Polycarbonat Schutzbeschichtungen (Hardcoats) brauchen, weil der Kunststoff selbst unter UV, Wärme und Wasser altert und leicht verkratzt. Dort werden sowohl thermisch als auch strahlenhärtende Systeme eingesetzt."
+      "text": "Im Fahrzeuginnenraum werden Piano-Black-Dekore und Soft-Touch-Beschichtungen eingesetzt, die Berührung, Hautpflegemittel und Licht aushalten müssen. Außen sind Kunststoffe der Witterung ausgesetzt - ein Artikel in [PCI Magazine - Hardcoats](https://pcimag.com/articles/95319-a-new-hardcoat-for-automotive-plastics) beschreibt, dass Scheinwerferabdeckungen aus Polycarbonat Schutzbeschichtungen (Hardcoats) brauchen, weil der Kunststoff selbst unter UV, Wärme und Wasser altert und leicht verkratzt. Dort werden sowohl thermisch als auch strahlenhärtende Systeme eingesetzt."
     },
     {
       "type": "h3",

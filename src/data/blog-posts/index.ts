@@ -11,9 +11,15 @@ import post2De from './chrom-szesciowartosciowy-de'
 import post3Pl from './case-study-metalizacja-prozniowa-realizacje-branze'
 import post3En from './case-study-metalizacja-prozniowa-realizacje-branze-en'
 import post3De from './case-study-metalizacja-prozniowa-realizacje-branze-de'
+import post4Pl from './lakiery-uv-lakiery-2k-roznice-zastosowania'
+import post4En from './lakiery-uv-lakiery-2k-roznice-zastosowania-en'
+import post4De from './lakiery-uv-lakiery-2k-roznice-zastosowania-de'
 
 /** Wszystkie artykuły eksperckie (PL / EN / DE), posortowane od najnowszego. */
 export const BLOG_POSTS: BlogArticle[] = [
+  post4Pl,
+  post4En,
+  post4De,
   post3Pl,
   post3En,
   post3De,

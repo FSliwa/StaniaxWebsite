@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.staniax.pl/news</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/en/news</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.staniax.pl/de/news</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news" />
@@ -120,6 +120,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/reflector-regeneration-and-headlight-polishing" />
     <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/scheinwerfer-reflektoren-regeneration-und-polieren" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/regeneracja-odblysnikow-reflektorow-samochodowych" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
+  </url>
+  <url>
+    <loc>https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania" />
   </url>
   <url>
     <loc>https://www.staniax.pl/news/case-study-metalizacja-prozniowa-realizacje-branze</loc>
