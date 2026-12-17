@@ -10,7 +10,7 @@ import centerImage from "@/assets/bento-main-emerald-relief.jpg";
 import bentoTile3 from "@/assets/bento-tile-3.jpeg";
 import whatsapp104311 from "@/assets/whatsapp-10-43-11.jpeg";
 import bentoRedCaps from "@/assets/bento-red-caps.jpg";
-import bentoSilverStar from "@/assets/bento-silver-star.jpg";
+import bentoSilverAmberVessels from "@/assets/bento-silver-amber-vessels.jpg";
 import bentoColorfulHolders from "@/assets/bento-colorful-holders.jpg";
 import bentoGoldLargeCaps from "@/assets/bento-gold-large-caps.jpg";
 
@@ -188,7 +188,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.18 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={bentoSilverStar} width={768} height={1024} alt={lang === 'en' ? 'Decorative silver star with mirror PVD vacuum metallization coating' : lang === 'de' ? 'Dekorativer silberner Stern mit spiegelnder PVD-Vakuummetallisierung' : 'Srebrna gwiazdka dekoracyjna z lustrzaną powłoką metalizacji próżniowej PVD'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoSilverAmberVessels} width={1024} height={768} alt={lang === 'en' ? 'Decorative vessels with mirror silver PVD exterior and amber tinted interior coating' : lang === 'de' ? 'Dekorgefäße mit spiegelnder silberner PVD-Außenbeschichtung und bernsteinfarbener Innenseite' : 'Naczynia dekoracyjne z lustrzaną powłoką PVD na zewnątrz i bursztynowym lakierem wewnątrz'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     {/* Bottom row - 4 image tiles */}
