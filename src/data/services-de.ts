@@ -104,7 +104,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "Werk Józefów bei Warschau · Schneller EU-Kurierversand (DE / AT / PL)",
     h1: "Scheinwerfer Reflektor neu bedampfen & Scheinwerfer Aufbereitung",
-    lead: "Wir stellen die werkseitige Lichtleistung von PKW-, Motorrad- und Oldtimer-Scheinwerfern wieder her. Beim Scheinwerfer Reflektor neu bedampfen (Scheinwerfer Reflektor neu beschichten, Xenon Reflektor neu beschichten bzw. Scheinwerfer neu bedampfen) und der Scheinwerfer Aufbereitung im Werk STANIAX entfernen wir die verbrannte Altschicht chemisch, tragen einen bis 220°C hitzebeständigen Grundlack auf und bedampfen den ausgebauten Reflektor im Hochvakuum (PVD) mit 99,99% reinem Aluminium inklusive UV-Schutzversiegelung.",
+    lead: "Wir stellen die werkseitige Lichtleistung von PKW-, Motorrad- und Oldtimer-Scheinwerfern wieder her. Als spezialisierter Scheinwerfer Aufbereiter für angelieferte Reflektoren und PC-Streuscheiben entfernen wir beim Scheinwerfer Reflektor neu bedampfen (Scheinwerfer Reflektor neu beschichten, Xenon Reflektor neu beschichten bzw. Scheinwerfer neu bedampfen) und der Scheinwerfer Aufbereitung im Werk STANIAX die verbrannte Altschicht chemisch, tragen einen bis 220°C hitzebeständigen Grundlack auf und bedampfen den ausgebauten Reflektor im Hochvakuum (PVD) mit 99,99% reinem Aluminium inklusive UV-Schutzversiegelung.",
     ctaPrimaryLabel: "Reflektor-Aufbereitung anfragen →",
     ctaSecondaryLabel: "Preisliste & Leistungsumfang ansehen ↓",
     heroImageKey: "reflectorsHero",
@@ -430,7 +430,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "Fortführung der PVD-Tradition seit 1993 (Mentor Dariusz Staniak · STANIAX Sp. z o.o.)",
     h1: "Vakuummetallisierung & industrielle PVD-Beschichtung im Hochvakuum",
-    lead: "Die Vakuummetallisierung (Physical Vapor Deposition - PVD-Vakuumbedampfung) ist ein hochpräzises Dünnschichtverfahren, bei dem im Hochvakuum eine nanometerdünne Metallschicht abgeschieden wird. Im Produktionswerk STANIAX in Józefów bei Warschau realisieren wir die Lohn-Metallisierung von Kunststoffen, Metallen, Glas und Keramik mit spiegelndem 99,99% Aluminium kombiniert mit klaren oder eingefärbten UV-/2K-Decklacken (Chrom-, Gold-, Roségold- und Kupfereffekte) sowie technischen Reflexionsschichten.",
+    lead: "Die Vakuummetallisierung (auch Vakuum Metallisierung, Physical Vapor Deposition - PVD-Vakuumbedampfung) ist ein hochpräzises Dünnschichtverfahren, bei dem im Hochvakuum eine nanometerdünne Metallschicht abgeschieden wird - ergänzt durch unsere Spritz- bzw. chemische Metallisierung für Sonderbauteile. Im Produktionswerk STANIAX in Józefów bei Warschau realisieren wir die Lohn-Metallisierung von Kunststoffen, Metallen, Glas und Keramik mit spiegelndem 99,99% Aluminium kombiniert mit klaren oder eingefärbten UV-/2K-Decklacken (Chrom-, Gold-, Roségold- und Kupfereffekte) sowie technischen Reflexionsschichten.",
     ctaPrimaryLabel: "Vakuummetallisierung anfragen →",
     ctaSecondaryLabel: "4-Schicht-Aufbau & Parameter prüfen ↓",
     heroImageKey: "vacuumHero",
@@ -438,8 +438,8 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       "PVD-Hochvakuumkammer und metallisierte Industriekomponenten im Werk STANIAX",
     metrics: [
       {
-        value: 99.9,
-        decimalPlaces: 1,
+        value: 99.99,
+        decimalPlaces: 2,
         suffix: "%",
         label: "Reinheit des Aluminiums",
         detail:
@@ -847,7 +847,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "Umweltfreundliche Alternative zur ABS-Galvanik · 0% Cr6+ · Alle Polymere",
     h1: "Kunststoff verchromen - Vakuummetallisierung von Spritzgussteilen & Plastik",
-    lead: "Das Kunststoff verchromen (auch als Plastik verchromen oder Kunststoffmetallisierung bezeichnet) verleiht leichten Spritzgussteilen und 3D-Druck-Bauteilen die exakte Optik von massivem, poliertem Metall. Im Werk STANIAX bei Warschau beschichten wir Bauteile aus ABS, PC, PC/ABS, PMMA, PS, PA sowie Polyolefinen (PP/PE) mit Spiegelchrom, 24K Gold, Roségold, Kupfer und satiniertem Edelstahl (Inox) - ganz ohne die giftigen Säurebäder der klassischen Galvanik.",
+    lead: "Das Kunststoff verchromen (auch als Plastik verchromen, Kunststoffmetallisierung, Kunststoff Metallisierung oder Metallisierung Kunststoff bezeichnet) verleiht leichten Spritzgussteilen und 3D-Druck-Bauteilen die exakte Optik von massivem, poliertem Metall. Im Werk STANIAX bei Warschau übernehmen wir das Verchromen Kunststoffteile aus ABS, PC, PC/ABS, PMMA, PS, PA sowie Polyolefinen (PP/PE) in Spiegelchrom, edler Goldoptik, Roségold, Kupfer und satiniertem Edelstahl (Inox) auf Basis von 99,99% Aluminium-PVD und getöntem Decklack - bei transparent kalkulierten Plastik verchromen Kosten und ganz ohne die giftigen Säurebäder der klassischen Galvanik.",
     ctaPrimaryLabel: "Kunststoff-Verchromung anfragen →",
     ctaSecondaryLabel: "Kunststoff-Kompatibilitätstabelle prüfen ↓",
     heroImageKey: "plasticMetaHero",
@@ -1240,7 +1240,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "2K-Polyurethan-, Acryl-, Soft-Touch- & UV-Lacksysteme · Haftklasse 5B (ISO 2409)",
     h1: "Industrielle Kunststofflackierung & Beschichtung von Spritzgussteilen",
-    lead: "Die professionelle Kunststofflackierung verleiht rohen Spritzgussteilen einen homogenen Farbton, eine edle Haptik sowie hohe Beständigkeit gegen Kratzer, UV-Strahlung und Chemikalien. In der Industrielackiererei STANIAX in Józefów bei Warschau lackieren wir Bauteile aus ABS, PC, PP, PA, PS und PMMA - von tiefglänzendem Piano Black über samtigen Soft-Touch-Lack bis hin zu Feinstruktur- und Metallic-Oberflächen.",
+    lead: "Die professionelle Kunststofflackierung (Kunststoff Lackierung inklusive abgestimmtem Haftgrund für Kunststoff Lackierung) verleiht rohen Spritzgussteilen einen homogenen Farbton, eine edle Haptik sowie hohe Beständigkeit gegen Kratzer, UV-Strahlung und Chemikalien. In der Industrielackiererei STANIAX in Józefów bei Warschau lackieren wir Bauteile aus ABS, PC, PP, PA, PS und PMMA - von tiefglänzendem Piano Black über samtigen Soft-Touch-Lack bis hin zu Feinstruktur- und Metallic-Oberflächen.",
     ctaPrimaryLabel: "Kunststofflackierung anfragen →",
     ctaSecondaryLabel: "5 Lacksysteme für Kunststoffe vergleichen ↓",
     heroImageKey: "plasticPaintHero",
@@ -1664,7 +1664,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     heroBadge:
       "Thermische Einbrennhärtung bis 180°C + UV · Alkohol- & Abfülllinienfest",
     h1: "Glaslackierung & Keramikbeschichtung für Flakons, Flaschen und Tiegel",
-    lead: "Die spezialisierte Glas- und Keramiklackierung bei STANIAX verwandelt standardisiertes Klarglas - Parfümflakons, Spirituosenflaschen, Kosmetiktiegel, Leuchtengläser und Kerzengefäße - in unverwechselbare Markenverpackungen. Wir realisieren deckende RAL-/Pantone-Lackierungen, transparente Einfärbungen, fließende Ombre-Farbverläufe, säurefreie Mattierungen (Frost-Effekt), Soft-Touch-Glas sowie spiegelnde PVD-Metallisierungen.",
+    lead: "Die spezialisierte Glas- und Keramiklackierung (industrielle Glas Lackierung) bei STANIAX verwandelt standardisiertes Klarglas - Parfümflakons, Spirituosenflaschen, Kosmetiktiegel, Leuchtengläser und Kerzengefäße - in unverwechselbare Markenverpackungen. Wir realisieren deckende RAL-/Pantone-Lackierungen, transparente Einfärbungen, fließende Ombre-Farbverläufe, säurefreie Mattierungen (Frost-Effekt), Soft-Touch-Glas sowie spiegelnde PVD-Metallisierungen.",
     ctaPrimaryLabel: "Glas- & Keramiklackierung anfragen →",
     ctaSecondaryLabel: "Dekorative Glaseffekte entdecken ↓",
     heroImageKey: "glassPaintHero",

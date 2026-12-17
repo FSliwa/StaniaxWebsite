@@ -139,7 +139,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     breadcrumbLabel: "Regeneracja reflektorów i odbłyśników",
     heroBadge: "Józefów k. Warszawy + obsługa wysyłkowa dla warsztatów i kierowców w całej Polsce",
     h1: "Regeneracja reflektorów i odbłyśników samochodowych metodą próżniową",
-    lead: "Przywracamy fabryczną sprawność świetlną reflektorom samochodowym, motocyklowym oraz klasykom - kompleksowe odnawianie lamp samochodowych, renowacja reflektorów zabytkowych, czyszczenie lamp samochodowych z osadów i regeneracja lampy samochodowej po wypaleniu soczewki. Nasza regeneracja reflektorów i regeneracja lamp samochodowych w zakładzie STANIAX w Józefowie pod Warszawą polega na usunięciu wypalonej powłoki, nałożeniu lakieru podkładowego wysokotemperaturowego i próżniowym napyleniu czystego aluminium (99,99% Al) z trwałą powłoką ochronną UV.",
+    lead: "Przywracamy fabryczną sprawność świetlną dostarczonym reflektorom samochodowym, motocyklowym oraz klasykom - kompleksowe odnawianie lamp samochodowych, renowacja reflektorów zabytkowych, czyszczenie lamp samochodowych z osadów, polerowanie reflektorów (poliwęglanowych kloszy PC z lakierem UV) oraz regeneracja odbłyśnika lampy i regeneracja lampy samochodowej po wypaleniu soczewki. Nasza regeneracja reflektorów i regeneracja lamp samochodowych w zakładzie STANIAX w Józefowie pod Warszawą polega na usunięciu wypalonej powłoki z wymontowanego odbłyśnika, nałożeniu lakieru podkładowego wysokotemperaturowego i próżniowym napyleniu czystego aluminium (99,99% Al) z trwałą powłoką ochronną UV.",
     ctaPrimaryLabel: "Wyceń regenerację reflektorów →",
     ctaSecondaryLabel: "Sprawdź cennik i zakres naprawy ↓",
     heroImageKey: "reflectorsHero",
@@ -471,8 +471,8 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       "Komora próżniowa PVD i detale przemysłowe po procesie metalizacji próżniowej w zakładzie STANIAX",
     metrics: [
       {
-        value: 99.9,
-        decimalPlaces: 1,
+        value: 99.99,
+        decimalPlaces: 2,
         suffix: "%",
         label: "Czystość odparowywanego Al",
         detail:
@@ -1711,7 +1711,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     breadcrumbLabel: 'Lakierowanie szkła, flakonów i ceramiki',
     heroBadge: 'Utwardzanie termiczne do 180°C + UV · Odporność na alkohole i pasteryzację',
     h1: 'Lakierowanie szkła, flakonów i butelek - produkcja B2B',
-    lead: "Specjalistyczne lakierowanie szkła i ceramiki w zakładzie STANIAX pozwala przekształcić standardowe bezbarwne opakowania szklane - flakony perfum, butelki na alkohole premium, słoiczki kosmetyczne, szkło oświetleniowe oraz znicze - w unikalne wyroby o wysokiej wartości rynkowej. Realizujemy lakierowanie kryjące, transparentne, gradientowe (ombre), szronione (efekt mrożonego szkła frost) oraz metalizowane.",
+    lead: "Specjalistyczne lakierowanie szkła i ceramiki (przemysłowe malowanie szkła) w zakładzie STANIAX pozwala przekształcić standardowe bezbarwne opakowania szklane - flakony perfum, butelki na alkohole premium, słoiczki kosmetyczne, szkło oświetleniowe oraz znicze - w unikalne wyroby o wysokiej wartości rynkowej. Realizujemy lakierowanie kryjące, transparentne, gradientowe (ombre), szronione (efekt mrożonego szkła frost) oraz metalizowane.",
     ctaPrimaryLabel: "Wyceń lakierowanie szkła i flakonów →",
     ctaSecondaryLabel: "Sprawdź efekty dekoracyjne na szkle ↓",
     heroImageKey: "glassPaintHero",
@@ -2103,7 +2103,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     breadcrumbLabel: 'Lakierowanie natryskowe i przemysłowe',
     heroBadge: 'Lakiernia przemysłowa na mokro · 213 kolorów RAL Classic + NCS · Metale i tworzywa',
     h1: 'Lakiernia przemysłowa - lakierowanie natryskowe i lakierowanie ozdobne RAL / NCS',
-    lead: "Lakiernia przemysłowa STANIAX w Józefowie pod Warszawą świadczy kompleksowe usługi lakierowania natryskowego (malowania na mokro) komponentów metalowych, odlewów aluminiowych i znalowych, laminatów kompozytowych, tworzyw sztucznych oraz drewna/MDF. W przeciwieństwie do malowania proszkowego nasza technologia natrysku hydrodynamicznego i pneumatycznego pozwala lakierować materiały wrażliwe na wysoką temperaturę, uzyskiwać gładkość klasy automotive (A-Class Surface) oraz łączyć na jednym wyrobie detale z różnych surowców w identycznym odcieniu RAL, NCS lub Pantone.",
+    lead: "Lakiernia przemysłowa STANIAX w Józefowie pod Warszawą (obsługująca zlecenia B2B, jakich wymagają nowoczesne lakiernie przemysłowe) świadczy kompleksowe usługi lakierowania natryskowego (malowania na mokro) komponentów metalowych, odlewów aluminiowych i znalowych, laminatów kompozytowych, tworzyw sztucznych oraz drewna/MDF. W przeciwieństwie do malowania proszkowego nasza technologia natrysku hydrodynamicznego i pneumatycznego pozwala lakierować materiały wrażliwe na wysoką temperaturę, uzyskiwać gładkość klasy automotive (A-Class Surface) oraz łączyć na jednym wyrobie detale z różnych surowców w identycznym odcieniu RAL, NCS lub Pantone.",
     ctaPrimaryLabel: "Wyceń lakierowanie natryskowe →",
     ctaSecondaryLabel: "Otwórz interaktywny wzornik RAL i wykończeń ↓",
     heroImageKey: "sprayPaintHero",

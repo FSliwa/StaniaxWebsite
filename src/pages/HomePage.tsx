@@ -1856,7 +1856,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                   <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl">
                     <img
                       src={whatsapp180620}
-                      alt="Zespół STANIAX - metalizacja próżniowa"
+                      alt={
+                        lang === "en"
+                          ? "STANIAX facility - PVD vacuum metallization"
+                          : lang === "de"
+                            ? "STANIAX Produktionswerk - PVD-Vakuummetallisierung"
+                            : "Zespół STANIAX - metalizacja próżniowa"
+                      }
                       className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
@@ -2387,7 +2393,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       setIsAutoPlaying(false);
                     }}
                     className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-200 hover:bg-blue-700 text-gray-700 hover:text-white transition-all duration-300 flex items-center justify-center font-bold text-2xl shadow-lg hover:shadow-xl hover:scale-110"
-                    aria-label="Poprzedni projekt"
+                    aria-label={
+                      lang === "en"
+                        ? "Previous project"
+                        : lang === "de"
+                          ? "Vorheriges Projekt"
+                          : "Poprzedni projekt"
+                    }
                   >
                     ←
                   </button>
@@ -2410,7 +2422,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                             ? "bg-blue-700 w-8"
                             : "bg-gray-300 hover:bg-gray-400",
                         )}
-                        aria-label={`Przejdź do projektu ${index + 1}`}
+                        aria-label={
+                          lang === "en"
+                            ? `Go to project ${index + 1}`
+                            : lang === "de"
+                              ? `Zu Projekt ${index + 1} wechseln`
+                              : `Przejdź do projektu ${index + 1}`
+                        }
                       />
                     ))}
                   </div>
@@ -2423,7 +2441,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       setIsAutoPlaying(false);
                     }}
                     className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-200 hover:bg-blue-700 text-gray-700 hover:text-white transition-all duration-300 flex items-center justify-center font-bold text-2xl shadow-lg hover:shadow-xl hover:scale-110"
-                    aria-label="Następny projekt"
+                    aria-label={
+                      lang === "en"
+                        ? "Next project"
+                        : lang === "de"
+                          ? "Nächstes Projekt"
+                          : "Następny projekt"
+                    }
                   >
                     →
                   </button>
@@ -2772,7 +2796,11 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                           });
                         } catch {
                           toast.error(
-                            "Nie udało się wysłać wiadomości. Spróbuj ponownie.",
+                            lang === "en"
+                              ? "Failed to send message. Please try again."
+                              : lang === "de"
+                                ? "Nachricht konnte nicht gesendet werden. Bitte versuchen Sie es erneut."
+                                : "Nie udało się wysłać wiadomości. Spróbuj ponownie.",
                           );
                         } finally {
                           setIsSubmitting(false);
@@ -2788,7 +2816,11 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       }
                     >
                       {isSubmitting
-                        ? "Wysyłanie..."
+                        ? lang === "en"
+                          ? "Sending..."
+                          : lang === "de"
+                            ? "Wird gesendet..."
+                            : "Wysyłanie..."
                         : t(lang, "wyslijZapytanie")}
                     </Button>
                   </div>
@@ -2879,8 +2911,20 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                           allowFullScreen
                           loading="lazy"
                           referrerPolicy="no-referrer-when-downgrade"
-                          title="Lokalizacja siedziby STANIAX"
-                          aria-label="Mapa Google pokazująca lokalizację siedziby STANIAX"
+                          title={
+                            lang === "en"
+                              ? "STANIAX registered office location"
+                              : lang === "de"
+                                ? "Standort des Firmensitzes STANIAX"
+                                : "Lokalizacja siedziby STANIAX"
+                          }
+                          aria-label={
+                            lang === "en"
+                              ? "Google Map showing STANIAX registered office location"
+                              : lang === "de"
+                                ? "Google-Karte mit dem Firmensitz von STANIAX"
+                                : "Mapa Google pokazująca lokalizację siedziby STANIAX"
+                          }
                         />
                       </motion.div>
                     </div>
@@ -2905,8 +2949,20 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                           allowFullScreen
                           loading="lazy"
                           referrerPolicy="no-referrer-when-downgrade"
-                          title="Lokalizacja zakładu usługowego STANIAX"
-                          aria-label="Mapa Google pokazująca lokalizację zakładu usługowego STANIAX"
+                          title={
+                            lang === "en"
+                              ? "STANIAX production plant location"
+                              : lang === "de"
+                                ? "Standort des Produktionswerks STANIAX"
+                                : "Lokalizacja zakładu usługowego STANIAX"
+                          }
+                          aria-label={
+                            lang === "en"
+                              ? "Google Map showing STANIAX production plant location"
+                              : lang === "de"
+                                ? "Google-Karte mit dem Produktionswerk von STANIAX"
+                                : "Mapa Google pokazująca lokalizację zakładu usługowego STANIAX"
+                          }
                         />
                       </motion.div>
                     </div>
@@ -3135,7 +3191,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
               ? "translate-y-0 opacity-100 pointer-events-auto"
               : "translate-y-20 opacity-0 pointer-events-none",
           )}
-          aria-label="Wyceń projekt"
+          aria-label={
+            lang === "en"
+              ? "Request a quote"
+              : lang === "de"
+                ? "Projekt anfragen"
+                : "Wyceń projekt"
+          }
         >
           <div className="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white p-4 rounded-full shadow-2xl border-2 border-blue-400/30">
             <svg
@@ -3163,7 +3225,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
               ? "translate-y-0 opacity-100 pointer-events-auto scale-100"
               : "translate-y-20 opacity-0 pointer-events-none scale-75",
           )}
-          aria-label="Powrót do góry strony"
+          aria-label={
+            lang === "en"
+              ? "Back to top"
+              : lang === "de"
+                ? "Nach oben scrollen"
+                : "Powrót do góry strony"
+          }
         >
           <svg
             className="w-6 h-6"
@@ -3189,7 +3257,13 @@ function HomePage({ lang = "pl" }: HomePageProps) {
               ? "translate-y-0 opacity-100 pointer-events-auto scale-100"
               : "translate-y-20 opacity-0 pointer-events-none scale-75",
           )}
-          aria-label="Przewiń do następnej sekcji"
+          aria-label={
+            lang === "en"
+              ? "Scroll to next section"
+              : lang === "de"
+                ? "Zum nächsten Abschnitt scrollen"
+                : "Przewiń do następnej sekcji"
+          }
         >
           <svg
             className="w-6 h-6"

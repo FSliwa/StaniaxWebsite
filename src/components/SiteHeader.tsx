@@ -216,7 +216,19 @@ export function SiteHeader({
             type="button"
             onClick={() => setMobileMenuOpen((v) => !v)}
             aria-expanded={mobileMenuOpen}
-            aria-label={mobileMenuOpen ? 'Zamknij menu nawigacji' : 'Otwórz menu nawigacji'}
+            aria-label={
+              mobileMenuOpen
+                ? lang === 'en'
+                  ? 'Close navigation menu'
+                  : lang === 'de'
+                    ? 'Navigationsmenü schließen'
+                    : 'Zamknij menu nawigacji'
+                : lang === 'en'
+                  ? 'Open navigation menu'
+                  : lang === 'de'
+                    ? 'Navigationsmenü öffnen'
+                    : 'Otwórz menu nawigacji'
+            }
             className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-800 hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <List className="h-5 w-5" />}

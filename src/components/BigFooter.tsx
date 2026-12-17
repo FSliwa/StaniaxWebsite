@@ -146,7 +146,7 @@ export function BigFooter({ lang = 'pl' as Lang }: { lang?: Lang }) {
                 <div className="space-y-6">
                   <div>
                     <p className="text-white font-semibold mb-1">{t(lang, 'footerFactory')}</p>
-                    <p>POLSKA, JÓZEFÓW 05-420,</p>
+                    <p>{lang === 'en' ? 'POLAND' : lang === 'de' ? 'POLEN' : 'POLSKA'}, JÓZEFÓW 05-420,</p>
                     <p>
                       UL. WYSZYŃSKIEGO 116A{' '}
                       <a
@@ -155,13 +155,17 @@ export function BigFooter({ lang = 'pl' as Lang }: { lang?: Lang }) {
                         rel="noopener noreferrer"
                         className="text-blue-400 hover:text-blue-300 ml-1 text-xs"
                       >
-                        (MAPA-NAWIGACJA JÓZEFÓW)
+                        {lang === 'en'
+                          ? '(MAP - DIRECTIONS JÓZEFÓW)'
+                          : lang === 'de'
+                            ? '(KARTE - ANFAHRT JÓZEFÓW)'
+                            : '(MAPA-NAWIGACJA JÓZEFÓW)'}
                       </a>
                     </p>
                   </div>
                   <div>
                     <p className="text-white font-semibold mb-1">{t(lang, 'footerHQ')}</p>
-                    <p>POLSKA, WARSZAWA 00-132,</p>
+                    <p>{lang === 'en' ? 'POLAND, WARSAW' : lang === 'de' ? 'POLEN, WARSCHAU' : 'POLSKA, WARSZAWA'} 00-132,</p>
                     <p>
                       UL. GRZYBOWSKA 5A{' '}
                       <a
@@ -170,7 +174,11 @@ export function BigFooter({ lang = 'pl' as Lang }: { lang?: Lang }) {
                         rel="noopener noreferrer"
                         className="text-blue-400 hover:text-blue-300 ml-1 text-xs"
                       >
-                        (MAPA-SIEDZIBA WARSZAWA)
+                        {lang === 'en'
+                          ? '(MAP - REGISTERED OFFICE WARSAW)'
+                          : lang === 'de'
+                            ? '(KARTE - FIRMENSITZ WARSCHAU)'
+                            : '(MAPA-SIEDZIBA WARSZAWA)'}
                       </a>
                     </p>
                   </div>
@@ -237,9 +245,20 @@ export function BigFooter({ lang = 'pl' as Lang }: { lang?: Lang }) {
 
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 mt-8 text-xs font-mono text-gray-400 uppercase tracking-widest border-t border-white/5 pt-8">
             <div className="space-y-1.5 text-center md:text-left">
-              <p>&copy; {currentYear} STANIAX Sp.&nbsp;z&nbsp;o.o. All rights reserved.</p>
+              <p>
+                &copy; {currentYear} STANIAX Sp.&nbsp;z&nbsp;o.o.{' '}
+                {lang === 'pl'
+                  ? 'Wszelkie prawa zastrzeżone.'
+                  : lang === 'de'
+                    ? 'Alle Rechte vorbehalten.'
+                    : 'All rights reserved.'}
+              </p>
               <p className="text-[11px] text-gray-400 normal-case tracking-normal">
-                STANIAX Sp. z o.o. · ul. Grzybowska 5A, 00-132 Warszawa · KRS: 0001182026 (Sąd Rejonowy dla m.st. Warszawy, XIII Wydział Gospodarczy KRS) · NIP: 5253052509 · REGON: 542156053 · Kapitał zakładowy: 150&nbsp;000,00&nbsp;zł
+                {lang === 'en'
+                  ? 'STANIAX Sp. z o.o. · ul. Grzybowska 5A, 00-132 Warsaw, Poland · KRS: 0001182026 (District Court for the Capital City of Warsaw, 13th Commercial Division of the National Court Register) · Tax ID (NIP): PL5253052509 · REGON: 542156053 · Share capital: 150,000.00 PLN'
+                  : lang === 'de'
+                    ? 'STANIAX Sp. z o.o. · ul. Grzybowska 5A, 00-132 Warschau, Polen · KRS: 0001182026 (Amtsgericht für die Hauptstadt Warschau, XIII. Wirtschaftsabteilung des Landesgerichtsregisters) · USt-IdNr. (NIP): PL5253052509 · REGON: 542156053 · Stammkapital: 150.000,00 PLN'
+                    : 'STANIAX Sp. z o.o. · ul. Grzybowska 5A, 00-132 Warszawa · KRS: 0001182026 (Sąd Rejonowy dla m.st. Warszawy, XIII Wydział Gospodarczy KRS) · NIP: 5253052509 · REGON: 542156053 · Kapitał zakładowy: 150\u00A0000,00\u00A0zł'}
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-6">

@@ -1,6 +1,13 @@
 User-agent: *
 Allow: /
 
+# Search Engines (Google & Microsoft Bing)
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
 # OpenAI Search & ChatGPT Browsing
 User-agent: OAI-SearchBot
 Allow: /

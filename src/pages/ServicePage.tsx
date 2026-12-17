@@ -561,15 +561,31 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                   <BeforeAfterSlider
                     beforeImage={automotiveBeforeImg}
                     afterImage={automotiveAfterImg}
-                    beforeAlt={content.showcase.beforeAlt || 'Odbłyśnik przed regeneracją'}
-                    afterAlt={content.showcase.afterAlt || 'Odbłyśnik po regeneracji PVD'}
+                    beforeAlt={
+                      content.showcase.beforeAlt ||
+                      (lang === 'en'
+                        ? 'Reflector before restoration'
+                        : lang === 'de'
+                          ? 'Reflektor vor der Aufbereitung'
+                          : 'Odbłyśnik przed regeneracją')
+                    }
+                    afterAlt={
+                      content.showcase.afterAlt ||
+                      (lang === 'en'
+                        ? 'Reflector after PVD restoration'
+                        : lang === 'de'
+                          ? 'Reflektor nach der PVD-Aufbereitung'
+                          : 'Odbłyśnik po regeneracji PVD')
+                    }
                     beforeLabel={content.showcase.beforeLabel}
                     afterLabel={content.showcase.afterLabel}
                   />
                 </div>
                 <div className="lg:col-span-5 rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 space-y-5">
                   <span className="inline-block rounded-full bg-blue-100 px-3 py-1 text-xs font-mono font-bold text-blue-800">
-                    PVD AL 99,9% · 10⁻⁴ MBAR
+                    {lang === 'en'
+                      ? 'PVD AL 99.99% · 10⁻⁴ MBAR'
+                      : 'PVD AL 99,99% · 10⁻⁴ MBAR'}
                   </span>
                   <h3 className="text-xl font-bold text-slate-950">
                     {lang === 'pl'
@@ -583,7 +599,13 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                   </p>
                   <ShimmerButton
                     onClick={() =>
-                      handleSelectShowcaseVariant('Regeneracja odbłyśników PVD Al 99,9%')
+                      handleSelectShowcaseVariant(
+                        lang === 'en'
+                          ? 'Headlight reflector restoration PVD Al 99.99%'
+                          : lang === 'de'
+                            ? 'Reflektor-Aufbereitung PVD Al 99,99%'
+                            : 'Regeneracja odbłyśników PVD Al 99,99%'
+                      )
                     }
                     className="w-full justify-center"
                   >
@@ -1109,7 +1131,11 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                             : 'Production Plant & Shipping Address:'}
                       </p>
                       <p className="text-slate-700 mt-0.5">
-                        STANIAX Sp. z o.o. - ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów k. Warszawy
+                        {lang === 'en'
+                          ? 'STANIAX Sp. z o.o. - ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów near Warsaw, Poland'
+                          : lang === 'de'
+                            ? 'STANIAX Sp. z o.o. - ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów bei Warschau, Polen'
+                            : 'STANIAX Sp. z o.o. - ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów k. Warszawy'}
                       </p>
                       <a
                         href="https://share.google/N7ybGPMOEDI3ZE31X"
@@ -1144,7 +1170,11 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       </a>
                       <p className="text-xs text-slate-500 mt-0.5">
                         <Clock className="inline h-3.5 w-3.5 mr-1" />
-                        Pon. - Pt.: 07:00 - 17:00
+                        {lang === 'en'
+                          ? 'Mon - Fri: 07:00 - 17:00'
+                          : lang === 'de'
+                            ? 'Mo. - Fr.: 07:00 - 17:00'
+                            : 'Pon. - Pt.: 07:00 - 17:00'}
                       </p>
                     </div>
                   </div>
@@ -1152,7 +1182,13 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                   <div className="flex items-start gap-3.5 pt-3 border-t border-slate-100">
                     <EnvelopeSimple weight="fill" className="h-5 w-5 text-blue-600 shrink-0 mt-1" />
                     <div className="text-sm">
-                      <p className="font-bold text-slate-950">E-mail (rysunki CAD / zdjęcia):</p>
+                      <p className="font-bold text-slate-950">
+                        {lang === 'en'
+                          ? 'E-mail (CAD drawings / photos):'
+                          : lang === 'de'
+                            ? 'E-Mail (CAD-Zeichnungen / Fotos):'
+                            : 'E-mail (rysunki CAD / zdjęcia):'}
+                      </p>
                       <a
                         href="mailto:metalizacja@staniax.pl"
                         className="font-mono font-semibold text-blue-700 hover:underline block"
@@ -1285,7 +1321,13 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      placeholder="kontakt@firma.pl"
+                      placeholder={
+                        lang === 'en'
+                          ? 'contact@company.com'
+                          : lang === 'de'
+                            ? 'kontakt@firma.de'
+                            : 'kontakt@firma.pl'
+                      }
                       className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
                     />
                   </div>
@@ -1334,13 +1376,13 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                     </span>
                     <ArrowRight weight="bold" className="h-4 w-4" />
                   </ShimmerButton>
-                  <div className="pt-1 text-center text-xs text-slate-400">
+                  <div className="pt-1 text-center text-xs text-slate-600">
                     {lang === 'en' ? (
                       <>
                         Data Controller: STANIAX Sp. z o.o. Details:{' '}
                         <Link
                           to="/en/privacy-policy"
-                          className="underline hover:text-white"
+                          className="underline hover:text-slate-900"
                         >
                           Privacy Policy (GDPR)
                         </Link>
@@ -1351,7 +1393,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                         Verantwortlicher: STANIAX Sp. z o.o. Details:{' '}
                         <Link
                           to="/de/datenschutz"
-                          className="underline hover:text-white"
+                          className="underline hover:text-slate-900"
                         >
                           Datenschutzerklärung
                         </Link>
@@ -1362,7 +1404,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                         Administratorem danych jest STANIAX Sp. z o.o. Szczegóły:{' '}
                         <Link
                           to="/polityka-prywatnosci"
-                          className="underline hover:text-white"
+                          className="underline hover:text-slate-900"
                         >
                           Polityka prywatności RODO
                         </Link>

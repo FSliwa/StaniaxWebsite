@@ -19,13 +19,13 @@ if (!fs.existsSync(indexPath)) {
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 const BASELINE_SOURCE_LASTMOD = {
-  "src/pages/HomePage.tsx": "2026-11-29",
+  "src/pages/HomePage.tsx": "2026-12-17",
   "src/components/VideoGalleryTransition.tsx": "2026-12-17",
   "src/lib/translations.ts": "2026-11-29",
   "src/pages/GalleryPage.tsx": "2026-12-07",
-  "src/data/services-pl.ts": "2026-12-07",
-  "src/data/services-en.ts": "2026-12-07",
-  "src/data/services-de.ts": "2026-12-07",
+  "src/data/services-pl.ts": "2026-12-17",
+  "src/data/services-en.ts": "2026-12-17",
+  "src/data/services-de.ts": "2026-12-17",
   "src/data/news.ts": "2026-12-17",
   "src/data/articles.ts": "2026-12-07",
   "src/data/comparisons.ts": "2026-12-07",
@@ -532,6 +532,10 @@ function getLayoutLabels(lang) {
       news: "Knowledge Base",
       contact: "Contact & Quote",
       langSwitch: "Language",
+      navAriaLabel: "Primary navigation",
+      footerHoursInline: "(Mon-Fri 07:00-17:00)",
+      footerRegistryLine:
+        "KRS: 0001182026 · Tax ID (NIP): PL5253052509 · REGON: 542156053 · Share capital: 150,000.00 PLN",
       footerServicesTitle: "Surface Engineering Services",
       footerCompanyTitle: "Knowledge & Legal",
       footerPlantTitle: "Production Plant & HQ",
@@ -567,6 +571,10 @@ function getLayoutLabels(lang) {
       news: "Wissensdatenbank",
       contact: "Kontakt & Anfrage",
       langSwitch: "Sprache",
+      navAriaLabel: "Hauptnavigation",
+      footerHoursInline: "(Mo.-Fr. 07:00-17:00)",
+      footerRegistryLine:
+        "KRS: 0001182026 · USt-IdNr. (NIP): PL5253052509 · REGON: 542156053 · Stammkapital: 150.000,00 PLN",
       footerServicesTitle: "Oberflächentechnik & Leistungen",
       footerCompanyTitle: "Wissen & Rechtliches",
       footerPlantTitle: "Produktionswerk & Sitz",
@@ -601,6 +609,10 @@ function getLayoutLabels(lang) {
     news: "Baza wiedzy",
     contact: "Kontakt i wycena",
     langSwitch: "Język",
+    navAriaLabel: "Nawigacja główna",
+    footerHoursInline: "(pn.-pt. 07:00-17:00)",
+    footerRegistryLine:
+      "KRS: 0001182026 · NIP: 5253052509 · REGON: 542156053 · Kapitał zakładowy: 150 000,00 zł",
     footerServicesTitle: "Usługi technologiczne STANIAX",
     footerCompanyTitle: "Wiedza i dokumenty",
     footerPlantTitle: "Zakład produkcyjny i siedziba",
@@ -665,7 +677,7 @@ function renderSiteChrome({ lang, currentPath, alternates, bridge, bodyHtml }) {
   <header class="border-b border-slate-200 bg-white/95 sticky top-0 z-50">
     <div class="container mx-auto max-w-6xl px-6 py-4 flex flex-wrap items-center justify-between gap-4">
       <a href="${escapeHtml(labels.serviceLinks.home)}" class="font-black tracking-tight text-xl text-slate-950">STANIAX Sp. z o.o.</a>
-      <nav aria-label="Primary navigation" class="flex flex-wrap items-center gap-4">
+      <nav aria-label="${escapeHtml(labels.navAriaLabel)}" class="flex flex-wrap items-center gap-4">
         <a href="${escapeHtml(labels.serviceLinks.home)}" class="text-sm font-medium text-slate-700 hover:text-blue-700">${escapeHtml(labels.home)}</a>
         ${serviceNavLinks}
         <a href="${escapeHtml(labels.serviceLinks.gallery)}" class="text-sm font-medium text-slate-700 hover:text-blue-700">${escapeHtml(labels.gallery)}</a>
@@ -687,9 +699,9 @@ function renderSiteChrome({ lang, currentPath, alternates, bridge, bodyHtml }) {
         <p class="font-bold text-white">STANIAX Sp. z o.o.</p>
         <p class="text-sm text-slate-300">${escapeHtml(labels.footerPlantPrefix)} ul. kard. Stefana Wyszyńskiego 116A, 05-420 Józefów${escapeHtml(labels.footerCountrySuffix)}</p>
         <p class="text-sm text-slate-300">${escapeHtml(labels.footerHqPrefix)} ul. Grzybowska 5A, 00-132 Warszawa${escapeHtml(labels.footerCountrySuffix)}</p>
-        <p class="text-sm text-slate-300">Tel.: <a href="tel:+48882488844" class="text-blue-400 underline">+48 882 488 844</a> (pn.-pt. 07:00-17:00)</p>
+        <p class="text-sm text-slate-300">Tel.: <a href="tel:+48882488844" class="text-blue-400 underline">+48 882 488 844</a> ${escapeHtml(labels.footerHoursInline)}</p>
         <p class="text-sm text-slate-300">E-mail: <a href="mailto:metalizacja@staniax.pl" class="text-blue-400 underline">metalizacja@staniax.pl</a> · <a href="mailto:office@staniax.pl" class="text-blue-400 underline">office@staniax.pl</a></p>
-        <p class="text-xs text-slate-400">KRS: 0001182026 · NIP: 5253052509 · REGON: 542156053 · Kapitał zakładowy: 150 000,00 zł</p>
+        <p class="text-xs text-slate-400">${escapeHtml(labels.footerRegistryLine)}</p>
       </div>
       <div class="space-y-3">
         <p class="text-xs uppercase tracking-widest text-blue-400 font-bold">${escapeHtml(labels.footerServicesTitle)}</p>
