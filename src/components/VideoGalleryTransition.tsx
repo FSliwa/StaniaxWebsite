@@ -6,7 +6,7 @@ import { t, type Lang } from "@/lib/translations";
 
 // Import assets
 import videoSrc from "@/assets/hand_effect_video.mp4";
-import centerImage from "@/assets/bento-center-image.jpeg";
+import centerImage from "@/assets/bento-main-emerald-relief.jpg";
 import bentoTile3 from "@/assets/bento-tile-3.jpeg";
 import whatsapp104311 from "@/assets/whatsapp-10-43-11.jpeg";
 import bentoRedCaps from "@/assets/bento-red-caps.jpg";
@@ -112,9 +112,9 @@ export function VideoGalleryTransition({
           >
                                     <img
                             src={centerImage}
-                            alt={lang === 'en' ? 'STANIAX PVD metallization showcase' : lang === 'de' ? 'STANIAX PVD-Metallisierung Übersicht' : 'Metalizacja STANIAX'}
-                            width={600}
-                            height={800}
+                            alt={lang === 'en' ? 'Emerald green metallized relief installation by STANIAX in museum display' : lang === 'de' ? 'Smaragdgrün metallisierte Relief-Installation von STANIAX in Museumsausstellung' : 'Szmaragdowozielona metalizowana płaskorzeźba artystyczna STANIAX w ekspozycji muzealnej'}
+                            width={1024}
+                            height={576}
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                             loading="lazy"
                         />

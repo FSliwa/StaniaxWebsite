@@ -722,7 +722,7 @@ function renderHomePage(lang, bridge, resolveAsset) {
   } = bridge;
   const tr = translations[lang];
   const labels = getLayoutLabels(lang);
-  const heroImageUrl = resolveAsset("vacuum_metalization_chamber");
+  const heroImageUrl = resolveAsset("bento-main-emerald-relief");
 
   const serviceCardsHtml = SERVICE_ORDER.map((id, idx) => {
     const svc = SERVICES[id].locales[lang];
