@@ -8,7 +8,7 @@ import { t, type Lang } from "@/lib/translations";
 import videoSrc from "@/assets/hand_effect_video.mp4";
 import centerImage from "@/assets/bento-main-emerald-relief.jpg";
 import whatsapp104311 from "@/assets/whatsapp-10-43-11.jpeg";
-import bentoRedCaps from "@/assets/bento-red-caps.jpg";
+import bentoCopperFlutedCaps from "@/assets/bento-copper-fluted-caps.jpg";
 import bentoMirrorStar from "@/assets/bento-mirror-star.jpg";
 import bentoSilverAmberVessels from "@/assets/bento-silver-amber-vessels.jpg";
 import bentoColorfulHolders from "@/assets/bento-colorful-holders.jpg";
@@ -162,7 +162,7 @@ export function VideoGalleryTransition({
                         transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: 0.1 }}
                         className="col-span-1 row-span-1 rounded-[20px] overflow-hidden shadow-lg group"
                     >
-                        <img src={bentoRedCaps} width={768} height={1024} alt={lang === 'en' ? 'Matte red cosmetic caps after industrial spray coating at STANIAX' : lang === 'de' ? 'Matte rote Kosmetikverschlüsse nach industrieller Lackierung bei STANIAX' : 'Czerwone matowe korki kosmetyczne po lakierowaniu przemysłowym STANIAX'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+                        <img src={bentoCopperFlutedCaps} width={1024} height={873} alt={lang === 'en' ? 'Fluted copper-gold cosmetic caps after PVD vacuum metallization on production drums at STANIAX' : lang === 'de' ? 'Geriffelte Kosmetikkappen in Kupfergold nach PVD-Vakuummetallisierung auf Produktionswalzen bei STANIAX' : 'Żłobkowane nakrętki kosmetyczne w odcieniu miedzianego złota po metalizacji próżniowej PVD na bębnach produkcyjnych STANIAX'} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
                     </motion.div>
 
                     {/* Second stats tile */}
