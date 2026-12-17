@@ -212,8 +212,8 @@ function readImageDimensionsFromFile(filePath) {
         ) {
           if (offset + 7 <= buf.length) {
             return {
-              width: buf.readUInt16BE(offset + 3),
-              height: buf.readUInt16BE(offset + 5),
+              height: buf.readUInt16BE(offset + 3),
+              width: buf.readUInt16BE(offset + 5),
             };
           }
         }

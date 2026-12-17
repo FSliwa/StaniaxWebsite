@@ -112,9 +112,9 @@ export function VideoGalleryTransition({
           >
                                     <img
                             src={centerImage}
-                            alt={lang === 'en' ? 'Emerald green metallized relief installation by STANIAX in museum display' : lang === 'de' ? 'Smaragdgrün metallisierte Relief-Installation von STANIAX in Museumsausstellung' : 'Szmaragdowozielona metalizowana płaskorzeźba artystyczna STANIAX w ekspozycji muzealnej'}
-                            width={1024}
-                            height={576}
+                            alt={lang === 'en' ? 'Emerald green metallized relief installation by STANIAX on exhibition wall' : lang === 'de' ? 'Smaragdgrün metallisierte Relief-Installation von STANIAX an Ausstellungswand' : 'Szmaragdowozielona metalizowana płaskorzeźba artystyczna STANIAX na ścianie ekspozycyjnej'}
+                            width={576}
+                            height={1024}
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                             loading="lazy"
                         />
