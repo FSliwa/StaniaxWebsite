@@ -24,6 +24,7 @@ import { applySeoHead } from '@/lib/seo'
 import { SiteHeader } from '@/components/SiteHeader'
 import { BigFooter } from '@/components/BigFooter'
 import { B2bChamberCalculator } from '@/components/B2bChamberCalculator'
+import { HoneypotField } from '@/components/HoneypotField'
 import { NumberTicker } from '@/components/ui/NumberTicker'
 import { ShimmerButton } from '@/components/ui/ShimmerButton'
 import { BorderBeam } from '@/components/ui/BorderBeam'
@@ -115,6 +116,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
   const [email, setEmail] = useState('')
   const [phone, setPhone] = useState('')
   const [message, setMessage] = useState('')
+  const [website, setWebsite] = useState('')
   const [isSubmitting, setIsSubmitting] = useState(false)
 
   useEffect(() => {
@@ -190,6 +192,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
           email,
           phone,
           message,
+          website,
         }),
       })
 
@@ -1275,6 +1278,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                         id="quote-name"
                         type="text"
                         required
+                        maxLength={200}
                         value={firstName}
                         onChange={(e) => setFirstName(e.target.value)}
                         placeholder={
@@ -1300,6 +1304,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       <input
                         id="quote-phone"
                         type="tel"
+                        maxLength={50}
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         placeholder="+48 000 000 000"
@@ -1319,6 +1324,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       id="quote-email"
                       type="email"
                       required
+                      maxLength={254}
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder={
@@ -1347,6 +1353,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       id="quote-message"
                       rows={4}
                       required
+                      maxLength={5000}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder={
@@ -1412,6 +1419,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                       </>
                     )}
                   </div>
+                  <HoneypotField value={website} onChange={setWebsite} />
                 </form>
               </div>
             </div>

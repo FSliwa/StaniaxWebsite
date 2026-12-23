@@ -48,6 +48,7 @@ import { SpotlightCard } from "@/components/ui/SpotlightCard";
 import { TiltCard } from "@/components/ui/TiltCard";
 import { LazyVideo } from "@/components/ui/LazyVideo";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { HoneypotField } from "@/components/HoneypotField";
 
 const BigFooter = lazy(() =>
   import("@/components/BigFooter").then((module) => ({
@@ -903,6 +904,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
     email: "",
     phone: "",
     message: "",
+    website: "",
     file: null as File | null,
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -2685,6 +2687,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       <div className="grid sm:grid-cols-2 gap-4">
                         <Input
                           placeholder={t(lang, "imie")}
+                          maxLength={200}
                           value={smartFormData.firstName}
                           onChange={(e) =>
                             setSmartFormData({
@@ -2698,6 +2701,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                         />
                         <Input
                           placeholder={t(lang, "nazwisko")}
+                          maxLength={100}
                           value={smartFormData.lastName}
                           onChange={(e) =>
                             setSmartFormData({
@@ -2712,6 +2716,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       <Input
                         type="email"
                         placeholder={t(lang, "email")}
+                        maxLength={254}
                         value={smartFormData.email}
                         onChange={(e) =>
                           setSmartFormData({
@@ -2725,6 +2730,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       />
                       <Input
                         placeholder={t(lang, "telefon")}
+                        maxLength={50}
                         value={smartFormData.phone}
                         onChange={(e) =>
                           setSmartFormData({
@@ -2737,6 +2743,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                       />
                       <Textarea
                         placeholder={t(lang, "opisProjekt")}
+                        maxLength={5000}
                         value={smartFormData.message}
                         onChange={(e) =>
                           setSmartFormData({
@@ -2747,6 +2754,12 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                         className="border-2 min-h-32"
                         aria-label={t(lang, "opisProjekt")}
                         required
+                      />
+                      <HoneypotField
+                        value={smartFormData.website}
+                        onChange={(website) =>
+                          setSmartFormData((prev) => ({ ...prev, website }))
+                        }
                       />
                     </div>
                   </div>
@@ -2767,6 +2780,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                               email: smartFormData.email,
                               phone: smartFormData.phone,
                               message: smartFormData.message,
+                              website: smartFormData.website,
                             }),
                           });
                           if (!res.ok) throw new Error("Send failed");
@@ -2792,6 +2806,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                             email: "",
                             phone: "",
                             message: "",
+                            website: "",
                             file: null,
                           });
                         } catch {
