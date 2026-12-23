@@ -185,9 +185,9 @@ export const translations = {
 
     // Cookie banner
     cookieText:
-      "Korzystamy z plików cookies, aby personalizować treści, analizować ruch oraz zapewnić najwyższą jakość usług w naszym serwisie.",
+      "Używamy niezbędnych plików cookies, a za Twoją zgodą także analitycznych (Google Analytics 4), aby mierzyć ruch i ulepszać serwis.",
     cookieSubtext:
-      "Kontynuując korzystanie z witryny, akceptujesz politykę cookies STANIAX. Zawsze możesz zmienić ustawienia w swojej przeglądarce.",
+      "Cookies analityczne włączamy dopiero po kliknięciu „Akceptuję”. Zgodę możesz wycofać w każdej chwili w ustawieniach cookies w stopce.",
     cookieAccept: "Akceptuję",
     cookieMore: "Dowiedz się więcej",
 
@@ -448,9 +448,9 @@ export const translations = {
     modalZamknij: "Close",
 
     cookieText:
-      "We use cookies to personalise content, analyse traffic and ensure the highest quality of services on our website.",
+      "We use strictly necessary cookies and, only with your consent, analytics cookies (Google Analytics 4) to measure traffic and improve the site.",
     cookieSubtext:
-      "By continuing to use the website, you accept the STANIAX cookie policy. You can always change settings in your browser.",
+      "Analytics cookies are set only after you accept them. You can withdraw your consent at any time in the cookie settings in the footer.",
     cookieAccept: "Accept",
     cookieMore: "Learn more",
 
@@ -710,9 +710,9 @@ export const translations = {
     modalZamknij: "Schließen",
 
     cookieText:
-      "Wir verwenden Cookies, um Inhalte zu personalisieren, den Datenverkehr zu analysieren und die höchste Qualität der Dienste auf unserer Website zu gewährleisten.",
+      "Wir verwenden notwendige Cookies und, nur mit Ihrer Einwilligung, Analyse-Cookies (Google Analytics 4), um den Traffic zu messen und die Website zu verbessern.",
     cookieSubtext:
-      "Durch die weitere Nutzung der Website akzeptieren Sie die Cookie-Richtlinie von STANIAX. Sie können die Einstellungen jederzeit in Ihrem Browser ändern.",
+      "Analyse-Cookies werden erst nach Ihrer Zustimmung gesetzt. Sie können Ihre Einwilligung jederzeit in den Cookie-Einstellungen in der Fußzeile widerrufen.",
     cookieAccept: "Akzeptieren",
     cookieMore: "Mehr erfahren",
 
