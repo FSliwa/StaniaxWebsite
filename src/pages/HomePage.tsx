@@ -55,7 +55,7 @@ const BigFooter = lazy(() =>
     default: module.BigFooter,
   })),
 );
-import { toast, Toaster } from "sonner";
+import { toast } from "sonner";
 import { cn } from "@/lib/utils";
 import {
   Factory,
@@ -1329,8 +1329,6 @@ function HomePage({ lang = "pl" }: HomePageProps) {
           className="fixed top-0 left-0 right-0 h-1 bg-blue-500 z-[110] origin-left"
           style={{ scaleX: scrollProgress / 100 }}
         />
-
-        <Toaster position="top-right" richColors />
 
         <SiteHeader lang={lang} />
 
