@@ -22,7 +22,7 @@ const article: BlogArticle = {
     'Wie sich dekorativ-optisches Aluminium-Bedampfen im Hochvakuum von Sputtern und PVD-Hartstoffschichten unterscheidet.',
   ctaLabel: 'PVD-Bedampfung vs. Sputtern vergleichen',
   datePublished: '2026-11-17',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-23',
   readTime: '16 Min. Lesezeit',
   image: 'vacuumPart',
   imageAlt: 'Bauteil nach PVD-Vakuummetallisierung im STANIAX-Werk Józefów',
@@ -86,7 +86,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Bei einem typischen Arbeitsdruck um 10^-4 Pa (im industriellen Kammerbetrieb im Bereich 10^-4 mbar) wächst die mittlere freie Weglänge der Dampfatome auf mehrere Dutzend Meter an. Die Aluminiumatome erreichen das Bauteil stoßfrei und ohne Oxidation durch Restsauerstoff oder Wasserdampf - Voraussetzung für makellosen Spiegelglanz und zuverlässige Haftung.',
+      text: 'Bei einem typischen Arbeitsdruck im Bereich 10^-4 mbar (ca. 10^-2 Pa) oder darunter wächst die mittlere freie Weglänge der Dampfatome auf rund 0,5 m und mehr an - vergleichbar mit oder größer als der Abstand zwischen Quelle und Bauteil. Die Aluminiumatome erreichen das Bauteil stoßfrei und ohne Oxidation durch Restsauerstoff oder Wasserdampf - Voraussetzung für makellosen Spiegelglanz und zuverlässige Haftung.',
     },
     {
       type: 'h2',
@@ -150,11 +150,11 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Eine ungeschützte, wenige Nanometer dünne Aluminiumschicht ist weich und oxidationsanfällig. Ihre Serienbeständigkeit auf Kunststoff und Verpackungsglas entsteht erst durch das dreistufige Gesamtsystem aus einebnendem Grundlack (Base Coat), aufgedampftem 99,99-%-Aluminium und UV- oder 2K-Decklack - geprüft per Gitterschnitt nach PN-EN ISO 2409. Alle Details zur Polymervorbereitung lesen Sie in unserem [Leitfaden zur industriellen Kunststofflackierung](/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409) sowie auf unserer Leistungsseite [Kunststoff verchromen im Vakuum](/de/kunststoff-verchromen).',
+      text: 'Eine ungeschützte, nur 50-120 nm dünne Aluminiumschicht ist weich und oxidationsanfällig. Ihre Serienbeständigkeit auf Kunststoff und Verpackungsglas entsteht erst durch das dreistufige Gesamtsystem aus einebnendem Grundlack (Base Coat), aufgedampftem 99,99-%-Aluminium und UV- oder 2K-Decklack - geprüft per Gitterschnitt nach PN-EN ISO 2409. Alle Details zur Polymervorbereitung lesen Sie in unserem [Leitfaden zur industriellen Kunststofflackierung](/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409) sowie auf unserer Leistungsseite [Kunststoff verchromen im Vakuum](/de/kunststoff-verchromen).',
     },
     {
       type: 'p',
-      text: 'In der Fahrzeugbeleuchtung stellt genau dieses thermische Aluminium-Bedampfen auf H7-, Bi-Xenon- und LED-Reflektoren den ursprünglichen Reflexionsgrad von über 85-92 % wieder her (siehe [Ratgeber Scheinwerfer-Reflektoren Regeneration](/de/news/scheinwerfer-reflektoren-regeneration-und-polieren)). Den Vergleich zur klassischen Nassgalvanik finden Sie unter [Vakuummetallisierung vs. Galvanik](/de/vergleich/vakuummetallisierung-vs-galvanik).',
+      text: 'In der Fahrzeugbeleuchtung stellt genau dieses thermische Aluminium-Bedampfen auf H7-, Bi-Xenon- und LED-Reflektoren den ursprünglichen Reflexionsgrad von über 85-92 % wieder her (siehe [Ratgeber Scheinwerfer-Reflektoren-Regeneration](/de/news/scheinwerfer-reflektoren-regeneration-und-polieren)). Den Vergleich zur klassischen Nassgalvanik finden Sie unter [Vakuummetallisierung vs. Galvanik](/de/vergleich/vakuummetallisierung-vs-galvanik).',
     },
     {
       type: 'p',
@@ -208,7 +208,7 @@ const article: BlogArticle = {
       url: '/de/news/kunststofflackierung-leitfaden-abs-pp-pc-iso-2409',
     },
     {
-      label: 'Analyse: Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
+      label: 'Analyse: geplantes Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
       url: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
     },
     {

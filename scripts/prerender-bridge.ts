@@ -14,6 +14,7 @@ export {
 } from '../src/lib/seo'
 export { translations, type Lang } from '../src/lib/translations'
 export { LEGAL_DATA } from '../src/data/legal'
+export { GALLERY_ALTS } from '../src/data/gallery-alts'
 export { AVIATION_ARTICLE, BEAUTY_ARTICLE, REFLECTORS_ARTICLE } from '../src/data/articles'
 export { BLOG_POSTS } from '../src/data/blog-posts'
 export {

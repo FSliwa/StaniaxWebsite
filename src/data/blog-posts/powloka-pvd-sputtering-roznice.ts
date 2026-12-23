@@ -20,7 +20,7 @@ const article: BlogArticle = {
   "homeSummary": "Czym różni się dekoracyjno-optyczne naparowanie PVD aluminium od twardych powłok narzędziowych.",
   "ctaLabel": "Porównaj naparowanie PVD i sputtering",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-23",
   "readTime": "16 min czytania",
   "image": "vacuumPart",
   "imageAlt": "Detal po metalizacji próżniowej PVD w zakładzie STANIAX",
@@ -278,7 +278,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "O tym, jak technologia przekłada się na koszt konkretnego zlecenia, piszemy osobno w artykule [Metalizacja próżniowa - cena](/metalizacja-prozniowa)."
+      "text": "Metalizacja próżniowa - cena konkretnego zlecenia zależy m.in. od wielkości detalu, liczby sztuk i układu warstw. Parametry usługi opisujemy na stronie o [metalizacji próżniowej](/metalizacja-prozniowa)."
     },
     {
       "type": "h3",

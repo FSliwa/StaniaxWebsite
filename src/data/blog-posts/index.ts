@@ -14,9 +14,15 @@ import post3De from './case-study-metalizacja-prozniowa-realizacje-branze-de'
 import post4Pl from './lakiery-uv-lakiery-2k-roznice-zastosowania'
 import post4En from './lakiery-uv-lakiery-2k-roznice-zastosowania-en'
 import post4De from './lakiery-uv-lakiery-2k-roznice-zastosowania-de'
+import post5Pl from './lakierowanie-polipropylenu-przyczepnosc'
+import post5En from './lakierowanie-polipropylenu-przyczepnosc-en'
+import post5De from './lakierowanie-polipropylenu-przyczepnosc-de'
 
 /** Wszystkie artykuły eksperckie (PL / EN / DE), posortowane od najnowszego. */
 export const BLOG_POSTS: BlogArticle[] = [
+  post5Pl,
+  post5En,
+  post5De,
   post4Pl,
   post4En,
   post4De,

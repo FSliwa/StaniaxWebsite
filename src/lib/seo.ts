@@ -394,7 +394,7 @@ export function applySeoHead(config: PageSeoConfig) {
         page_title: config.title,
         page_path: config.path,
         page_location: canonicalHref,
-        language: config.lang,
+        page_language: config.lang,
       });
     }
   }

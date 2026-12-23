@@ -22,7 +22,7 @@ const article: BlogArticle = {
     'How decorative and optical aluminum PVD thermal evaporation differs from magnetron sputtering and hard ceramic tool coatings.',
   ctaLabel: 'Compare PVD evaporation vs sputtering',
   datePublished: '2026-11-17',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-23',
   readTime: '16 min read',
   image: 'vacuumPart',
   imageAlt: 'Component finished by PVD vacuum metallization at the STANIAX facility',
@@ -90,7 +90,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Evacuating the chamber to roughly 10^-4 Pa (10^-4 mbar range in industrial chambers) extends the mean free path of vaporized atoms to dozens of meters - far exceeding chamber dimensions - so aluminum atoms travel without gas collisions. High vacuum simultaneously eliminates oxygen and moisture inclusions that would turn a bright mirror film milky or dull.',
+      text: 'Evacuating the chamber to the 10^-4 mbar range (about 10^-2 Pa) or below extends the mean free path of vaporized atoms to roughly 0.5 m or more - comparable to or longer than the source-to-part distance - so aluminum atoms travel without gas collisions. High vacuum simultaneously eliminates oxygen and moisture inclusions that would turn a bright mirror film milky or dull.',
     },
     {
       type: 'h2',

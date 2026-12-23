@@ -40,7 +40,7 @@ export const translations = {
     oNas: "O Nas",
     kimJestesmy: "Kim\nJesteśmy",
     kimJestesmyText1:
-      "Witamy w\u00a0STANIAX Sp.\u00a0z\u00a0o.o. (z\u00a0siedzibą w\u00a0Warszawie) - firmie specjalizującej się w\u00a0metalizacji próżniowej i\u00a0lakierowaniu natryskowym. Wysoka jakość, którą oferujemy naszym kontrahentom, jest gwarantem dobrej współpracy. Taką jakość czerpiemy od naszego mentora - Dariusza Staniaka, który od 1993 roku stał się liderem metalizacji próżniowej na Mazowszu w\u00a0Józefowie koło Otwocka. Dziś STANIAX jest kontynuacją jego wiedzy i\u00a0doświadczenia.",
+      "Witamy w\u00a0STANIAX Sp.\u00a0z\u00a0o.o. (z\u00a0siedzibą w\u00a0Warszawie) - firmie specjalizującej się w\u00a0metalizacji próżniowej i\u00a0lakierowaniu natryskowym. Wysoka jakość, którą oferujemy naszym kontrahentom, jest gwarantem dobrej współpracy. Taką jakość czerpiemy od naszego mentora - Dariusza Staniaka, który od 1993 roku jest liderem metalizacji próżniowej na Mazowszu w\u00a0Józefowie koło Otwocka. Dziś STANIAX jest kontynuacją jego wiedzy i\u00a0doświadczenia.",
     kimJestesmyText2:
       "Zespół wysoko wykwalifikowanych pracowników sprawia, że jakość naszych usług stawia nas w\u00a0czołówce podobnych firm w\u00a0Polsce. Zaletą naszą jest precyzja oraz możliwość szybkiego przeorganizowania otrzymanych zleceń - zwłaszcza dla klientów, którzy muszą wdrożyć nowe wzory.",
     wykwalifikowanyZespol: "Wykwalifikowany zespół",
@@ -185,9 +185,9 @@ export const translations = {
 
     // Cookie banner
     cookieText:
-      "Korzystamy z plików cookies, aby personalizować treści, analizować ruch oraz zapewnić najwyższą jakość usług w naszym serwisie.",
+      "Używamy niezbędnych plików cookies, a za Twoją zgodą także analitycznych (Google Analytics 4), aby mierzyć ruch i ulepszać serwis.",
     cookieSubtext:
-      "Kontynuując korzystanie z witryny, akceptujesz politykę cookies STANIAX. Zawsze możesz zmienić ustawienia w swojej przeglądarce.",
+      "Cookies analityczne włączamy dopiero po kliknięciu „Akceptuję”. Zgodę możesz wycofać w każdej chwili w ustawieniach cookies w stopce.",
     cookieAccept: "Akceptuję",
     cookieMore: "Dowiedz się więcej",
 
@@ -265,15 +265,15 @@ export const translations = {
       "Wielu inżynierów zastanawia się, w jaki sposób osiągnąć idealny efekt lustrzany na tworzywach sztucznych, bez konieczności stosowania szkodliwych i przestarzałych metod galwanicznych. Odpowiedzią jest proces, w którym detal umieszczany w nowoczesnej komorze jest pokrywany cienką, lecz niezwykle trwałą warstwą metalu. Ta zaawansowana metoda nie tylko zabezpiecza materiał przed czynnikami zewnętrznymi, ale również nadaje mu ekskluzywny wygląd. To właśnie metalizacja próżniowa uznawana jest za najbardziej ekologiczną alternatywę dla tradycyjnego chromowania.",
     bazaWiedzyWhyTitle: "Dlaczego warto wybrać nasze usługi?",
     bazaWiedzyWhyDesc:
-      "Jakość i precyzja STANIAX Sp. z o.o. (KRS 0001182026) wywodzą się z ponad 25-letniej praktyki technologicznej naszego mentora Dariusza Staniaka w Józefowie (od 1993 r.). Wybierając nasz zakład, zyskujesz ciągłość wiedzy i standardu, z którym od dekad kojarzona jest firma metalizacja próżniowa dariusz staniak.",
+      "Jakość i precyzja STANIAX Sp. z o.o. (KRS 0001182026) wywodzą się z ponad 25-letniej praktyki technologicznej naszego mentora Dariusza Staniaka w Józefowie (od 1993 r.). Wybierając nasz zakład, zyskujesz ciągłość wiedzy i standardu, z którym od dekad kojarzona jest firma Metalizacja Próżniowa Dariusz Staniak.",
     bazaWiedzyWhyLink: "Zobacz galerię realizacji",
     bazaWiedzyLocTitle: "Lokalizacja i zaplecze technologiczne",
     bazaWiedzyLocDesc:
-      "Nasza infrastruktura pozwala na obsługę zarówno krótkich serii produkcyjnych, jak i wielkonakładowych zleceń dla przemysłu motoryzacyjnego czy kosmetycznego. Główny zakład znajduje się w centralnej Polsce. Jeśli szukasz rzetelnego partnera, metalizacja próżniowa józefów to najlepszy adres na mapie podwykonawców.",
+      "Nasza infrastruktura pozwala na obsługę zarówno krótkich serii produkcyjnych, jak i wielkonakładowych zleceń dla przemysłu motoryzacyjnego czy kosmetycznego. Główny zakład znajduje się w centralnej Polsce. Jeśli szukasz rzetelnego partnera, sprawdź nasz zakład: metalizacja próżniowa Józefów, ul. Wyszyńskiego 116A.",
     bazaWiedzyLocLink: "Aktualności branżowe",
     bazaWiedzyAppTitle: "Zastosowania i pokrewne techniki obróbki",
     bazaWiedzyAppDesc:
-      "Nie wszystkie materiały i geometrie pozwalają na obróbkę w warunkach wysokiej próżni. W takich przypadkach konieczne jest zastosowanie metod pokrewnych, które pozwalają na równomierne rozłożenie materiału na powierzchniach o nietypowych kształtach. Z tego powodu powszechnie stosowana metalizacja natryskowa pozostaje kluczowym elementem naszej oferty. Dzięki niej, jesteśmy w stanie dostarczyć doskonałe wykończenie tam, gdzie tradycyjna obróbka napotyka na ograniczenia fizyczne. Natomiast dla branży oświetleniowej absolutnie kluczowa pozostaje precyzyjna regeneracja odbłyśników, która zapewnia idealny kąt padania wiązki światła.",
+      "Nie wszystkie materiały i geometrie pozwalają na obróbkę w warunkach wysokiej próżni. W takich przypadkach konieczne jest zastosowanie metod pokrewnych, które pozwalają na równomierne rozłożenie materiału na powierzchniach o nietypowych kształtach. Z tego powodu powszechnie stosowana metalizacja natryskowa pozostaje kluczowym elementem naszej oferty. Dzięki niej jesteśmy w stanie dostarczyć doskonałe wykończenie tam, gdzie tradycyjna obróbka napotyka na ograniczenia fizyczne. Natomiast dla branży oświetleniowej absolutnie kluczowa pozostaje precyzyjna regeneracja odbłyśników, która zapewnia idealny kąt padania wiązki światła.",
     bazaWiedzySummary:
       "Podsumowując, obróbka taka jak metalizacja tworzyw sztucznych, czy szerzej pojęta metalizacja tworzyw, to coś więcej niż techniczny proces przemysłowy - to sztuka nadawania przedmiotom nowego, trwałego i estetycznego życia. To samo dotyczy usług takich jak regeneracja odbłyśników i lamp samochodowych, która przywraca bezpieczeństwo na drodze. Naszym flagowym rozwiązaniem pozostaje metalizacja próżniowa tworzyw sztucznych. Nad tym wszystkim jako mentor czuwa metalizacja dariusz staniak - tradycja i wiedza rozwijane w Józefowie od 1993 roku.",
     metaTitle: "Metalizacja Próżniowa i Lakierowanie Tworzyw | STANIAX",
@@ -316,7 +316,7 @@ export const translations = {
     oNas: "About Us",
     kimJestesmy: "Who\nWe Are",
     kimJestesmyText1:
-      "Welcome to STANIAX Sp. z o.o. (headquartered in Warsaw) - a company specializing in vacuum metallization and spray painting. The high quality we offer our partners guarantees excellent cooperation. We draw this quality from our mentor - Dariusz Staniak, who since 1993 has been a leader in vacuum metallization in the Mazovia region near Warsaw. Today, STANIAX is a continuation of his knowledge and experience.",
+      "Welcome to STANIAX Sp. z o.o. (headquartered in Warsaw) - a company specializing in vacuum metallization and spray painting. Our partners rely on consistent quality. We draw this quality from our mentor - Dariusz Staniak, who since 1993 has been a leader in vacuum metallization in the Mazovia region near Warsaw. Today, STANIAX is a continuation of his knowledge and experience.",
     kimJestesmyText2:
       "Our team of highly qualified professionals ensures that the quality of our services places us among the top companies in Poland. Our strengths are precision and the ability to quickly reorganize orders - especially for clients who need to implement new designs.",
     wykwalifikowanyZespol: "Qualified team",
@@ -448,9 +448,9 @@ export const translations = {
     modalZamknij: "Close",
 
     cookieText:
-      "We use cookies to personalise content, analyse traffic and ensure the highest quality of services on our website.",
+      "We use strictly necessary cookies and, only with your consent, analytics cookies (Google Analytics 4) to measure traffic and improve the site.",
     cookieSubtext:
-      "By continuing to use the website, you accept the STANIAX cookie policy. You can always change settings in your browser.",
+      "Analytics cookies are set only after you accept them. You can withdraw your consent at any time in the cookie settings in the footer.",
     cookieAccept: "Accept",
     cookieMore: "Learn more",
 
@@ -529,7 +529,7 @@ export const translations = {
     bazaWiedzyWhyLink: "See our gallery of completed projects",
     bazaWiedzyLocTitle: "Location and technological facilities",
     bazaWiedzyLocDesc:
-      "Our infrastructure allows us to handle both short production runs and high-volume orders for the automotive or cosmetics industries. The main plant is located in Central Poland. If you are looking for a reliable partner, vacuum metallization Józefów is the best address on the map of subcontractors.",
+      "Our infrastructure allows us to handle both short production runs and high-volume orders for the automotive or cosmetics industries. The main plant is located in Central Poland. If you are looking for a reliable partner, see our plant: vacuum metallization Józefów, ul. Wyszyńskiego 116A.",
     bazaWiedzyLocLink: "Industry news",
     bazaWiedzyAppTitle: "Applications and related treatment techniques",
     bazaWiedzyAppDesc:
@@ -561,7 +561,7 @@ export const translations = {
     przewinDalej: "Weiter scrollen",
 
     bentoSubtitle: "STANIAX Sp. z o.o.",
-    bentoTitle: "Vakuumbeschichtung & PVD Beschichtung",
+    bentoTitle: "Vakuummetallisierung & PVD-Beschichtung",
     bentoDesc:
       "Perfekte metallische und Lackbeschichtungen für die Industrie. Wir bieten professionelle Vakuumbeschichtung & PVD Beschichtung. Über 25 Jahre Erfahrung.",
     wycenProjekt: "Angebot anfordern",
@@ -576,9 +576,9 @@ export const translations = {
     oNas: "Über uns",
     kimJestesmy: "Wer\nwir sind",
     kimJestesmyText1:
-      "Willkommen bei STANIAX Sp. z o.o. (mit Sitz in Warschau) - einem Unternehmen, das auf Vakuummetallisierung und Sprühlackierung spezialisiert ist. Die hohe Qualität, die wir unseren Partnern bieten, ist Garant für eine gute Zusammenarbeit. Diese Qualität verdanken wir unserem Mentor - Dariusz Staniak, der seit 1993 ein führender Anbieter von Vakuummetallisierung in der Region Masowien bei Warschau ist. Heute ist STANIAX die Fortsetzung seines Wissens und seiner Erfahrung.",
+      "Willkommen bei STANIAX Sp. z o.o. (mit Sitz in Warschau) - einem Unternehmen, das auf Vakuummetallisierung und Sprühlackierung spezialisiert ist. Die hohe Qualität, die wir unseren Partnern bieten, ist Garant für eine gute Zusammenarbeit. Diese Qualität verdanken wir unserem Mentor - Dariusz Staniak, der seit 1993 ein führender Anbieter von Vakuummetallisierung in der Region Masowien bei Warschau ist. Heute führt STANIAX sein Wissen und seine Erfahrung fort.",
     kimJestesmyText2:
-      "Unser Team hochqualifizierter Mitarbeiter sorgt dafür, dass die Qualität unserer Dienstleistungen uns an die Spitze vergleichbarer Unternehmen in Polen stellt. Unsere Stärke ist die Präzision und die Fähigkeit, Aufträge schnell umzuorganisieren - insbesondere für Kunden, die neue Muster einführen müssen.",
+      "Unser Team hochqualifizierter Mitarbeiter sorgt dafür, dass die Qualität unserer Dienstleistungen uns an die Spitze vergleichbarer Unternehmen in Polen stellt. Unsere Stärke ist die Präzision und die Fähigkeit, Aufträge flexibel umzuplanen - insbesondere für Kunden, die neue Muster einführen müssen.",
     wykwalifikowanyZespol: "Qualifiziertes Team",
     nowoczesnyPark: "Moderner Maschinenpark",
     gwarancjaJakosci: "Qualitätsgarantie",
@@ -666,7 +666,7 @@ export const translations = {
     faq3q: "Was ist die Mindestlieferzeit?",
     faq3a:
       "Die Standardlieferzeit beträgt 5-10 Werktage für Produktionsprojekte. Für Prototypen bieten wir einen Expressmodus von 2-3 Tagen. Die genaue Zeit hängt von der Projektkomplexität, Menge und gewählter Technologie ab.",
-    faq4q: "Erhöht Metallisierung die Haltbarkeit von Elementen?",
+    faq4q: "Erhöht Metallisierung die Haltbarkeit von Bauteilen?",
     faq4a:
       "Ja. Der 3-Schicht-Aufbau aus Grundlack (Base Coat), vakuumaufgedampftem Aluminium und gehärtetem Decklack (Top Coat UV oder 2K-PU) schützt Bauteile vor Abrieb, UV-Strahlung, Feuchtigkeit, Alkohol und Kosmetika und sichert eine hohe Gebrauchsdauer in Kosmetik, Beleuchtung und Automotive.",
     faq5q: "Welche Materialien können metallisiert werden?",
@@ -710,9 +710,9 @@ export const translations = {
     modalZamknij: "Schließen",
 
     cookieText:
-      "Wir verwenden Cookies, um Inhalte zu personalisieren, den Datenverkehr zu analysieren und die höchste Qualität der Dienste auf unserer Website zu gewährleisten.",
+      "Wir verwenden notwendige Cookies und, nur mit Ihrer Einwilligung, Analyse-Cookies (Google Analytics 4), um den Traffic zu messen und die Website zu verbessern.",
     cookieSubtext:
-      "Durch die weitere Nutzung der Website akzeptieren Sie die Cookie-Richtlinie von STANIAX. Sie können die Einstellungen jederzeit in Ihrem Browser ändern.",
+      "Analyse-Cookies werden erst nach Ihrer Zustimmung gesetzt. Sie können Ihre Einwilligung jederzeit in den Cookie-Einstellungen in der Fußzeile widerrufen.",
     cookieAccept: "Akzeptieren",
     cookieMore: "Mehr erfahren",
 
@@ -782,14 +782,14 @@ export const translations = {
     bazaWiedzyHeading: "Umfassender Leitfaden:",
     bazaWiedzyHeadingSub: "Metallisierung & Bearbeitung",
     bazaWiedzyLead:
-      "In der heutigen Fertigungsindustrie spielt die Oberflächenbehandlung eine Schlüsselrolle, um Bauteilen die gewünschten physikalischen und ästhetischen Eigenschaften zu verleihen. Eines der fortschrittlichsten Verfahren in diesem Bereich ist die Technologie, mit der unser Unternehmen untrennbar verbunden ist. Als Spezialisten in der Branche setzen wir auf Innovation, hohe Wiederholgenauigkeit und hervorragende Qualität jeder erhaltenen Schutzbeschichtung.",
+      "In der heutigen Fertigungsindustrie spielt die Oberflächenbehandlung eine Schlüsselrolle, um Bauteilen die gewünschten physikalischen und ästhetischen Eigenschaften zu verleihen. Eines der fortschrittlichsten Verfahren in diesem Bereich ist die Technologie, mit der unser Unternehmen untrennbar verbunden ist. Als Spezialisten in der Branche setzen wir auf Innovation, hohe Wiederholgenauigkeit und hervorragende Qualität jeder aufgebrachten Schutzbeschichtung.",
     bazaWiedzyTechTitle: "Technologien zum Auftragen von Schutzbeschichtungen",
     bazaWiedzyTechDesc:
-      "Viele Ingenieure fragen sich, wie sich ein perfekter Glanzeffekt auf Kunststoffen erzielen lässt, ohne auf schädliche und veraltete galvanische Methoden zurückgreifen zu müssen. Die Antwort ist ein Verfahren, bei dem das in einer modernen Kammer platzierte Detail mit einer dünnen, aber äußerst haltbaren Metallschicht überzogen wird. Diese fortschrittliche Methode schützt das Material nicht nur vor äußeren Einflüssen, sondern verleiht ihm auch ein exklusives Aussehen. Genau diese Vakuummetallisierung gilt als die umweltfreundlichste Alternative zur herkömmlichen Verchromung.",
+      "Viele Ingenieure fragen sich, wie sich ein perfekter Glanzeffekt auf Kunststoffen erzielen lässt, ohne auf schädliche und veraltete galvanische Methoden zurückgreifen zu müssen. Die Antwort ist ein Verfahren, bei dem das in einer modernen Kammer platzierte Bauteil mit einer dünnen, aber äußerst haltbaren Metallschicht überzogen wird. Diese fortschrittliche Methode schützt das Material nicht nur vor äußeren Einflüssen, sondern verleiht ihm auch ein exklusives Aussehen. Genau diese Vakuummetallisierung gilt als die umweltfreundlichste Alternative zur herkömmlichen Verchromung.",
     bazaWiedzyWhyTitle: "Warum sollten Sie unsere Dienstleistungen wählen?",
     bazaWiedzyWhyDesc:
       "Qualität und Präzision der STANIAX Sp. z o.o. (KRS 0001182026) basieren auf über 25 Jahren technologischer Praxis unseres Mentors Dariusz Staniak in Józefów (seit 1993). Mit unserem Werk wählen Sie die Erfahrung und Kontinuität, für die die Vakuummetallisierungsfirma Dariusz Staniak seit Jahrzehnten bekannt ist.",
-    bazaWiedzyWhyLink: "Siehe Galerie der Realisierungen",
+    bazaWiedzyWhyLink: "Zur Projektgalerie",
     bazaWiedzyLocTitle: "Standort und technologische Ausstattung",
     bazaWiedzyLocDesc:
       "Unsere Infrastruktur ermöglicht es uns, sowohl kleine Produktionsserien als auch Großaufträge für die Automobil- oder Kosmetikindustrie abzuwickeln. Das Hauptwerk befindet sich in Zentralpolen. Wenn Sie nach einem zuverlässigen Partner suchen, ist die Vakuummetallisierung Józefów die beste Adresse auf der Subunternehmerkarte.",

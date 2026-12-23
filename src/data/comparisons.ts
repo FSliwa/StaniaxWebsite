@@ -104,7 +104,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         'Metalizacja próżniowa PVD nakłada w wysokiej próżni warstwę aluminium 50-150 nm zabezpieczoną lakierem UV (15-25 µm), bez toksycznych kąpieli chromowych i bez wymogu przewodności podłoża. Galwanizacja sprawdza się przy grubych powłokach na czystym ABS narażonych na ekstremalne ścieranie mechaniczne, lecz generuje wyższe koszty jednostkowe i ograniczenia REACH.',
       verdictTitle: 'Werdykt technologiczny do produkcji seryjnej',
       verdictSummary:
-        'Dla 85% detali z ABS, PC, PP, PA oraz szkła kosmetycznego (nakrętki, flakony, odbłyśniki, listwy wnętrza) proces PVD z podkładem i topcoatem UV oferuje o 30-50% niższy koszt jednostkowy, pełną zgodność z normami REACH/RoHS i dowolną kolorystykę od chromu po złoto i odcienie smoke.',
+        'Dla wielu detali z ABS, PC, PP, PA oraz szkła kosmetycznego (nakrętki, flakony, odbłyśniki, listwy wnętrza) proces PVD z podkładem i topcoatem UV oferuje o 30-50% niższy koszt jednostkowy, pełną zgodność z normami REACH/RoHS i dowolną kolorystykę od chromu po złoto i odcienie smoke.',
       comparisonRows: [
         {
           parameter: 'Mechanizm nanoszenia',
@@ -128,7 +128,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Ekologia i normy UE',
-          optionA: 'Proces suchy, bez ścieków ciężkich, zero Cr(VI), zgodność REACH 100%',
+          optionA: 'Proces próżniowy bez kąpieli galwanicznych, bez Cr(VI), zgodny z REACH',
           optionB: 'Wymagane oczyszczalnie ścieków metalonośnych i rygor Cr(VI)',
         },
         {
@@ -152,13 +152,13 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           bullets: [
             'Klasa adhezji 0 wg normy siatki nacięć ISO 2409 na ABS, PC i PP po primerze',
             'Brak naprężeń wewnętrznych powodujących kruchość cienkościennych nakrętek',
-            'Ochrona topcoatem UV przed alkoholem 96% w flakonach perfumeryjnych',
+            'Ochrona topcoatem UV przed alkoholem 96% we flakonach perfumeryjnych',
           ],
         },
         {
           heading: 'Koszt jednostkowy i podatność konstrukcyjna w małych oraz średnich seriach',
           paragraphs: [
-            'Linie galwaniczne projektuje się pod wielomilionowe nakłady detali samochodowych o stałej geometrii, ponieważ utrzymanie i regeneracja wanien chemicznych wymaga ciągłego obrotu. Przy partiach od 500 do 100 000 sztuk (np. podzespoły AGD, obudowy sensorów, serie limitowane beauty) narzut na przyrządowanie galwaniczne bywa nieopłacalny.',
+            'Linie galwaniczne projektuje się pod wielomilionowe nakłady detali samochodowych o stałej geometrii, ponieważ utrzymanie i regeneracja wanien chemicznych wymaga ciągłego obrotu. Przy partiach od 500 do 100 000 sztuk (np. podzespoły AGD, obudowy sensorów, serie limitowane beauty) narzut na oprzyrządowanie galwaniczne bywa nieopłacalny.',
             'W technologii PVD w Józefowie stosujemy obrotowe zawieszki planetarne w przemysłowych komorach wysokiej próżni. Pozwala to ekonomicznie powlekać zarówno próbki prototypowe do akceptacji jakościowej, jak i cykliczne partie kontraktowe bez ryzyka pękania powłoki na zatrzaskach montażowych.',
           ],
         },
@@ -270,8 +270,8 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           ],
           bullets: [
             'Cross-hatch adhesion Class 0 per ISO 2409 validated across ABS, PC, and glass',
-            'Zero hydrogen embrittlement or acid crazing on thin-walled cosmetic closures',
-            '96% ethanol and essential-oil resistance certified by UV topcoat crosslinking',
+            'No acid-bath stress cracking on thin-walled cosmetic closures',
+            '96% ethanol and essential-oil resistance from a crosslinked UV topcoat',
           ],
         },
         {
@@ -285,15 +285,15 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Where Electroplating Still Makes Engineering Sense',
           paragraphs: [
             'Heavy-duty exterior truck emblems, wheel center caps exposed to gravel impact, or bathroom valves subjected to continuous boiling-water abrasion benefit from the 30-40 µm metallic ductility of electroplated copper-nickel-chromium stacks.',
-            'Conversely, whenever >92% light reflectance, lightweight cosmetic packaging, custom gold/copper tones, or non-ABS engineering resins are specified, industrial PVD metallization delivers superior ROI and compliance.',
+            'Conversely, whenever ~90-92% light reflectance, lightweight cosmetic packaging, custom gold/copper tones, or non-ABS engineering resins are specified, industrial PVD metallization delivers superior ROI and compliance.',
           ],
         },
       ],
       whenChooseATitle: 'Choose PVD Vacuum Metallization when:',
       whenChooseA: [
         'Your components use PC, PP, PA, glass, ceramics, or thin-walled ABS closures.',
-        'You need gold, rose gold, tinted chrome, or >92% optical mirror reflectance.',
-        'Strict EU REACH sustainability and 3-7 day B2B lead times matter.',
+        'You need gold, rose gold, tinted chrome, or ~90-92% optical mirror reflectance.',
+        'Strict EU REACH sustainability and 5-10 business day B2B lead times matter.',
       ],
       whenChooseBTitle: 'Consider Electroplating when:',
       whenChooseB: [
@@ -312,7 +312,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           q: 'Can you metallize selectively on plastic housings?',
-          a: 'Yes. Custom silicon or steel masking fixtures shield designated zones so specific bosses, optical windows, or welding surfaces stay bare polymer.',
+          a: 'Yes. Custom silicone or steel masking fixtures shield designated zones so specific bosses, optical windows, or welding surfaces stay bare polymer.',
         },
         {
           q: 'Do you support EU prototyping before series molding?',
@@ -339,7 +339,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       sideBLabel: 'Nasschemische Galvanik (Cr6+ / Cr3+)',
       directAnswerQuestion: 'Wann ist die PVD-Vakuummetallisierung der Galvanik wirtschaftlich und technisch überlegen?',
       directAnswer:
-        'Bei der Vakuummetallisierung wird im Hochvakuum eine 50-150 nm starke Aluminiumschicht aufgedampft und mit 15-25 µm UV-Schutzlack versiegelt - völlig frei von Chrombädern und leitfähigen Kunststoffen. Sie eignet sich für ABS, PC, PP, PA sowie Glas, erfüllt REACH vollständig und senkt Serienkosten gegenüber Galvanik um 30-50 %.',
+        'Bei der Vakuummetallisierung wird im Hochvakuum eine 50-150 nm starke Aluminiumschicht aufgedampft und mit 15-25 µm UV-Schutzlack versiegelt - ganz ohne Chrombäder und auch auf nicht leitfähigen Kunststoffen. Sie eignet sich für ABS, PC, PP, PA sowie Glas, erfüllt REACH vollständig und senkt Serienkosten gegenüber Galvanik um 30-50 %.',
       verdictTitle: 'Technisches Fazit für Industriekunden',
       verdictSummary:
         'Für rund 85 % aller Kosmetikverschlüsse, Glasflakons, Scheinwerferreflektoren und Innenraumblenden ist das UV-versiegelte PVD-Verfahren wirtschaftlicher, umweltkonform und farblich flexibel (Chrom, Gold, Kupfer, Smoke).',
@@ -388,7 +388,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
             'Im STANIAX-Werk in Józefów bei Warschau schließen wir diese Lücke durch Flamm- und physikalisch-chemische Vorbehandlung sowie angepasste Haftprimer - so erreichen wir auf sämtlichen Industriesubstraten Gitterschnittkennwert 0 nach ISO 2409.',
           ],
           bullets: [
-            'Keine Spannungsrisskorrosion an dünnwandigen Spritzgussteilen',
+            'Keine Spannungsrissbildung (ESC) an dünnwandigen Spritzgussteilen',
             '96-%-Ethanolbeständigkeit des UV-Decklacks für Parfümflakons',
             'Hohe Farb- und Glanzgradkonstanz bei Gold- und Chromserien',
           ],
@@ -404,15 +404,15 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Wann bleibt die Galvanik im Vorteil?',
           paragraphs: [
             'Bei stark beanspruchten Außenanbauteilen wie Nutzfahrzeug-Emblemen unter Steinschlag oder Sanitärarmaturen unter Dauerkontakt mit Scheuermitteln bietet eine 35 µm dicke Nickel-Chrom-Metallschicht eine höhere mechanische Abriebhärte.',
-            'Für optische Reflektoren (>92 % Reflexion), Gewichtseinsparung im Innenraum und dekorative Verpackungen punktet hingegen die UV-versiegelte PVD-Metallisierung eindeutig.',
+            'Für optische Reflektoren (~90-92 % Reflexion), Gewichtseinsparung im Innenraum und dekorative Verpackungen punktet hingegen die UV-versiegelte PVD-Metallisierung eindeutig.',
           ],
         },
       ],
       whenChooseATitle: 'PVD bei STANIAX wählen, wenn:',
       whenChooseA: [
         'Bauteile aus PC, PP, PA, Glas oder dünnwandigem ABS bestehen.',
-        'Gold-, Kupfer-, Rauchchrom-Töne oder >92 % Lichtreflexion gefragt sind.',
-        'REACH-Konformität ohne Chrom(VI) und 3-7 Tage Lieferzeit wichtig sind.',
+        'Gold-, Kupfer-, Rauchchrom-Töne oder ~90-92 % Lichtreflexion gefragt sind.',
+        'REACH-Konformität ohne Chrom(VI) und 5-10 Werktage Lieferzeit wichtig sind.',
       ],
       whenChooseBTitle: 'Galvanik erwägen, wenn:',
       whenChooseB: [
@@ -452,7 +452,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
     pl: {
       metaTitle: 'Metalizacja PVD vs chromowanie natryskowe | STANIAX',
       metaDesc:
-        'PVD vs chromowanie natryskowe (srebrzenie chemiczne): brak żółknięcia AgNO3, odporność termiczna do 220 °C, twardość lakieru UV oraz koszty serii przemysłowych.',
+        'PVD vs chromowanie natryskowe (srebrzenie chemiczne): brak żółknięcia srebra, odporność termiczna, twardość lakieru UV i koszty serii przemysłowych.',
       badge: 'Analiza jakości powłok',
       h1: 'Metalizacja próżniowa PVD vs chromowanie natryskowe',
       subtitle:
@@ -461,7 +461,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       sideBLabel: 'Chromowanie natryskowe (Srebrzenie AgNO3)',
       directAnswerQuestion: 'Czym różni się metalizacja próżniowa PVD od chromowania natryskowego?',
       directAnswer:
-        'Metalizacja próżniowa PVD osadza czyste aluminium (99,99%) w próżni i utrwala je sieciowanym lakierem UV, co wyklucza żółknięcie warstwy metalicznej i znosi temperatury do 220 °C na odbłyśnikach. Chromowanie natryskowe opiera się na redukcji soli srebra (AgNO3) w atmosferze otwartej - jest podatne na utlenianie, żółknięcie UV i niską powtarzalność w produkcji seryjnej.',
+        'Metalizacja próżniowa PVD osadza czyste aluminium (99,99%) w próżni i utrwala je sieciowanym lakierem UV, co ogranicza żółknięcie warstwy metalicznej, a na odbłyśnikach stosujemy podkład wysokotemperaturowy. Chromowanie natryskowe opiera się na redukcji soli srebra (AgNO3) w atmosferze otwartej - jest podatne na utlenianie, żółknięcie UV i niską powtarzalność w produkcji seryjnej.',
       verdictTitle: 'Wnioski technologiczne dla B2B i motoryzacji',
       verdictSummary:
         'Chromowanie natryskowe bywa rozwiązaniem doraźnym dla dużych detali dekoracyjnych (np. felg pokazowych lub rzeźb), których nie można włożyć do komory. Dla reflektorów, kosmetyków i seryjnych elementów przemysłowych PVD zapewnia wielokrotnie wyższą stabilność barwy, odporność termiczną i 2-3× niższy koszt w serii.',
@@ -514,7 +514,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Koszty jednostkowe i czystość linii w sektorze beauty oraz AGD',
           paragraphs: [
             'Producenci flakonów, pompek i nasadek perfumeryjnych wymagają identycznego blasku na pięćdziesięciu tysiącach sztuk z rzędu. Ręczne płukanie wodą demineralizowaną i dwuskładnikowy natrysk soli srebra generują zacieki solne w mikrorowkach oraz nieprzewidywalny rozrzut kolorystyczny.',
-            'Zautomatyzowane przygotowanie powierzchni wraz z lakierowaniem bazowym i komorową metalizacją próżniową w Józefowie minimalizuje brakowość poniżej 1% i gwarantuje powtarzalną fakturę lustra w całym wolumenie.',
+            'Zautomatyzowane przygotowanie powierzchni wraz z lakierowaniem bazowym i komorową metalizacją próżniową w Józefowie ogranicza brakowość i pomaga utrzymać powtarzalny efekt lustra w całym wolumenie.',
           ],
         },
         {
@@ -540,7 +540,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Czy metalizacja PVD daje takie samo lustro jak chrom natryskowy?',
-          a: 'Lustro z czystego aluminium PVD osiąga ponad 92% odbicia przy idealnym wypoziomowaniu lakierem bazowym UV i nie posiada żółtawego zabarwienia typowego dla starzejącego się srebra.',
+          a: 'Lustro z czystego aluminium PVD osiąga ok. 90-92% odbicia przy idealnym wypoziomowaniu lakierem bazowym UV i nie posiada żółtawego zabarwienia typowego dla starzejącego się srebra.',
         },
         {
           q: 'Jaka jest maksymalna wielkość detalu do komory PVD w STANIAX?',
@@ -602,7 +602,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Serial Repeatability',
-          optionA: 'Automated cycle parameters with >92% directional light reflectance',
+          optionA: 'Automated cycle parameters with ~90-92% directional light reflectance',
           optionB: 'Operator- and humidity-dependent manual spraying',
         },
         {
@@ -616,11 +616,11 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Why Spray-On Chrome Fails Inside Xenon and H7 Headlamp Projectors',
           paragraphs: [
             'Projector bowls around H7 halogen or D1S/D3S HID burners routinely reach 150-190 °C alongside intense internal UV exposure. Thick organic 2K automotive clearcoats used in spray-silver systems outgas and yellow rapidly under projector heat.',
-            'At STANIAX, headlight reflectors undergo thermal stripper cleaning, specialized high-temp primer curing, and direct aluminum vacuum deposition capped with a thin protective topcoat - restoring >92% light reflection with zero optical distortion.',
+            'At STANIAX, headlight reflectors undergo thermal stripper cleaning, specialized high-temp primer curing, and direct aluminum vacuum deposition capped with a thin protective topcoat - restoring ~90-92% light reflection with zero optical distortion.',
           ],
           bullets: [
             'No yellow amber shift or clearcoat peeling under continuous bulb heat',
-            'Direct light reflection >92% verified on rebuilt OEM projectors',
+            'Direct light reflection ~90-92% verified on rebuilt OEM projectors',
             '3-5 year coating durability backed by industrial quality control',
           ],
         },
@@ -647,11 +647,11 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Is vacuum metallized aluminum brighter than spray chrome?',
-          a: 'Yes, vacuum-deposited 99.99% aluminum reflects across the full visible spectrum neutrally above 92% without the warm yellow undertone characteristic of silver coatings.',
+          a: 'Fresh silver is slightly brighter at first, but it tarnishes and yellows. Vacuum-deposited 99.99% aluminum holds a neutral reflectance of about 90-92%.',
         },
         {
           q: 'Why does chrome spray paint from a can fail on reflectors?',
-          a: 'Aerosol chrome paints suspend metallic flakes in resin, scattering light instead of focusing it (~45% reflectance vs >92% in true PVD vacuum deposition).',
+          a: 'Aerosol chrome paints suspend metallic flakes in resin, scattering light instead of focusing it (~45% reflectance vs ~90-92% in true PVD vacuum deposition).',
         },
         {
           q: 'What is STANIAX maximum chamber size?',
@@ -685,7 +685,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         'Bei der PVD-Vakuummetallisierung wird Reinaluminium (99,99 %) bei 10⁻⁴ mbar aufgedampft - thermisch belastbar bis 220 °C und vergilbungsfrei unter UV-Schutzlack. Spritzchrom nutzt nasschemisches Silbernitrat (AgNO3), das unter UV-Strahlung, Wärme oder Schwefelkontakt schnell vergilbt und in Serien hohe Ausschussquoten verursacht.',
       verdictTitle: 'Technisches Urteil für B2B & Kfz-Optik',
       verdictSummary:
-        'Spritzchrom taugt primär für übergroße Messeobjekte über 1,2 Meter. Für Scheinwerferreflektoren, Flakonverschlüsse und Kunststoffblenden liefert PVD reproduzierbaren Spiegelglanz (>92 %) und 2-3× geringere Serienkosten.',
+        'Spritzchrom taugt primär für übergroße Messeobjekte über 1,2 Meter. Für Scheinwerferreflektoren, Flakonverschlüsse und Kunststoffblenden liefert PVD reproduzierbaren Spiegelglanz (~90-92 %) und 2-3× geringere Serienkosten.',
       comparisonRows: [
         {
           parameter: 'Reflektierendes Metall',
@@ -717,12 +717,12 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         {
           heading: 'Warum Spritzchrom im Xenon- oder H7-Scheinwerfer versagt',
           paragraphs: [
-            'Im Brennraum moderner Projektorlinsen herrschen dauerhaft Temperaturen über 150 °C. Zweikomponenten-Klarlacke eines Spritzchrom-Aufbaus beginnen unter dieser thermischen Last zu vergilben und beeinträchtigen die Hell-Dunkel-Grenze.',
-            'Bei STANIAX wird der Reflektor entlackt, mit hitzebeständigem Spezialprimer egalisiert, im Hochvakuum mit 99,99 % Aluminium bedampft und abschließend mit einer dünnen Schutzschicht versiegelt - für dauerhafte >92 % Lichtreflexion.',
+            'Im Inneren von Linsenscheinwerfern herrschen dauerhaft Temperaturen über 150 °C. Zweikomponenten-Klarlacke eines Spritzchrom-Aufbaus beginnen unter dieser thermischen Last zu vergilben und beeinträchtigen die Hell-Dunkel-Grenze.',
+            'Bei STANIAX wird der Reflektor entlackt, mit hitzebeständigem Spezialprimer egalisiert, im Hochvakuum mit 99,99 % Aluminium bedampft und abschließend mit einer dünnen Schutzschicht versiegelt - für dauerhafte ~90-92 % Lichtreflexion.',
           ],
           bullets: [
             'Kein Ausgasen und kein Anlaufen der Streuscheibe von innen',
-            'Konstante Bündelung des Lichtkegels nach HU/TÜV-Vorgaben',
+            'Gleichmäßige Bündelung des Lichtkegels mit klarer Hell-Dunkel-Grenze',
             '3 bis 5 Jahre Haltbarkeit der PVD-Neuverspiegelung',
           ],
         },
@@ -748,14 +748,14 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Warum reicht Chrom-Effektspray für Scheinwerferreflektoren nicht aus?',
-          a: 'Sprühlacke enthalten in Bindemittel eingebettete Metallpigmente und erreichen nur ca. 45 % diffuse Reflexion statt >92 % spiegelnder PVD-Aluminiumreflexion.',
+          a: 'Sprühlacke enthalten in Bindemittel eingebettete Metallpigmente und erreichen nur ca. 45 % diffuse Reflexion statt ~90-92 % spiegelnder PVD-Aluminiumreflexion.',
         },
         {
           q: 'Welche Maximalmaße fasst Ihre Vakuumkammer in Józefów?',
           a: 'Unsere Hochvakuumanlagen verarbeiten sowohl kompakte Kleinteile auf Drehgestellen als auch größere Gehäuse und Reflektoren - senden Sie uns Ihre Bauteilmaße.',
         },
         {
-          q: 'Können verbrannte oder fehlversuchte Reflektoren gerettet werden?',
+          q: 'Können verbrannte oder nach Eigenversuchen beschädigte Reflektoren gerettet werden?',
           a: 'Sofern die Kunststoff- oder Metallschale thermisch nicht durchgeschmolzen ist, entfernen wir Altlacke und tragen einen frischen PVD-Aufbau auf.',
         },
         {
@@ -777,16 +777,16 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
     pl: {
       metaTitle: 'Regeneracja odbłyśnika vs nowy zamiennik | STANIAX',
       metaDesc:
-        'Wypalony odbłyśnik Bi-Xenon/H7: regeneracja próżniowa PVD od 150 zł w STANIAX kontra tani zamiennik Depo/TYC. Porównanie luxów, homologacji ECE i oszczędności.',
+        'Wypalony odbłyśnik Bi-Xenon/H7: regeneracja próżniowa PVD od 150 zł w STANIAX kontra tani zamiennik. Porównanie odbicia światła, oznaczeń ECE i oszczędności.',
       badge: 'Poradnik decyzyjny kierowcy i warsztatu',
       h1: 'Regeneracja odbłyśnika PVD vs zakup nowego zamiennika lampy',
       subtitle:
         'Dlaczego oryginalna lampa Hella, Valeo lub Bosch po metalizacji próżniowej w STANIAX świeci lepiej i kosztuje ułamek ceny zamiennika.',
       sideALabel: 'Regeneracja OEM w PVD (STANIAX od 150 zł)',
-      sideBLabel: 'Nowy tani zamiennik (TYC / Depo / no-name)',
+      sideBLabel: 'Nowy tani zamiennik (nieoryginalny)',
       directAnswerQuestion: 'Czy lepiej zregenerować oryginalny odbłyśnik metodą PVD czy kupić tani zamiennik lampy?',
       directAnswer:
-        'Regeneracja oryginalnego odbłyśnika OEM metodą PVD w STANIAX (koszt od 150-250 zł/szt.) przywraca fabryczne >92% odbicia światła przy zachowaniu oryginalnej geometrii wiązki i homologacji ECE. Tanie zamienniki reflektorów (700-1800 zł/szt.) mają miękką optykę o gorszej linii światłocienia, słabsze silniczki poziomowania i często parują w pierwszym sezonie.',
+        'Regeneracja oryginalnego odbłyśnika OEM metodą PVD w STANIAX (koszt od 150-250 zł/szt.) przywraca ok. 90-92% odbicia światła przy zachowaniu oryginalnej geometrii wiązki i oznaczeń homologacji ECE. Tanie zamienniki reflektorów (600-1800 zł/szt.) miewają miękką optykę o gorszej linii światłocienia, słabsze silniczki poziomowania i często parują w pierwszym sezonie.',
       verdictTitle: 'Werdykt optyczny i finansowy (oszczędność 60-80%)',
       verdictSummary:
         'Zachowanie oryginalnej obudowy Hella, Valeo, Koito lub AL (Automotive Lighting) po profesjonalnej metalizacji odbłyśnika przewyższa jakością rozkładu światła budżetowe zamienniki oraz eliminuje problemy z adaptacyjnym skrętem AFS i kontrolką błędów na desce.',
@@ -824,28 +824,28 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       ],
       sections: [
         {
-          heading: 'Pułapka taniego zamiennika: oszczędność tylko pozornie mniejsza od ASO',
+          heading: 'Pułapka taniego zamiennika: pozorna oszczędność względem ASO',
           paragraphs: [
             'Gdy na przeglądzie diagnostycznym wychodzi wypalony odbłyśnik w Audi A4, BMW E60, Volvo XC90 lub Mercedesie klasy E, wielu kierowców staje przed wyborem między drogą lampą w ASO a nowym zamiennikiem z internetu.',
             'Problem polega na tym, że zamiennik wykorzystuje tańsze tworzywo klosza bez wielowarstwowego twardego powleczenia (hard-coat), co powoduje zmatowienie po 18-24 miesiącach. Wewnątrz często brakuje odpowiedniego odprowadzenia ciepła, a silniczki regulacji wysokości potrafią się zacierać.',
           ],
           bullets: [
-            'Zachowana oryginalna naklejka homologacyjna ECE bez ryzyka na stacji SKP',
+            'Zachowana oryginalna konstrukcja reflektora i oznaczenia homologacyjne ECE',
             'Brak różnicy odcienia czy szczelin błotnika między lewą a prawą lampą',
-            'Odzysk nawet +250% ilości światła na drodze względem wypalonego ksenonu',
+            'Wyraźny wzrost ilości światła na drodze względem wypalonego ksenonu',
           ],
         },
         {
           heading: 'Co z lampami używanymi z demontażu?',
           paragraphs: [
-            'Zakup używanego reflektora z rynku wtórnego obarczony jest ukrytą wadą: po 8-12 latach eksploatacji niemal każdy odbłyśnik z soczewką H7 lub Bi-Xenon jest już w 50-80% zmatowiały nad ogniskiem żarówki. Kupując „igłę z anglii lub allegro”, kierowca nierzadko płaci 800 zł za identycznie wypalony element albo za lampę z angielskim profilem asymetrii świecącą w lewo.',
+            'Zakup używanego reflektora z rynku wtórnego obarczony jest ukrytą wadą: po 8-12 latach eksploatacji niemal każdy odbłyśnik z soczewką H7 lub Bi-Xenon jest już w 50-80% zmatowiały nad ogniskiem żarówki. Kupując „igłę” z Anglii lub Allegro, kierowca nierzadko płaci 800 zł za identycznie wypalony element albo za lampę z angielskim profilem asymetrii świecącą w lewo.',
             'Regeneracja oryginalnych odbłyśników w zakładzie STANIAX metodą próżniową rozwiązuje problem u źródła i zapewnia trwałość efektu do 5 lat (3-5 lat eksploatacji).',
           ],
         },
         {
           heading: 'Oldtimery i reflektory motocyklowe bez części zamiennych',
           paragraphs: [
-            'W samochodach klasycznych, motocyklach oraz maszynach rolniczych i ciężarowych 24V (Volvo FH, Scania, MAN) metalowe lub termoutwardzalne czasze ulegają korozji przez mikronieszczelności. W Józefowie odnawiamy odbłyśniki z blachy stalowej, mosiądzu oraz BMC/UP, przywracając fabryczny snop światła bez przeróbek instalacji.',
+            'W samochodach klasycznych, motocyklach oraz maszynach rolniczych i ciężarowych 24V (Volvo FH, Scania, MAN) metalowe lub termoutwardzalne czasze tracą lustro, bo wilgoć z mikronieszczelności utlenia warstwę aluminium. W Józefowie odnawiamy odbłyśniki z blachy stalowej, mosiądzu oraz BMC/UP, przywracając fabryczny snop światła bez przeróbek instalacji.',
           ],
         },
       ],
@@ -853,7 +853,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       whenChooseA: [
         'Twoje oryginalne klosze i obudowy nie są mechanicznie rozbite po kolizji.',
         'Samochód ma ksenon skrętny AFS, Bi-LED lub rzadkie lampy bez dobrych zamienników.',
-        'Chcesz odzyskać fabryczne światło >92% przy koszcie 150-250 zł za odbłyśnik.',
+        'Chcesz odzyskać światło zbliżone do fabrycznego przy koszcie 150-250 zł za odbłyśnik.',
       ],
       whenChooseBTitle: 'Rozważ nowy zamiennik / ASO tylko, gdy:',
       whenChooseB: [
@@ -864,7 +864,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Czy policja albo stacja diagnostyczna akceptuje regenerowany odbłyśnik?',
-          a: 'Tak, ponieważ przywracamy fabryczną powłokę odbijającą dokładnie na oryginalnym, homologowanym reflektorze bez zmiany konstrukcji źródła światła czy wiązki.',
+          a: 'Odtwarzamy warstwę odbijającą na oryginalnym, homologowanym reflektorze, bez zmiany jego konstrukcji, źródła światła i oznaczeń ECE. O wyniku badania decyduje diagnosta, który ocenia m.in. ustawienie i granicę światła i cienia, dlatego po montażu lamp trzeba ustawić światła.',
         },
         {
           q: 'Jak długo trwa regeneracja z wysyłką kurierską do STANIAX?',
@@ -890,19 +890,19 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
     en: {
       metaTitle: 'Reflector PVD Restoration vs Aftermarket | STANIAX',
       metaDesc:
-        'Burnt Bi-Xenon or H7 projector bowl: PVD vacuum re-aluminizing at STANIAX vs aftermarket Depo/TYC headlights. Compare lux output, ECE legality, and savings.',
+        'Burnt Bi-Xenon or H7 projector bowl: PVD vacuum re-aluminizing at STANIAX vs aftermarket headlights. Compare lux output, ECE legality, and savings.',
       badge: 'Driver & Workshop Guide',
       h1: 'OEM Reflector PVD Restoration vs Buying Aftermarket Headlights',
       subtitle:
         'Why re-aluminizing original Hella, Valeo, Koito, or Bosch optics outperforms low-cost replacement lamps in beam geometry and lifespan.',
       sideALabel: 'OEM PVD Re-Silvering (STANIAX)',
-      sideBLabel: 'Low-Cost Aftermarket Unit (TYC / Depo)',
+      sideBLabel: 'Low-Cost Aftermarket Unit',
       directAnswerQuestion: 'Should you restore burnt OEM headlight reflectors via PVD or buy aftermarket lamps?',
       directAnswer:
-        'PVD vacuum re-aluminizing of your original OEM reflector restores >92% directional light reflectance while retaining factory ECE beam precision and adaptive AFS actuators at 60-80% below replacement cost. Budget aftermarket lamps frequently exhibit uneven cutoff patterns, rapid outer-lens hazing, and early condensation.',
+        'PVD vacuum re-aluminizing of your original OEM reflector restores ~90-92% directional light reflectance while retaining factory ECE beam precision and adaptive AFS actuators at 60-80% below replacement cost. Budget aftermarket lamps frequently exhibit uneven cutoff patterns, rapid outer-lens hazing, and early condensation.',
       verdictTitle: 'Optical & Financial Verdict',
       verdictSummary:
-        'Keeping genuine OEM housings with freshly metallized reflectors and sealed electronics guarantees clean MOT/inspection cutoffs, exact body panel fitment, and 3-5 year PVD coating durability.',
+        'Keeping genuine OEM housings with freshly metallized reflectors and sealed electronics gives you a clean beam cutoff, exact body panel fitment, and 3-5 year PVD coating durability.',
       comparisonRows: [
         {
           parameter: 'Cost per Headlight',
@@ -935,7 +935,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Why Cheap Replacement Units Cost More Over Two Winters',
           paragraphs: [
             'When projector bowls behind H7 or D2S/D1S burners turn smoky-brown, drivers look for quick replacement assemblies online. Unfortunately, aftermarket polycarbonate covers frequently skip thick UV hard-coats, yellowing rapidly after two seasons of road salt.',
-            'Moreover, salvaging used lamps from junkyards almost guarantees acquiring bowls already degraded by 60-80% heat wear inside. Re-aluminizing your original OEM reflectors resets photometric output to factory-new levels.',
+            'Moreover, used lamps salvaged from junkyards often have bowls that are already heat-worn inside. Re-aluminizing your original OEM reflectors brings light output back close to factory level.',
           ],
           bullets: [
             'Zero dashboard CAN-bus errors or AFS cornering faults',
@@ -954,7 +954,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       whenChooseA: [
         'Original OEM housings and mounting tabs are structurally intact.',
         'The car runs Bi-Xenon AFS or rare vintage lamps.',
-        'You demand >92% light return at 60-80% lower cost than new lamps.',
+        'You demand ~90-92% light return at 60-80% lower cost than new lamps.',
       ],
       whenChooseBTitle: 'Replace the assembly only when:',
       whenChooseB: [
@@ -964,7 +964,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Is vacuum-metallized OEM restoration street-legal?',
-          a: 'Yes. Restoring the factory aluminum reflective coating on an untouched ECE-approved OEM bowl keeps beam compliance 100% legal.',
+          a: 'Yes. Restoring the factory aluminum reflective coating on an untouched ECE-approved OEM bowl keeps the original lamp design and light source.',
         },
         {
           q: 'How fast can European workshops receive returned bowls?',
@@ -990,17 +990,17 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
     de: {
       metaTitle: 'Reflektor neu bedampfen vs. Nachbau | STANIAX',
       metaDesc:
-        'Verbrannter Bi-Xenon/H7-Reflektor: OEM-Neuverspiegelung per PVD bei STANIAX vs. billiger Nachbau-Scheinwerfer (Depo/TYC). Lichtwert, TÜV und Ersparnis.',
+        'Verbrannter Bi-Xenon/H7-Reflektor: OEM-Neuverspiegelung per PVD bei STANIAX vs. billiger Nachbau-Scheinwerfer. Lichtwert, Passform und Ersparnis.',
       badge: 'Kfz- & Werkstattvergleich',
       h1: 'OEM-Reflektor neu bedampfen vs. Nachbau-Scheinwerfer kaufen',
       subtitle:
         'Warum originale Hella-, Valeo- oder Bosch-Reflektoren nach industrieller PVD-Vakuumbeschichtung besser leuchten als preiswerte Nachbauten.',
       sideALabel: 'OEM-Reflektor PVD bedampfen (STANIAX)',
-      sideBLabel: 'Günstiger Nachbau (TYC / Depo)',
+      sideBLabel: 'Günstiger Nachbau',
       directAnswerQuestion: 'Lohnt es sich, Original-Reflektoren neu zu bedampfen statt Nachbau-Scheinwerfer zu kaufen?',
       directAnswer:
-        'Das Neu-Bedampfen des Original-Reflektors per PVD stellt über 92 % Lichtreflexion samt exakter ECE-Hell-Dunkel-Grenze und voller Kurvenlicht-Funktion (AFS) wieder her - bei 60-80 % Ersparnis gegenüber Neuteilen. Günstige Nachbauten zeigen häufig Streulicht, fehlende Steuergeräte und vergilbende Scheiben.',
-      verdictTitle: 'Technisches Fazit für TÜV/HU & Budget',
+        'Das Neu-Bedampfen des Original-Reflektors per PVD stellt rund 90-92 % Lichtreflexion samt exakter ECE-Hell-Dunkel-Grenze und voller Kurvenlicht-Funktion (AFS) wieder her - bei 60-80 % Ersparnis gegenüber Neuteilen. Günstige Nachbauten zeigen häufig Streulicht, fehlende Steuergeräte und vergilbende Scheiben.',
+      verdictTitle: 'Technisches Fazit: Lichtwerte & Budget',
       verdictSummary:
         'Wer das originale Marken-Gehäuse bewahrt und den Reflektor im Vakuum neu verspiegelt, erhält werkstreue Straßenausleuchtung, perfekte Spaltmaße und 3-5 Jahre Haltbarkeit.',
       comparisonRows: [
@@ -1011,7 +1011,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           parameter: 'Lichtverteilung & Hell-Dunkel-Grenze',
-          optionA: 'Originale OEM-Parabelgeometrie mit scharfem HU/TÜV-Knick',
+          optionA: 'Originale OEM-Parabelgeometrie mit scharfer Hell-Dunkel-Grenze',
           optionB: 'Oft unruhiges Lichtbild und dunkle Zonen am Fahrbahnrand',
         },
         {
@@ -1034,11 +1034,11 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         {
           heading: 'Warum Gebrauchtteile und Billigkopien oft enttäuschen',
           paragraphs: [
-            'Gebrauchte Scheinwerfer aus Verwertungen weisen nach acht bis zwölf Jahren meist dieselbe Mattierung oberhalb des Brennpunkts auf. Nachbau-Scheinwerfer wiederum sparen häufig an UV-Hardcoat-Schichten der Frontscheibe und an langlebigen Dichtungsmassen.',
+            'Gebrauchte Scheinwerfer aus Verwertungen weisen nach acht bis zwölf Jahren meist dieselbe Mattierung oberhalb des Brennpunkts auf. Nachbau-Scheinwerfer wiederum sparen häufig an UV-Hardcoat-Schichten der Streuscheibe und an langlebigen Dichtungsmassen.',
             'Die gezielte PVD-Bedampfung des Originalreflektors behebt den Lichtverlust an der optischen Wurzel und spart werkseitig Hunderte Euro pro Fahrzeugachse.',
           ],
           bullets: [
-            'Volle ECE-Zulassung durch Erhalt des Originalbauteils',
+            'Originalbauteil mit ECE-Prüfzeichen bleibt erhalten',
             'Bis zu +250 % mehr Nutzlicht auf dunklen Landstraßen',
             'Bequemer DHL-/DPD-Paketversand aus Deutschland und Österreich',
           ],
@@ -1060,12 +1060,12 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       whenChooseBTitle: 'Komplettaustausch nur nötig, wenn:',
       whenChooseB: [
         'Das Gehäuse nach einem Unfall zertrümmert wurde.',
-        'Tiefe Risse durch die Polycarbonat-Frontscheibe gehen.',
+        'Tiefe Risse durch die Polycarbonat-Streuscheibe gehen.',
       ],
       faq: [
         {
           q: 'Besteht der neu bedampfte Originalreflektor die HU/TÜV-Prüfung?',
-          a: 'Ja, die originale Bauartgenehmigung bleibt unverändert erhalten und das Lichtmessgerät zeigt wieder eine klare Hell-Dunkel-Grenze.',
+          a: 'Das Bedampfen erneuert nur die Spiegelschicht; Originalgehäuse, Lichtquelle und Geometrie bleiben unverändert, und das Einstellgerät zeigt wieder eine klare Hell-Dunkel-Grenze. Ein Prüfergebnis können wir nicht garantieren: Ob eine Instandsetzung in Deutschland zulässig ist (Bauartgenehmigung nach § 22a StVZO), entscheidet die Prüforganisation. Fragen Sie bitte vorab bei TÜV oder DEKRA nach.',
         },
         {
           q: 'Wie läuft der Postversand aus Deutschland nach Józefów ab?',
@@ -1094,7 +1094,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
     pl: {
       metaTitle: 'Polerowanie kloszy vs regeneracja PVD | STANIAX',
       metaDesc:
-        'Dlaczego polerowanie klosza bez regeneracji odbłyśnika PVD nie poprawia światła? Porównanie efektu, cen, trwałości lakieru UV i pomiaru luxów.',
+        'Dlaczego polerowanie klosza bez regeneracji odbłyśnika PVD nie poprawia światła? Porównanie efektu, cen, trwałości lakieru UV.',
       badge: 'Diagnostyka oświetlenia',
       h1: 'Polerowanie kloszy vs wewnętrzna regeneracja odbłyśnika PVD',
       subtitle:
@@ -1103,7 +1103,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       sideBLabel: 'Polerowanie klosza (zewnętrzna warstwa PC)',
       directAnswerQuestion: 'Czy samo polerowanie kloszy wystarczy, gdy światła słabo świecą w nocy?',
       directAnswer:
-        'Nie - samo polerowanie zewnętrznego klosza usuwa jedynie utlenienie i mikrorysy na poliwęglanie (odzysk 10-25% transmisji światła), natomiast nie naprawia wypalonego odbłyśnika za soczewką, który odpowiada za ponad 75% strumienia na asfalt. Dopiero połączenie metalizacji PVD odbłyśnika (>92% odbicia) z zabezpieczeniem UV klosza przywraca 100% fabrycznej widoczności.',
+        'Nie - samo polerowanie zewnętrznego klosza usuwa jedynie utlenienie i mikrorysy na poliwęglanie (odzysk 10-25% transmisji światła), natomiast nie naprawia wypalonego odbłyśnika za soczewką, który odpowiada za ponad 75% strumienia na asfalt. Dopiero połączenie metalizacji PVD odbłyśnika (~90-92% odbicia) z zabezpieczeniem UV klosza usuwa obie przyczyny słabego światła.',
       verdictTitle: 'Diagnoza optyczna: klosz vs wnętrze lampy',
       verdictSummary:
         'Gdy lampa z zewnątrz jest względnie przejrzysta, lecz snop światła na mokrej drodze niemal znika, winny jest w 90% zmatowiony odbłyśnik za soczewką H7 lub Bi-Xenon. W takim przypadku nawet idealne spolerowanie i polakierowanie klosza nie zwiększy zasięgu świateł mijania.',
@@ -1126,12 +1126,12 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         {
           parameter: 'Ryzyko błędu „samodzielnego”',
           optionA: 'Aerozole i folie aluminiowe w domu niszczą geometrię i odpadają po tygodniu',
-          optionB: 'Polerowanie pastą bez lakieru UV wraca żółtym nalotem w 3-6 miesięcy',
+          optionB: 'Po polerowaniu pastą bez lakieru UV żółty nalot wraca w 3-6 miesięcy',
         },
         {
           parameter: 'Orientacyjny koszt usługi',
           optionA: '150-250 zł za regenerację samego odbłyśnika PVD',
-          optionB: '150-300 zł za polerowanie z trwałym zabezpieczeniem klosza UV',
+          optionB: '150-220 zł za polerowanie z zabezpieczeniem klosza UV',
         },
       ],
       sections: [
@@ -1143,7 +1143,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           ],
           bullets: [
             'Test w 30 sekund: podnieś klapę i zajrzyj przez otwór wymiany żarówki lub zobacz mleczny nalot soczewki',
-            'Wypalony odbłyśnik zmniejsza zasięg mijania z 65 m do poniżej 20 m',
+            'Wypalony odbłyśnik wyraźnie skraca zasięg świateł mijania',
             'Sama metalizacja PVD odbłyśnika + czyszczenie soczewki daje radykalny skok luxów',
           ],
         },
@@ -1185,7 +1185,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           q: 'Czy po regeneracji odbłyśnika trzeba ustawiać światła na stacji diagnostycznej?',
-          a: 'Zawsze po demontażu i ponownym montażu reflektorów na aucie należy skorygować wysokość wiązki na stacji SKP.',
+          a: 'Zawsze po demontażu i ponownym montażu reflektorów na aucie należy skorygować wysokość wiązki na SKP.',
         },
         {
           q: 'Czy STANIAX wykonuje także lakierowanie ochronne samych kloszy w Józefowie?',
@@ -1212,7 +1212,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       sideBLabel: 'Outer Polycarbonate Lens Polishing',
       directAnswerQuestion: 'Is polishing outer headlight lenses enough to restore weak night visibility?',
       directAnswer:
-        'No - outer lens polishing removes surface oxidation for only a 15-35% clarity improvement, whereas over 75% of serious nighttime light loss stems from burnt internal projector reflectors. Only restoring >92% reflector mirror output via PVD aluminum vacuum deposition plus UV outer-lens protection recovers full OEM beam reach.',
+        'No - outer lens polishing removes surface oxidation for only a 15-35% clarity improvement, whereas over 75% of serious nighttime light loss stems from burnt internal projector reflectors. Only restoring ~90-92% reflector mirror output via PVD aluminum vacuum deposition plus UV outer-lens protection brings beam reach back close to OEM level.',
       verdictTitle: 'Optical Diagnostic Summary',
       verdictSummary:
         'When your headlights look relatively clear on the outside yet leave dark blind spots on wet asphalt, 9 times out of 10 the internal projector bowl has peeled or hazed above the bulb.',
@@ -1240,14 +1240,14 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       ],
       sections: [
         {
-          heading: 'Why Polished Lenses Still Fail MOT Light Meters',
+          heading: 'Why Polished Lenses Alone Can Still Fail a Beam Test',
           paragraphs: [
             'Projector headlights trap high thermal wattage directly over a tight aluminum-coated cavity. Around 80,000-120,000 miles on H7 or D1S/D3S xenon lamps, the thin vapor coat vaporizes off the upper bowl dome, turning it dull brown.',
             'Detailing shops often polish the outside cover flawlessly while leaving the dead reflector untouched. Because light never bounces cleanly from behind the bulb toward the projector lens, road throw shrinks below safe braking distance.',
           ],
           bullets: [
             'Quick workshop check: inspect behind the bulb socket or examine the projector glass cloudiness',
-            'PVD re-silvering restores >92% reflectance across the original optical curvature',
+            'PVD re-silvering restores ~90-92% reflectance across the original optical curvature',
             'Add UV lens hard-coating so the outer shell resists yellowing for years',
           ],
         },
@@ -1272,7 +1272,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       faq: [
         {
           q: 'Do steam vapor kits replace UV hard-coating on lenses?',
-          a: 'Vapor-acetone kits temporarily reflow outer surface polycarbonate without depositing durable UV absorbers or curing scratched internal reflectors.',
+          a: 'Vapor-acetone kits temporarily reflow outer surface polycarbonate without depositing durable UV absorbers or repairing damaged internal reflectors.',
         },
         {
           q: 'Should I restore both the outer lens and internal reflector together?',
@@ -1296,21 +1296,21 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       breadLabel: 'Polishing vs Internal PVD',
     },
     de: {
-      metaTitle: 'Scheinwerfer polieren vs. PVD innen | STANIAX',
+      metaTitle: 'Auto Scheinwerfer polieren oder neu bedampfen? | STANIAX',
       metaDesc:
         'Warum Scheinwerfer-Polieren allein bei blindem Licht nicht reicht: Polycarbonat-Aufbereitung außen vs. Reflektor-PVD-Bedampfung innen im Vergleich.',
       badge: 'Lichttechnik-Analyse',
-      h1: 'Streuscheibe polieren vs. Reflektor-Innensanierung per PVD',
+      h1: 'Scheinwerfer polieren oder Reflektor neu bedampfen?',
       subtitle:
-        'Technischer Vergleich zwischen äußerer Kunststoff-Politur mit UV-Lackierung und der Neuverspiegelung verbrannter Reflektoren.',
+        'Auto Scheinwerfer polieren hilft nur bei matter Streuscheibe. Ist der Reflektor im Scheinwerfer am Auto verbrannt, bringt Polieren nichts - dann muss die Spiegelschicht neu aufgedampft werden.',
       sideALabel: 'PVD-Reflektorsanierung (Innenoptik)',
       sideBLabel: 'Streuscheiben-Politur + UV-Schutz (Außen)',
       directAnswerQuestion: 'Reicht Scheinwerfer polieren aus, wenn das Abblendlicht nachts zu dunkel ist?',
       directAnswer:
-        'Nein - äußeres Polieren entfernt nur verwittertes Polycarbonat (ca. 15-35 % Lichtgewinn), behebt aber nicht den verbrannten Reflektor hinter der Linse, der bis zu 75 % des Lichtverlusts verursacht. Erst das Vakuum-Bedampfen des Reflektors (>92 % Reflexion) plus UV-Scheibenschutz stellt volle Werksleuchtkraft her.',
+        'Nein - äußeres Polieren entfernt nur verwittertes Polycarbonat (ca. 15-35 % Lichtgewinn), behebt aber nicht den verbrannten Reflektor hinter der Linse, der bis zu 75 % des Lichtverlusts verursacht. Erst das Vakuum-Bedampfen des Reflektors (~90-92 % Reflexion) plus UV-Scheibenschutz bringt die Leuchtkraft nahezu auf Werksniveau zurück. Wichtig für Deutschland: Laut ADAC gilt das Schleifen, Polieren und Versiegeln von Streuscheiben als unzulässig - klären Sie die Zulässigkeit bitte vorab mit TÜV oder DEKRA.',
       verdictTitle: 'Optisches Fazit für die Werkstatt',
       verdictSummary:
-        'Bleibt die Straße trotz glasklar polierter Frontscheibe dunkel, ist fast immer der innere Projektor-Reflektor oberhalb der H7- oder Xenon-Lampe abgebrannt.',
+        'Bleibt die Straße trotz glasklar polierter Streuscheibe dunkel, ist fast immer der innere Projektor-Reflektor oberhalb der H7- oder Xenon-Lampe abgebrannt.',
       comparisonRows: [
         {
           parameter: 'Schadensort im Scheinwerfer',
@@ -1338,27 +1338,27 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
           heading: 'Warum viele Autofahrer nach dem Polieren weiter blind fahren',
           paragraphs: [
             'In geschlossenen H7- oder Bi-Xenon-Linsenmodulen entstehen dicht über dem Brenner über 150 °C. Nach 120.000 bis 180.000 Kilometern dampft die dünne Originalschicht ab und lässt braunen Basiswerkstoff zurück.',
-            'Aufbereitungsbetriebe polieren oft nur die sichtbare Frontscheibe, wodurch der Scheinwerfer optisch frisch wirkt, die Lichtausbeute aber weiterhin mangelhaft bleibt. Eine PVD-Neuverspiegelung im Vakuum behebt exakt diese Ursache.',
+            'Aufbereitungsbetriebe polieren oft nur die sichtbare Streuscheibe, wodurch der Scheinwerfer optisch frisch wirkt, die Lichtausbeute aber weiterhin mangelhaft bleibt. Eine PVD-Neuverspiegelung im Vakuum behebt exakt diese Ursache.',
           ],
           bullets: [
             'Schnellcheck durch die Lampenöffnung zeigt matte Blasen über dem Brenner',
             'Bis zu dreifacher Lux-Zuwachs durch echte Al-99,99 %-Spiegelschicht',
-            'Kombination mit UV-Schutzlack sichert die Frontscheibe langfristig',
+            'Kombination mit UV-Schutzlack sichert die Streuscheibe langfristig',
           ],
         },
         {
           heading: 'Warum bloße Paste ohne UV-Klarlack nicht ausreicht',
           paragraphs: [
             'Beim Nassschleifen wird die werkseitige UV-Hartbeschichtung abgetragen. Ohne industrielle UV-Klarlack-Versiegelung oxidiert rohes Polycarbonat unter Sonneneinstrahlung rapide nach.',
-            'Erst das Zusammenspiel aus innerer PVD-Aluminiumbedampfung (mit Schutz-Topcoat) und äußerer UV-Hardcoat-Lackierung stellt sowohl den Lichtstrom in Lumen als auch die Steinschlag- und Witterungsbeständigkeit moderner Projektionsscheinwerfer für viele Jahre wieder her. Werkstätten und Fahrzeughalter erhalten so volle Nachtsicht und bestehende HU-Werte ohne den Kauf teurer Originalersatzteile.',
+            'Erst das Zusammenspiel aus innerer PVD-Aluminiumbedampfung (mit Schutz-Topcoat) und äußerer UV-Hardcoat-Lackierung stellt sowohl den Lichtstrom in Lumen als auch die Steinschlag- und Witterungsbeständigkeit moderner Projektionsscheinwerfer für viele Jahre wieder her. So verbessern sich Lichtausbeute und Nachtsicht deutlich. Ob eine bearbeitete Streuscheibe bei der HU akzeptiert wird, klären Sie in Deutschland bitte vorab mit Ihrer Prüfstelle.',
           ],
         },
       ],
       whenChooseATitle: 'PVD-Innensanierung durchführen, wenn:',
       whenChooseA: [
-        'Trotz klarer Frontscheibe kaum Licht auf nassem Asphalt ankommt.',
+        'Trotz klarer Streuscheibe kaum Licht auf nassem Asphalt ankommt.',
         'Xenon- oder H7-Linsen von innen milchig erscheinen.',
-        'Der TÜV/HU eine zu geringe Beleuchtungsstärke bemängelt und der Reflektor sichtbar gealtert ist.',
+        'Der TÜV bei der HU eine zu geringe Beleuchtungsstärke bemängelt und der Reflektor sichtbar gealtert ist.',
       ],
       whenChooseBTitle: 'Außen-UV-Lackierung genügt, wenn:',
       whenChooseB: [
@@ -1366,7 +1366,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
       ],
       faq: [
         {
-          q: 'Ersetzt eine Bedampfungs-Teekanne den professionellen UV-Lack?',
+          q: 'Ersetzt Scheinwerfer bedampfen mit Aceton (Teekanne) den professionellen UV-Lack?',
           a: 'Nein. Aceton-Bedampfen glättet nur kurzzeitig die äußere Oberfläche ohne UV-Blocker und erneuert keine inneren Reflektoren.',
         },
         {
@@ -1379,7 +1379,7 @@ export const COMPARISONS: Record<ComparisonId, Record<Lang, ComparisonLocalePage
         },
         {
           q: 'Bearbeitet STANIAX auch einzelne lose Reflektoren aus Werkstätten?',
-          a: 'Ja, europaweite Kfz-Betriebe senden uns zerlegte Reflektorkörper gesammelt zur 2-4-tägigen PVD-Aufbereitung.',
+          a: 'Ja, Kfz-Betriebe aus ganz Europa senden uns ausgebaute Reflektoren gesammelt zur PVD-Aufbereitung. Die Bearbeitung dauert 5-7 Werktage.',
         },
       ],
       relatedLinks: [

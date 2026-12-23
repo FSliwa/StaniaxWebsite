@@ -175,7 +175,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         id: 'steel-oldtimer',
         serviceType: 'Odbłyśnik metalowy zabytkowy (z czyszczeniem rdzy)',
-        scope: 'Usuwanie korozji, grunt epoksydowy antykorozyjny, PVD lustrzane >92%',
+        scope: 'Usuwanie korozji, grunt epoksydowy antykorozyjny, PVD lustrzane ~90-92%',
         turnaround: '5-7 dni roboczych',
         unitPriceMin: 200,
         unitPriceMax: 300,
@@ -210,7 +210,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         heading: 'Od czego zależy końcowa cena regeneracji odbłyśnika w STANIAX?',
         paragraphs: [
-          'W zapytaniach kierowców takich jak regeneracja odbłyśników cena oraz regeneracja reflektorów cena kluczowy jest sposób dostarczenia części: najtańszą i najszybszą formą zlecenia - wybieraną przez 80% mechaników - jest wysłanie samych wymontowanych odbłyśników (np. po wyjęciu soczewki od tyłu reflektora w Audi A4 B6/B7, BMW E39/E46, Passacie B6 czy Mercedesie W211). Wtedy całkowity koszt za parę odbłyśników wynosi zazwyczaj 300-400 zł zamiast 2000-5000 zł za nowe lampy.',
+          'Regeneracja odbłyśników - cena zależy przede wszystkim od wielkości i stanu czaszy. Regeneracja reflektorów - cena całej usługi zależy też od sposobu dostarczenia części: najtańszą i najszybszą formą zlecenia, często wybieraną przez mechaników, jest wysłanie samych wymontowanych odbłyśników (np. po wyjęciu soczewki od tyłu reflektora w Audi A4 B6/B7, BMW E39/E46, Passacie B6 czy Mercedesie W211). Wtedy całkowity koszt za parę odbłyśników wynosi zazwyczaj 300-400 zł (bez demontażu i rozklejenia lamp w warsztacie), a nowe lampy kosztują często 2000-5000 zł.',
           'Jeżeli reflektor wymaga wyjęcia z pojazdu i rozklejenia obudowy, czynności te wykonuje wyspecjalizowany warsztat samochodowy, natomiast STANIAX odpowiada za przemysłową metalizację próżniową i powłoki ochronne dostarczonych odbłyśników oraz detali lamp (całościowa usługa warsztat + metalizacja mieści się zazwyczaj w 350-700 zł).',
         ],
         bullets: [
@@ -222,7 +222,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         heading: 'Jak zapakować same odbłyśniki lub reflektory do wysyłki do Józefowa?',
         paragraphs: [
-          'Każdy wymontowany odbłyśnik z kruchym gwintem regulacji owiń osobno folią bąbelkową i włóż do sztywnego kartonu z opisem telefonu kontaktowego. Przesyłki kurierskie kieruj bezpośrednio na nasz zakład produkcyjny w Józefowie pod Warszawą (ul. kard. Stefana Wyszyńskiego 116A).',
+          'Każdy wymontowany odbłyśnik z kruchym gwintem regulacji owiń osobno folią bąbelkową i włóż do sztywnego kartonu z numerem telefonu kontaktowego. Przesyłki kurierskie kieruj bezpośrednio na nasz zakład produkcyjny w Józefowie pod Warszawą (ul. kard. Stefana Wyszyńskiego 116A).',
         ],
       },
     ],
@@ -230,6 +230,10 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         q: 'Czy podana cena 150 zł dotyczy jednego odbłyśnika czy kompletu dwóch lamp?',
         a: 'Kwota 150-200 zł dotyczy jednej sztuki pojedynczego odbłyśnika soczewkowego dostarczonego luzem. Komplet dwóch odbłyśników kosztuje standardowo 300-400 zł.',
+      },
+      {
+        q: 'Regeneracja lamp samochodowych - cena za co dokładnie?',
+        a: 'W STANIAX płacisz za metalizację dostarczonych odbłyśników, od 150 zł za sztukę. Demontaż lampy, rozklejenie i ponowne sklejenie obudowy wycenia warsztat, dlatego pełna regeneracja lamp ksenonowych lub halogenowych kosztuje zwykle 350-700 zł za sztukę.',
       },
       {
         q: 'Czy mogę dostarczyć wymontowane odbłyśniki osobiście bez wcześniejszego umawiania?',
@@ -241,7 +245,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       },
       {
         q: 'Jakie zniżki obowiązują dla warsztatów samochodowych wysyłających po kilka kompletów tygodniowo?',
-        a: 'Dla stałych partnerów serwisowych przygotowujemy indywidualną stawkę kontraktową kalkulowaną indywidualnie przy zbiorczym załadunku komory PVD.',
+        a: 'Dla stałych partnerów serwisowych przygotowujemy stawkę kontraktową kalkulowaną indywidualnie przy zbiorczym załadunku komory PVD.',
       },
     ],
     relatedLinks: [
@@ -334,7 +338,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         id: 'parabola-large',
         serviceType: 'Large Parabolic / Twin / Motorcycle Reflector',
-        scope: 'Pit filling, HT basecoat smoothing + >92% vacuum aluminum',
+        scope: 'Pit filling, HT basecoat smoothing + ~90-92% vacuum aluminum',
         turnaround: '5-7 working days',
         unitPriceMin: 45,
         unitPriceMax: 65,
@@ -378,10 +382,10 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
     ],
     sections: [
       {
-        heading: 'How to Keep Restoration Costs Minimum via Dismantled Reflector Shipping',
+        heading: 'How to Lower Restoration Costs by Shipping Dismantled Reflectors',
         paragraphs: [
-          'Sending dismantled projector bowls directly to our Józefów plant eliminates housing disassembly fees and cuts parcel volume cleanly. Most European BMW, Audi, VW, and Mercedes projectors unbolt directly via rear access caps without separating the glued front lens.',
-          'Before executing work, technicians inspect burned spots on the dome: if plastic warped cleanly through structurally, we advise upfront free of charge rather than plating compromised geometry.',
+          'Sending dismantled projector bowls directly to our Józefów plant eliminates housing disassembly fees and cuts parcel volume cleanly. In most headlamps the housing must first be opened by an automotive workshop; we then coat the removed reflector bowls.',
+          'Before executing work, technicians inspect burned spots on the dome: if the plastic is structurally warped, we tell you upfront, free of charge, instead of coating a distorted bowl.',
         ],
         bullets: [
           'Factory B2B VAT invoice & traceable courier return across Europe',
@@ -406,8 +410,8 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
         a: 'Plant processing averages 5-7 working days, plus standard 2-3 day cross-border courier return.',
       },
       {
-        q: 'Does pricing include VAT / EU intracommunity reverse-charge billing?',
-        a: 'B2B workshops registered for EU VAT receive zero-VAT intracommunity invoices upon valid NIP/VAT verification.',
+        q: 'Does pricing include VAT, and is EU reverse-charge billing available?',
+        a: 'EU businesses with a valid VAT number (checked in VIES) are invoiced net under the reverse-charge procedure.',
       },
       {
         q: 'How long does PVD headlight reflector restoration last?',
@@ -423,19 +427,19 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
     breadLabel: 'Restoration Pricing',
   },
   de: {
-    metaTitle: 'Preise: Reflektor neu bedampfen & Aufbereitung | STANIAX',
+    metaTitle: 'Reflektor neu beschichten: Kosten & Preise | STANIAX',
     metaDesc:
-      'Transparente Preise für PVD-Reflektorbedampfung ab ca. 35 €/Stück bei STANIAX: H7/Bi-Xenon, UV-Frontscheibenschutz, B2B-Werkstattrabatte & Paketversand.',
+      'Scheinwerfer Reflektor neu beschichten: Kosten ab ca. 35 € pro Stück. Preise für H7, Bi-Xenon und Oldtimer, Werkstattrabatte und Paketversand nach Józefów.',
     badge: 'Preisliste & Rechner 2026',
-    h1: 'Preise für Scheinwerfer-Aufbereitung & Reflektor-Bedampfung',
+    h1: 'Scheinwerfer Reflektor neu bedampfen: Kosten und Preise der Aufbereitung',
     subtitle:
       'Direkte Werkspreise ab Werk Józefów für ausgebaute Kfz-Reflektoren, Oldtimer-Stahlspiegel sowie B2B-Sammelsendungen aus Deutschland und Österreich.',
-    directAnswerQuestion: 'Was kostet es, einen Scheinwerfer-Reflektor im Vakuum neu bedampfen zu lassen?',
+    directAnswerQuestion: 'Was kostet es, einen Scheinwerfer-Reflektor neu beschichten oder bedampfen zu lassen?',
     directAnswer:
       'Das industrielle Neu-Bedampfen eines einzelnen ausgebauten Scheinwerfer-Reflektors per PVD kostet bei STANIAX je nach Größe und Einbrandzustand ab ca. 35 bis 65 € pro Stück (Paarpreis ca. 70-120 €). Der Ausbau und das Öffnen verklebter Gehäuse erfolgen in der Regel durch eine Kfz-Fachwerkstatt, während STANIAX die angelieferten Reflektoren und Streuscheiben beschichtet.',
     calcTitle: 'Interaktiver Kostenrechner für Reflektoren',
     calcIntro:
-      'Wählen Sie Bauart, Stückzahl und gewünschte Zusatzleistungen wie UV-Frontscheibenversiegelung.',
+      'Wählen Sie Bauart, Stückzahl und gewünschte Zusatzleistungen wie UV-Versiegelung der Streuscheiben.',
     calcQtyLabel: 'Anzahl Reflektoren / Scheinwerfer',
     calcLensAddonLabel: 'Optional: Streuscheibe schleifen + UV-Klarlack auftragen',
     calcDismantlingAddonLabel: 'Richtwert: Gehäuseöffnung & Abdichtung in externer Fachwerkstatt (außerhalb STANIAX)',
@@ -504,7 +508,7 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         id: 'parabola-large',
         serviceType: 'Großparabol- / Doppelkammer- / Motorradreflektor',
-        scope: 'Kraterausgleich, mehrstufige Egalisierung + >92 % Vakuumspiegel',
+        scope: 'Kraterausgleich, mehrstufige Egalisierung + ~90-92 % Vakuumspiegel',
         turnaround: '5-7 Werktage',
         unitPriceMin: 45,
         unitPriceMax: 65,
@@ -525,8 +529,8 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       },
       {
         id: 'uv-lens-coat',
-        serviceType: 'Frontscheiben-Sanierung Polycarbonat + UV-Lack',
-        scope: 'Abschleifen der Verwitterung + vernetzter UV-Schutzlack (Scheinwerfer polieren Kosten inkl. Hardcoat)',
+        serviceType: 'Streuscheiben-Aufbereitung Polycarbonat + UV-Lack',
+        scope: 'Abschleifen der Verwitterung + vernetzter UV-Schutzlack · Scheinwerfer polieren - Kosten inkl. UV-Hartlack',
         turnaround: '5-7 Werktage',
         unitPriceMin: 35,
         unitPriceMax: 52,
@@ -550,11 +554,11 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
       {
         heading: 'So senken Werkstätten und Privatkunden die Aufbereitungskosten maximal',
         paragraphs: [
-          'Rund 80 % unserer Kunden senden lediglich die ausgebauten Projektoren im stabilen Paket nach Józefów. So entfallen Kosten und Risiken für das Öffnen hart verklebter Scheinwerfergehäuse, während beide Achsen bereits für ca. 75-95 € wieder Neuwagen-Lichtstärke erreichen.',
-          'Vor Arbeitsbeginn prüfen Techniker jede Brennkammer: Bei durchgeschmortem Kunststoff informieren wir umgehend vorab, ohne unnötige Kosten auszulösen.',
+          'Rund 80 % unserer Kunden senden lediglich die ausgebauten Projektoren im stabilen Paket nach Józefów. So entfallen Kosten und Risiken für das Öffnen hart verklebter Scheinwerfergehäuse, während beide Reflektoren bereits für ca. 75-95 € neu bedampft werden.',
+          'Vor Arbeitsbeginn prüfen Techniker jede Reflektorschale: Bei durchgeschmortem Kunststoff informieren wir umgehend vorab, ohne unnötige Kosten auszulösen.',
         ],
         bullets: [
-          'EU-Innergemeinschaftliche Netto-Rechnung (USt-IdNr.) für Gewerbebetriebe möglich',
+          'Nettorechnung im Reverse-Charge-Verfahren für Gewerbebetriebe mit USt-IdNr.',
           'Kratzfreie Einzelverpackung in Schaumtaschen beim Rückversand',
           'Attraktive Werkstattrabatte ab 10 Teilen pro Sammelpaket',
         ],
@@ -577,12 +581,16 @@ export const HEADLIGHT_PRICING_PAGE: Record<Lang, PricingLocalePage> = {
         a: 'Die Bearbeitung im Werk dauert 5-7 Werktage, der DHL-/DPD-Versand je Richtung meist 2 Werktage.',
       },
       {
-        q: 'Können deutsche Werkstätten steuerfrei innergemeinschaftlich abrechnen?',
-        a: 'Ja, bei Angabe einer gültigen deutschen oder österreichischen USt-IdNr. (VAT ID) erfolgt die Fakturierung netto.',
+        q: 'Erhalten deutsche Werkstätten eine Nettorechnung?',
+        a: 'Ja, bei Angabe einer gültigen deutschen oder österreichischen USt-IdNr. stellen wir die Rechnung netto im Reverse-Charge-Verfahren aus.',
       },
       {
         q: 'Welche Garantie gewährt STANIAX auf die Neuverspiegelung?',
         a: 'Die PVD-Beschichtung mit UV-Schutzlack erreicht im regulären Fahrbetrieb eine Haltbarkeit von 3 bis 5 Jahren.',
+      },
+      {
+        q: 'Ist die Aufbereitung von Scheinwerfern in Deutschland zulässig?',
+        a: 'Scheinwerfer unterliegen der Bauartgenehmigung (§ 22a StVZO). Das Schleifen, Polieren und Versiegeln von Streuscheiben gilt laut ADAC als unzulässig; für das Neu-Bedampfen des Reflektors klären Sie die Zulässigkeit bitte vorab mit TÜV oder DEKRA. Für Oldtimer, Export und andere Länder gelten eigene Regeln.',
       },
     ],
     relatedLinks: [
@@ -641,11 +649,11 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
       {
         heading: 'Metalizacja próżniowa Warszawa i Józefów - dlaczego serwisy dostarczają odbłyśniki bezpośrednio do STANIAX?',
         paragraphs: [
-          'Frazy takie jak metalizacja próżniowa Warszawa, regeneracja lamp Warszawa czy regeneracja reflektorów Otwock prowadzą bezpośrednio do naszej hali pod Warszawą, ponieważ większość studiów detailingu w stolicy nie posiada własnych komór próżniowych - po zdemontowaniu reflektora wysyła same odbłyśniki do wyspecjalizowanej metalizerni przemysłowej i dolicza własną marżę pośrednika.',
-          'Dostarczając wyjęte odbłyśniki (soczewki H7, Bi-Xenon, czasze motocyklowe lub lampy klasyków) bezpośrednio pod adres naszego zakładu w Józefowie przy ul. Wyszyńskiego 116A, omijasz pośredników i masz bezpośredni kontakt z technologami obsługującymi linie PVD od 1993 roku.',
+          'Obsługujemy klientów z całej aglomeracji: metalizacja próżniowa Warszawa, regeneracja lamp Warszawa i regeneracja reflektorów Otwock to w praktyce ta sama hala w Józefowie. Większość studiów detailingu nie ma własnych komór próżniowych - po zdemontowaniu reflektora wysyła same odbłyśniki do wyspecjalizowanej metalizerni i dolicza marżę pośrednika.',
+          'Dostarczając wyjęte odbłyśniki (soczewki H7, Bi-Xenon, czasze motocyklowe lub lampy klasyków) bezpośrednio pod adres naszego zakładu w Józefowie przy ul. Wyszyńskiego 116A, omijasz pośredników i masz bezpośredni kontakt z technologami, którzy kontynuują tradycję zakładu metalizacji działającego w Józefowie od 1993 roku.',
         ],
         bullets: [
-          'Oszczędność czasu - przywóz osobisty rano 07:00-17:00 przyspiesza kwalifikację w komorze PVD',
+          'Oszczędność czasu - przywóz osobisty w godz. 07:00-17:00 przyspiesza przyjęcie części',
           'Wygodny dojazd bez korków centrum dzięki zjazdowi z obwodnicy S2 (Wał Miedzeszyński)',
           'Możliwość obejrzenia na miejscu próbników powłok PVD, lakierów UV oraz efektów chromu i złota',
         ],
@@ -764,7 +772,7 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
       { label: 'Pricing: Headlight Restoration Rates', path: '/en/headlight-restoration-pricing' },
       { label: 'Service: Reflector Restoration', path: '/en/headlight-reflector-restoration' },
       { label: 'Compare: OEM vs Aftermarket', path: '/en/compare/reflector-restoration-vs-aftermarket-headlight' },
-      { label: 'Gallery: 115+ Completed Projects', path: '/en/gallery' },
+      { label: 'Gallery: 129 Completed Projects', path: '/en/gallery' },
     ],
     breadLabel: 'Warsaw & Józefów Hub',
   },
@@ -795,9 +803,9 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
     ],
     sections: [
       {
-        heading: 'Direktzugang zum Vakuumbeschichter seit 1993',
+        heading: 'Direkt zum Vakuumbeschichter - Tradition am Standort seit 1993',
         paragraphs: [
-          'Viele Kfz-Aufbereiter besitzen keine eigenen Großvakuumanlagen und versenden ausgebaute Teile weiter an Industriebetriebe. Durch Direkteinsendung nach Józefów sparen Werkstätten aus Warschau ebenso wie deutsche Betriebe Vermittlungsaufschläge und erhalten geprüfte >92 % Lichtreflexion in 5-7 Werktagen.',
+          'Viele Kfz-Aufbereiter besitzen keine eigenen Großvakuumanlagen und versenden ausgebaute Teile weiter an Industriebetriebe. Durch Direkteinsendung nach Józefów sparen Werkstätten aus Warschau ebenso wie deutsche Betriebe Vermittlungsaufschläge und erhalten geprüfte ~90-92 % Lichtreflexion in 5-7 Werktagen.',
         ],
         bullets: [
           'Unmittelbare Prüfung auf Verzug oder Brandschäden bei Wareneingang',
@@ -809,7 +817,7 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
         heading: 'B2B-Logistik für DACH-Partnerbetriebe',
         paragraphs: [
           'Oldtimer-Restauratoren, Karosseriebetriebe und Lkw-Werkstätten aus Deutschland nutzen unsere zentrale EU-Anbindung an S2/A2 für planbare wöchentliche Serienrückläufe.',
-          'Gegenüber kostspieligen Neuanschaffungen beim Vertragshändler senkt die direkte Werkskooperation in Józefów die Instandsetzungskosten pro Fahrzeugachse um über 60 Prozent bei identischer HU/TÜV-Lichtverteilung. Auf Wunsch koordinieren wir feste Abholtage mit Ihren Werkstattleitern sowie innergemeinschaftliche Sammelrechnungen für deutsche, österreichische und schweizerische Flottenpartner.',
+          'Gegenüber kostspieligen Neuanschaffungen beim Vertragshändler senkt die direkte Werkskooperation in Józefów die Instandsetzungskosten pro Scheinwerferpaar deutlich bei Erhalt der Originalteile. Auf Wunsch koordinieren wir feste Abholtage mit Ihren Werkstattleitern sowie Netto-Sammelrechnungen für Flottenpartner aus Deutschland und Österreich (Schweiz: Abwicklung mit Zoll).',
           'Jede eingehende Sendung erhält im Wareneingang eine eindeutige Chargennummer, mit der sämtliche Prozessschritte vom chemischen Entschichten über die Hochtemperatur-Grundierung bis zur 99,99-%-Aluminiumbedampfung und UV-Schutzschicht lückenlos dokumentiert werden. So lassen sich selbst Mischsendungen aus H7-Parabolreflektoren, Bi-Xenon-Linsenhaltern und Oldtimer-Stahlschalen fehlerfrei zuordnen und termingerecht an Partner in ganz Europa zurücksenden.',
         ],
       },
@@ -818,7 +826,7 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
         paragraphs: [
           'Als industrielles PVD-Beschichtungs- und Lackierwerk führt STANIAX keine Fahrzeugdemontagen und kein Öffnen verklebter Komplettscheinwerfer durch: Ausbau am Pkw sowie Zerlegen und späteres Abdichten des Scheinwerfergehäuses erfolgen in Ihrer Kfz-Werkstatt, bevor die ausgebauten Reflektorschalen oder Streuscheiben bei uns in Józefów angeliefert werden.',
           'Für den Paketversand per DHL, DPD oder UPS demontieren Sie bitte sämtliche Leuchtmittel, Vorschaltgeräte, Stellmotoren und Gummidichtungen, berühren die alte Spiegelfläche nicht mit Tüchern und umwickeln jede Schale einzeln mehrlagig mit Luftpolsterfolie in einem druckfesten Umkarton samt Auftragsformular und Rücksendeadresse.',
-          'Gewerbliche Einsender aus Deutschland, Österreich und anderen EU-Mitgliedstaaten erhalten bei Angabe einer gültigen USt-IdNr. selbstverständlich eine ordnungsgemäße innergemeinschaftliche B2B-Rechnung. Vor dem Rückversand prüft unsere Qualitätssicherung jede regenerierte Spiegelschale auf homogene 99,99-%-Aluminiumverspiegelung (~90-92 % gerichtete Reflexion), saubere Halteraufnahmen und temperaturfeste Schutzversiegelung für drei bis fünf Jahre zuverlässigen Fahrbetrieb. Bei Fragen zur Teilevorbereitung oder Terminabstimmung erreichen Sie unser Werksteam telefonisch oder per E-Mail an metalizacja@staniax.pl.',
+          'Gewerbliche Einsender aus Deutschland, Österreich und anderen EU-Mitgliedstaaten erhalten bei Angabe einer gültigen USt-IdNr. eine Nettorechnung im Reverse-Charge-Verfahren. Vor dem Rückversand prüft unsere Qualitätssicherung jede regenerierte Spiegelschale auf homogene 99,99-%-Aluminiumverspiegelung (~90-92 % gerichtete Reflexion), saubere Halteraufnahmen und temperaturfeste Schutzversiegelung für drei bis fünf Jahre zuverlässigen Fahrbetrieb. Bei Fragen zur Teilevorbereitung oder Terminabstimmung erreichen Sie unser Werksteam telefonisch oder per E-Mail an metalizacja@staniax.pl.',
         ],
       },
     ],
@@ -836,8 +844,12 @@ export const LOCAL_WARSAW_PAGE: Record<Lang, LocalHubLocalePage> = {
         a: 'Montag bis Freitag durchgehend von 07:00 bis 17:00 Uhr direkt an der Warenannahme unseres Produktionswerks in Józefów.',
       },
       {
+        q: 'Ich finde keine Scheinwerfer Aufbereitung in meiner Nähe - kann ich Reflektoren einsenden?',
+        a: 'Ja. Als Scheinwerfer Aufbereiter für angelieferte Teile nehmen wir ausgebaute Reflektoren per DHL, DPD oder UPS aus Deutschland und Österreich an.',
+      },
+      {
         q: 'Wie lange bleibt ein Reflektor im Werk?',
-        a: 'Regelbearbeitungszeit im Werk beträgt 5-7 Werktage ab Eingang.',
+        a: 'Die Regelbearbeitungszeit im Werk beträgt 5-7 Werktage ab Eingang.',
       },
     ],
     relatedLinks: [

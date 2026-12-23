@@ -140,7 +140,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         "Jede Scheinwerfer-Instandsetzung beginnt mit einer Prüfung der Projektor-Reflektorschale oder des Freiformreflektors, der Gehäusedichtigkeit sowie der Polycarbonat-Streuscheibe. Bei STANIAX spezialisieren wir uns auf die Oberflächentechnik angelieferter H4/H7-, Xenon- (D1S/D2S/D3S), Bi-Xenon-, AFS- und LED-Reflektoren (Ausbau aus dem Fahrzeug und Öffnen verklebter Gehäuse erfolgen in der Regel durch eine spezialisierte Kfz-Fachwerkstatt).",
       cardTitle: "Was umfasst das Reflektor neu bedampfen bei STANIAX?",
       cardSubtitle:
-        "Industrielles PVD-Verfahren nach OEM-Standards für Hella, Valeo, Bosch, AL und Koito",
+        "Industrielles PVD-Verfahren für Reflektoren von Hella, Valeo, Bosch, AL und Koito",
       highlights: [
         "Chemisches Entlacken der verbrannten, vergilbten oder oxidierten Aluminiumschicht ohne Veränderung der parabolischen Brennweite.",
         "Staubfreie Applikation eines hitzebeständigen Thermoplast-/Duroplast-Grundlacks (Base Coat) für Dauerbetriebstemperaturen bis 220°C.",
@@ -188,16 +188,16 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         h2: "Warum verlieren Scheinwerfer an Leuchtkraft und warum reicht bloßes Polieren nicht aus?",
         paragraphs: [
           "Viele Fahrzeughalter lassen matte Kunststoff-Streuscheiben polieren und stellen bei Nachtfahrten oder bei der HU/TÜV-Prüfung fest, dass das Abblendlicht weiterhin extrem schwach bleibt und keine saubere Hell-Dunkel-Grenze erzeugt. Bei über 80% aller Projektionsscheinwerfer (Xenon, Bi-Xenon und H7-Linsenscheinwerfer) liegt die Ursache im verbrannten Reflektor hinter der Glaslinse.",
-          "Xenon-Brenner und Halogenlampen erzeugen direkt über dem Lichtbogen Temperaturen von 180 bis 220°C sowie starke UV-Strahlung. Nach 120.000 bis 180.000 km Laufleistung zersetzt sich die werkseitige, nur rund 80 Nanometer dünne Aluminiumschicht thermisch: Sie wird erst milchig-gelb, verliert ihre Reflexion und verbrennt schließlich bis auf den schwarzen BMC/PPS-Kunststoff oder das Trägerblech. Ein verbrannter Reflektor schluckt bis zu 70% des Lichtstroms.",
+          "Xenon-Brenner und Halogenlampen erzeugen direkt über Lichtbogen bzw. Glühwendel Temperaturen von 180 bis 220°C sowie starke UV-Strahlung. Nach 120.000 bis 180.000 km Laufleistung zersetzt sich die werkseitige, nur rund 80 Nanometer dünne Aluminiumschicht thermisch: Sie wird erst milchig-gelb, verliert ihre Reflexion und verbrennt schließlich bis auf den schwarzen BMC/PPS-Kunststoff oder das Trägerblech. Ein verbrannter Reflektor schluckt bis zu 70% des Lichtstroms.",
         ],
         subSections: [
           {
             h3: "Reflektor im Hochvakuum neu bedampfen vs. Chromspray aus der Dose",
             body: "Sogenanntes „Chromspray“ oder Chromfolie sind für optische Scheinwerferreflektoren aus drei physikalischen Gründen ungeeignet:",
             bullets: [
-              "Während ein einfaches Scheinwerfer-Aufbereitungsset nur die äußere Streuscheibe poliert und Chromlack lediglich 45-55% Reflexion erreicht, nutzen professionelle Scheinwerfer-Aufbereiter unsere Werkslinie, während im PVD-Vakuum aufgedampftes 99,99% Aluminium >92% Spiegelreflexion bietet.",
+              "Während ein einfaches Scheinwerfer-Aufbereitungsset nur die äußere Streuscheibe poliert und Chromlack lediglich 45-55% Reflexion erreicht, nutzen professionelle Scheinwerfer-Aufbereiter unsere Werkslinie, während im PVD-Vakuum aufgedampftes 99,99% Aluminium ~90-92% Spiegelreflexion bietet.",
               "Sprühdosenlacke gasen bereits ab 80-90°C aus und schlagen sich als milchiger Nebel dauerhaft auf der Innenseite von Linse und Streuscheibe nieder.",
-              "Nur die PVD-Vakuummetallisierung erhält die nanometergenaue Oberflächengüte (Ra < 0,02 µm) für eine TÜV-konforme Hell-Dunkel-Grenze.",
+              "Nur die PVD-Vakuummetallisierung erhält die nanometergenaue Oberflächengüte (Ra < 0,02 µm) für eine klare Hell-Dunkel-Grenze.",
             ],
           },
           {
@@ -235,7 +235,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       afterAlt:
         "Scheinwerfer-Reflektor nach dem Neu-Bedampfen mit 99,99% Aluminium im Vakuum bei STANIAX",
       sliderSummary:
-        "Nach dem Neu-Bedampfen im Vakuum steigt die Lichtausbeute auf der Straße um durchschnittlich 200-300% gegenüber einem verbrannten Reflektor.",
+        "Nach dem Neu-Bedampfen im Vakuum verbessert sich die Lichtausbeute auf der Straße gegenüber einem verbrannten Reflektor deutlich.",
     },
     processSection: {
       h2: "Der 4-stufige Prozess beim Scheinwerfer Reflektor neu bedampfen",
@@ -258,7 +258,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           num: "03",
           title: "PVD-Hochvakuumbedampfung mit 99,99% Aluminium",
           desc: "In der Hochvakuumkammer (10⁻⁴ mbar) wird reines Aluminium thermisch verdampft und schlägt sich als makelloser Spiegel auf den rotierenden Reflektoren nieder.",
-          param: ">92% gerichtete Lichtreflexion",
+          param: "~90-92% gerichtete Lichtreflexion",
         },
         {
           num: "04",
@@ -303,7 +303,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "FÜR KFZ-WERKSTÄTTEN (B2B)",
           h3: "Serien-Bedampfung für Scheinwerfer-Instandsetzer",
           body: "Für Betriebe im Bereich Scheinwerfer-Umbau und Reparatur bieten wir feste Kammerkapazitäten, reproduzierbare Spiegelqualität und individuelle B2B-Konditionen für Partnerwerkstätten.",
-          spec: "Netto-Innergemeinschaftliche Rechnung (0% USt. mit USt-IdNr.)",
+          spec: "Nettorechnung im Reverse-Charge-Verfahren (mit gültiger USt-IdNr.)",
         },
         {
           badge: "OLDTIMER-RESTAURIERUNG",
@@ -321,7 +321,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: "BI-XENON PROJEKTOREN",
           h3: "Serie von Hella- & Valeo-Projektorreflektoren nach 99,99% Al PVD",
-          desc: "Vollständige Regenerierung verbrannter Magnesium- und BMC-Schalen mit >92% Spiegelreflexion im thermisch hochbelasteten Scheitelbereich.",
+          desc: "Vollständige Regenerierung verbrannter Magnesium- und BMC-Schalen mit ~90-92% Spiegelreflexion im thermisch hochbelasteten Scheitelbereich.",
           param: "Wiederhergestellter 99,99% Al-Spiegel (~90-92% VIS) ohne Fehlstellen",
           imageKey: "reflectors1",
           alt: "Im Vakuum neu bedampfte Bi-Xenon Scheinwerfer-Reflektoren bei STANIAX",
@@ -359,15 +359,19 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Lohnt sich die Aufbereitung von Original-Scheinwerfern gegenüber billigen Nachbauten?",
-          a: "Ja, definitiv. Originale OEM-Scheinwerfer (Hella, Valeo, Bosch, AL) besitzen eine präzise berechnete Parabelgeometrie und hochwertige Gehäuse. Billige Zubehör-Scheinwerfer (Depo, TYC) liefern oft ein fleckiges Lichtbild, blenden den Gegenverkehr und brennen bereits nach kurzer Zeit wieder aus.",
+          a: "Ja, definitiv. Originale OEM-Scheinwerfer (Hella, Valeo, Bosch, AL) besitzen eine präzise berechnete Parabelgeometrie und hochwertige Gehäuse. Günstige Zubehör-Scheinwerfer liefern oft ein fleckiges Lichtbild, blenden den Gegenverkehr und brennen bereits nach kurzer Zeit wieder aus.",
         },
         {
           q: "Wie sollte ich ausgebaute Reflektoren für den Versand verpacken?",
           a: "Bitte berühren Sie die empfindliche Innenseite des Reflektors nicht mit den Fingern und wischen Sie sie nicht mit Reinigungsmitteln ab. Wickeln Sie jeden Reflektor in weiches, fusselfreies Papier und Luftpolsterfolie, legen Sie ihn mit mindestens 5 cm Polsterabstand in einen stabilen Karton und legen Sie Ihre Kontaktdaten samt Rücksendeadresse bei.",
         },
         {
-          q: "Besteht der Scheinwerfer nach dem Neu-Bedampfen die TÜV- / HU-Hauptuntersuchung?",
-          a: "Ja. Durch die PVD-Vakuumbedampfung werden >92% des ursprünglichen Reflexionsgrades und die exakte Hell-Dunkel-Grenze wiederhergestellt, sodass das Lichtbild alle Anforderungen bei der Hauptuntersuchung (TÜV/DEKRA) erfüllt.",
+          q: "Besteht der Scheinwerfer nach dem Neu-Bedampfen die Hauptuntersuchung (HU/TÜV)?",
+          a: "Das Neu-Bedampfen erneuert die Spiegelschicht des Originalreflektors (Reflexionsgrad rund 90-92 %) und stellt eine klare Hell-Dunkel-Grenze wieder her. Ein Prüfergebnis bei TÜV oder DEKRA können wir nicht garantieren: Scheinwerfer unterliegen in Deutschland der Bauartgenehmigung (§ 22a StVZO), und das Schleifen, Polieren und Versiegeln von Streuscheiben gilt laut ADAC als unzulässig. Klären Sie die Zulässigkeit der Instandsetzung bitte vorab mit Ihrer Prüforganisation.",
+        },
+        {
+          q: "Kann ich nur den Reflektor bedampfen lassen?",
+          a: "Ja. Wer den Reflektor bedampfen lassen möchte, sendet ihn ausgebaut nach Józefów. Wir können den Reflektor neu verspiegeln, solange die Schale nicht gerissen oder durchgeschmolzen ist.",
         },
         {
           q: "Wie lange hält die neue PVD-Aluminiumschicht im Scheinwerfer?",
@@ -471,7 +475,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         "Komplettes Dreischichtsystem: Ausgleichender Grundlack (Base Coat) + PVD-Metallschicht (50-120 nm) + Schutzlack (Top Coat UV oder 2K-PUR).",
         "Einfärbung des Decklacks in jeden gewünschten Metallton: Spiegelchrom, 14K/18K/24K Gold, Roségold, Kupfer, Messing, Titan, Edelstahl-Inox und Schwarzchrom.",
         "Eigener Vorrichtungsbau (Satelliten, Warenträger und Maskierungen) für komplexe Bauteilgeometrien unserer B2B-Kunden.",
-        "Funktionale Metallisierung: Technische Spiegel (>92% Reflexion), IR-Wärmeschutzschichten und leitfähige EMV/EMI-Abschirmung für Elektronikgehäuse.",
+        "Funktionale Metallisierung: Technische Spiegel (~90-92% Reflexion), IR-Wärmeschutzschichten und leitfähige EMV/EMI-Abschirmung für Elektronikgehäuse.",
         "Qualitätssicherung jeder Charge: Gitterschnittprüfung nach ISO 2409, Glanzgradmessung (GU) sowie Abrieb- und Chemikalienbeständigkeitstests.",
       ],
       table: {
@@ -504,7 +508,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           ],
           [
             "Haftfestigkeit des Gesamtsystems",
-            "Gitterschnitt-Kennwert GT 0 / 5B",
+            "Gitterschnitt-Kennwert Gt 0 (ISO 2409)",
             "Kein Abplatzen bei Temperaturwechsel, Biegung oder mechanischer Beanspruchung",
             "Gitterschnitttest nach DIN EN ISO 2409",
           ],
@@ -518,16 +522,16 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         h2: "Funktionsprinzip der Vakuummetallisierung & Aufbau des 4-Schicht-Systems",
         paragraphs: [
           "Bei der thermischen PVD-Vakuummetallisierung wird hochreines Metall unter Hochvakuum verdampft. Nach dem Evakuieren der Kammer auf ca. 10⁻⁴ mbar wird 99,99%iges Aluminium auf Wolfram-Verdampfern schlagartig erhitzt. Da keine Luftmoleküle den Weg behindern, bewegen sich die Aluminiumatome geradlinig durch die Kammer und kondensieren gleichmäßig auf den kühleren Bauteilen, die auf einem Planetengestell rotieren.",
-          "Da die aufgedampfte Metallschicht weniger als 0,1 Mikrometer dünn ist, bildet sie die Mikrotopografie des Untergrunds exakt ab. Um auf einem Spritzgussteil oder Druckgussteil einen tiefen, verzerrungsfreien Spiegelglanz zu erzielen, wird die Vakuumbedampfung mit präziser Lackiertechnik kombiniert.",
+          "Da die aufgedampfte Metallschicht nur rund 0,05-0,12 µm dünn ist, bildet sie die Mikrotopografie des Untergrunds exakt ab. Um auf einem Spritzgussteil oder Druckgussteil einen tiefen, verzerrungsfreien Spiegelglanz zu erzielen, wird die Vakuumbedampfung mit präziser Lackiertechnik kombiniert.",
         ],
         subSections: [
           {
             h3: "Warum Base Coat und Top Coat für die Haltbarkeit entscheidend sind",
-            body: "Das STANIAX-Beschichtungssystem besteht aus vier perfekt aufeinander abgestimmten Schichten:",
+            body: "Das STANIAX-Beschichtungssystem besteht aus Substrat und drei aufeinander abgestimmten Schichten:",
             bullets: [
               "Schicht 1 - Chemisch gereinigtes & entladenes Substrat: Entfettet und mit ionisierter Druckluft abgeblasen, um elektrostatische Staubanziehung zu verhindern.",
               "Schicht 2 - Glättender Base Coat (Grundlack): Füllt Fließlinien und Mikroriefen der Spritzgussform und erzeugt eine spiegelglatte Fläche (Ra < 0,02 µm).",
-              "Schicht 3 - 99,99% Aluminium-PVD-Schicht: Sorgt für 100% metallischen Spiegelglanz, >92% Lichtreflexion oder elektrische Schirmwirkung.",
+              "Schicht 3 - 99,99% Aluminium-PVD-Schicht: Sorgt für 100% metallischen Spiegelglanz, ~90-92% Lichtreflexion oder elektrische Schirmwirkung.",
               "Schicht 4 - Schützender Top Coat (Decklack): Versiegelt das Aluminium gegen Abrieb, Handschweiß, Kosmetika, Alkohol und UV-Strahlung und ermöglicht die Farbgebung.",
             ],
           },
@@ -611,7 +615,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           title:
             "Im Hochvakuum aufgedampfte Reinstaluminiumschicht (50-120 nm)",
           description:
-            "Bei 10⁻⁴ mbar abgeschiedene Metallschicht für perfekten Chromspiegelglanz, >92% Lichtreflexion und EMV-Abschirmung.",
+            "Bei 10⁻⁴ mbar abgeschiedene Metallschicht für perfekten Chromspiegelglanz, ~90-92% Lichtreflexion und EMV-Abschirmung.",
           specs: [
             {
               label: "Metallschichtdicke",
@@ -623,7 +627,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
             },
             {
               label: "Reflexionsgrad VIS",
-              value: ">92% im sichtbaren Lichtspektrum",
+              value: "~90-92% im sichtbaren Lichtspektrum",
             },
           ],
           previewStyle:
@@ -670,7 +674,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           num: "02",
           title: "Applikation & Vernetzung des Base Coats",
           desc: "Auftrag des werkstoffspezifischen Grundlacks und Aushärtung im Umluftofen oder UV-Tunnel zur Erzeugung der Spiegelbasis.",
-          param: "Zwischenschichthaftung GT 0 / 5B",
+          param: "Zwischenschichthaftung Gt 0 (ISO 2409)",
         },
         {
           num: "03",
@@ -707,7 +711,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         "Schwarzchrom (Dark Chrome / Gunmetal)",
         "Antikkupfer & Dekor-Messing",
         "Selektive Metallisierung mit Maskierung",
-        "Halbtransparente Spiegelschichten (Spionagespiegel)",
+        "Halbtransparente Spiegelschichten (Spionspiegel)",
         "Eigener Vorrichtungs- & Satellitenbau",
       ],
       b2bCards: [
@@ -725,7 +729,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           badge: "OPTIK & LICHTTECHNIK",
-          h3: "Technische Spiegel mit >92% Reflexionsgrad",
+          h3: "Technische Spiegel mit ~90-92% Reflexionsgrad",
           body: "Beschichtung von Hallenstrahlern, Lichtrastern und medizinischen Leuchten mit temperaturstabilen Grundlacken bis 220°C.",
           spec: "Kein Ausgasen unter Dauerwärmebelastung",
         },
@@ -740,7 +744,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "PVD-KAMMERTECHNOLOGIE",
           h3: "Seriencharge technischer Bauteile in der Hochvakuumkammer",
           desc: "Gleichmäßige 3D-Bedampfung komplexer Geometrien auf eigens im Haus STANIAX konstruierten Planetenträgern.",
-          param: "Erstausbeute (First-Pass-Yield): >99,2%",
+          param: "Serienkontrolle gegen das freigegebene Grenzmuster",
           imageKey: "vacuumChamber",
           alt: "Innenansicht der PVD-Vakuummetallisierungskammer im Werk STANIAX Józefów",
         },
@@ -756,7 +760,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "MASCHINENBAU & LICHTTECHNIK",
           h3: "Reflektierende & dekorative PVD-Schichten auf Funktionsteilen",
           desc: "Kombination aus haftstarkem Primer, Reinstaluminiumspiegel und 2K-Polyurethan-Schutzlack.",
-          param: "Gitterschnitt-Haftung: 5B / GT 0 (ISO 2409)",
+          param: "Gitterschnitt-Haftung: Gt 0 (ISO 2409)",
           imageKey: "vacuumPart",
           alt: "Industrie- und Beleuchtungsbauteile nach der PVD-Vakuummetallisierung bei STANIAX",
         },
@@ -845,9 +849,9 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       "Kunststoff verchromen (Plastik verchromen & Kunststoffmetallisierung) bei STANIAX. Spiegelchrom, Gold, Roségold & Satin auf ABS, PC, PP, PMMA & 3D-Druck.",
     breadcrumbLabel: "Kunststoff verchromen & Metallisierung",
     heroBadge:
-      "Umweltfreundliche Alternative zur ABS-Galvanik · 0% Cr6+ · Alle Polymere",
+      "Umweltfreundliche Alternative zur ABS-Galvanik · 0% Cr6+ · Fast alle Kunststoffe",
     h1: "Kunststoff verchromen - Vakuummetallisierung von Spritzgussteilen & Plastik",
-    lead: "Das Kunststoff verchromen (auch als Plastik verchromen, Kunststoffmetallisierung, Kunststoff Metallisierung oder Metallisierung Kunststoff bezeichnet) verleiht leichten Spritzgussteilen und 3D-Druck-Bauteilen die exakte Optik von massivem, poliertem Metall. Im Werk STANIAX bei Warschau übernehmen wir das Verchromen Kunststoffteile aus ABS, PC, PC/ABS, PMMA, PS, PA sowie Polyolefinen (PP/PE) in Spiegelchrom, edler Goldoptik, Roségold, Kupfer und satiniertem Edelstahl (Inox) auf Basis von 99,99% Aluminium-PVD und getöntem Decklack - bei transparent kalkulierten Plastik verchromen Kosten und ganz ohne die giftigen Säurebäder der klassischen Galvanik.",
+    lead: "Das Kunststoff verchromen (auch als Plastik verchromen, Kunststoffmetallisierung, Kunststoff Metallisierung oder Metallisierung Kunststoff bezeichnet) verleiht leichten Spritzgussteilen und 3D-Druck-Bauteilen die exakte Optik von massivem, poliertem Metall. Im Werk STANIAX bei Warschau übernehmen wir das Verchromen - Kunststoffteile aus ABS, PC, PC/ABS, PMMA, PS, PA sowie Polyolefinen (PP/PE) in Spiegelchrom, edler Goldoptik, Roségold, Kupfer und satiniertem Edelstahl (Inox) auf Basis von 99,99% Aluminium-PVD und getöntem Decklack - bei transparent kalkulierten Plastik verchromen Kosten und ganz ohne die giftigen Säurebäder der klassischen Galvanik.",
     ctaPrimaryLabel: "Kunststoff-Verchromung anfragen →",
     ctaSecondaryLabel: "Kunststoff-Kompatibilitätstabelle prüfen ↓",
     heroImageKey: "plasticMetaHero",
@@ -879,7 +883,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     scopeSection: {
       h2: "Welche Kunststoffe lassen sich verchromen und wie bereiten wir sie vor?",
       intro:
-        "Beim klassischen galvanischen Verchromen kann fast ausschließlich teures Galvanik-ABS in Chromschwefelsäure geätzt werden. Durch das Kunststoff verchromen im PVD-Vakuumverfahren bei STANIAX entfällt diese Einschränkung: Mithilfe physikalisch-chemischer Aktivierung und abgestimmter Haftprimer erzielen wir höchste Schichthaftung (GT 0 / 5B) auf nahezu allen technischen und dekorativen Polymeren.",
+        "Beim klassischen galvanischen Verchromen kann fast ausschließlich teures Galvanik-ABS in Chromschwefelsäure geätzt werden. Durch das Kunststoff verchromen im PVD-Vakuumverfahren bei STANIAX entfällt diese Einschränkung: Mithilfe physikalisch-chemischer Aktivierung und abgestimmter Haftprimer erzielen wir höchste Schichthaftung (Gt 0 nach ISO 2409) auf nahezu allen technischen und dekorativen Polymeren.",
       cardTitle: "Leistungsumfang beim Kunststoff verchromen in unserem Werk",
       cardSubtitle:
         "Von der Flammaktivierung unpolarer Polyolefine (PP/PE) bis zur farbigen UV-Decklackierung",
@@ -978,7 +982,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "MEISTGEWÄHLTER EFFEKT",
           title: "Klassisches Hochglanz-Spiegelchrom auf ABS, PC & PP",
           description:
-            "Makellose silberne Spiegelschicht (>92% Reflexion) als Ersatz für galvanisches Chrom auf KFZ-Emblemen, Leuchtenblenden, Drückerplatten und Verschlüssen.",
+            "Makellose silberne Spiegelschicht (~90-92% Reflexion) als Ersatz für galvanisches Chrom auf KFZ-Emblemen, Leuchtenblenden, Drückerplatten und Verschlüssen.",
           specs: [
             {
               label: "Glanzgrad (60°)",
@@ -998,7 +1002,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           id: "luxury-gold",
-          label: "24K Gold & Roségold",
+          label: "24K-Gold-Optik & Roségold",
           badge: "BEAUTY & LUXUS-VERPACKUNG",
           title:
             "Champagnergold, 24K Gelbgold, Roségold & Kupfer auf Kunststoff",
@@ -1075,7 +1079,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           num: "04",
           title: "Top-Coat-Farbgebung & Haftungsprüfung",
           desc: "Versiegelung mit klarem oder farbigem Decklack (Gold, Kupfer, Schwarzchrom) und anschließender Gitterschnittprüfung nach ISO 2409.",
-          param: "3M-Klebeband- & ISO 2409 5B Test",
+          param: "3M-Klebeband- & Gitterschnittprüfung ISO 2409 (Gt 0)",
         },
       ],
     },
@@ -1133,14 +1137,14 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KOSMETIK & PARFÜMERIE",
           h3: "Verpackungsserie aus ABS & PP in Gold, Violett & Spiegelchrom",
           desc: "Hochglänzender UV-Base-Coat kombiniert mit eingefärbten Top Coats ermöglichte sechs brillante Metallictöne aus einem einzigen Spritzgusswerkzeug.",
-          param: "Spiegelglanz: >95 GU (Messwinkel 60°)",
+          param: "Spiegelglanz in Chromoptik, geprüft nach Referenzmuster",
           imageKey: "colorfulPackaging",
           alt: "Farbige im Vakuum metallisierte Kosmetikverpackungen aus Kunststoff in Gold, Rosa und Chrom",
         },
         {
           badge: "VERSCHLÜSSE & ZERSTÄUBER",
           h3: "Serien-Vakuummetallisierung von Polypropylen-Kappen (PP)",
-          desc: "Nach Flammaktivierung des Polypropylens wurde volle Haftfestigkeit (5B) der Gold- und Silberschicht bis an die Gewindekanten erreicht.",
+          desc: "Nach Flammaktivierung des Polypropylens wurde volle Haftfestigkeit (Gt 0) der gold- und silberfarbenen Aluminium-PVD-Schicht bis an die Gewindekanten erreicht.",
           param: "Serienlos: 50.000+ Stück in identischer Qualität",
           imageKey: "packagingAfter",
           alt: "Goldene und silberne Kunststoffkappen nach der Vakuummetallisierung bei STANIAX",
@@ -1166,11 +1170,11 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Was kostet das Verchromen von Kunststoffteilen?",
-          a: "Wenn Sie Kunststoffteile verchromen lassen (bzw. Plastik verchromen lassen), richten sich die Kunststoff verchromen Kosten in der B2B-Serienfertigung nach der Bauteilgröße (Bestückungsdichte auf der Vakuumtrommel), dem Kunststofftyp und dem Top-Coat-System - bei kleinen Verschlusskappen liegen verchromte Kunststoffteile im Bereich weniger Cent bis Euro. Bei Einzelteilen (z. B. Kühlergrill oder Oldtimer-Blenden) beginnt die individuelle Kalkulation ab ca. 150-250 PLN (35-60 €).",
+          a: "Wenn Sie Kunststoffteile verchromen lassen (bzw. Plastik verchromen lassen), gilt: Kunststoff verchromen - Kosten richten sich in der B2B-Serienfertigung nach der Bauteilgröße (Bestückungsdichte auf der Vakuumtrommel), dem Kunststofftyp und dem Top-Coat-System - bei kleinen Verschlusskappen liegen verchromte Kunststoffteile im Bereich weniger Cent bis Euro. Bei Einzelteilen (z. B. Kühlergrill oder Oldtimer-Blenden) beginnt die individuelle Kalkulation ab ca. 150-250 PLN (35-60 €).",
         },
         {
           q: "Blättert die Chromschicht auf Plastik ab oder nutzt sie sich beim Anfassen ab?",
-          a: "Nein. Eine fachgerecht ausgeführte Vakuummetallisierung mit Base Coat und vernetztem 2K-PUR- oder UV-Top-Coat erreicht die höchste Gitterschnitt-Haftungsklasse GT 0 / 5B nach ISO 2409. Sie blättert nicht ab, läuft durch Handschweiß nicht an und ist im Alltag abriebfest.",
+          a: "Nein. Eine fachgerecht ausgeführte Vakuummetallisierung mit Base Coat und vernetztem 2K-PUR- oder UV-Top-Coat erreicht die höchste Gitterschnitt-Haftungsklasse Gt 0 nach ISO 2409 (entspricht 5B nach ASTM D3359). Sie blättert nicht ab, läuft durch Handschweiß nicht an und ist im Alltag abriebfest.",
         },
         {
           q: "Können Sie auch 3D-gedruckte Teile (SLA, SLS, FDM) verchromen?",
@@ -1189,7 +1193,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     quoteSection: {
       h2: "Angebot für Kunststoff-Verchromung & Metallisierung anfordern",
       intro:
-        "Nennen Sie uns den Kunststofftyp (z. B. ABS, PC, PP), die Abmessungen, den gewünschten Metallfarbton und die Stückzahl. Wir erstellen kurzfristig ein Angebot inkl. Musteroption.",
+        "Kunststoff verchromen lassen: Nennen Sie uns den Kunststofftyp (z. B. ABS, PC, PP), die Abmessungen, den gewünschten Metallfarbton und die Stückzahl. Wir erstellen kurzfristig ein Angebot inkl. Musteroption.",
       projectTypes: [
         "Serien-Kunststoffmetallisierung (Spritzgießerei / OEM)",
         "Kosmetikverpackungen verchromen / vergolden (Kappen, Tiegel)",
@@ -1238,7 +1242,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       "Industrielle Kunststofflackierung bei STANIAX (Polen/EU). Spritzgussteile aus ABS, PC, PP & PA lackieren: Piano Black, Soft-Touch, Matt, Struktur & RAL/NCS.",
     breadcrumbLabel: "Industrielle Kunststofflackierung",
     heroBadge:
-      "2K-Polyurethan-, Acryl-, Soft-Touch- & UV-Lacksysteme · Haftklasse 5B (ISO 2409)",
+      "2K-Polyurethan-, Acryl-, Soft-Touch- & UV-Lacksysteme · Haftung Gt 0 (ISO 2409)",
     h1: "Industrielle Kunststofflackierung & Beschichtung von Spritzgussteilen",
     lead: "Die professionelle Kunststofflackierung (Kunststoff Lackierung inklusive abgestimmtem Haftgrund für Kunststoff Lackierung) verleiht rohen Spritzgussteilen einen homogenen Farbton, eine edle Haptik sowie hohe Beständigkeit gegen Kratzer, UV-Strahlung und Chemikalien. In der Industrielackiererei STANIAX in Józefów bei Warschau lackieren wir Bauteile aus ABS, PC, PP, PA, PS und PMMA - von tiefglänzendem Piano Black über samtigen Soft-Touch-Lack bis hin zu Feinstruktur- und Metallic-Oberflächen.",
     ctaPrimaryLabel: "Kunststofflackierung anfragen →",
@@ -1264,7 +1268,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       {
         value: 5,
         suffix: "B",
-        label: "Haftfestigkeit nach ISO 2409",
+        label: "Haftung nach ASTM D3359 (Gt 0 nach ISO 2409)",
         detail:
           "Höchste Gitterschnitt-Haftungsklasse auf technischen Polymeren und aktivierten Polyolefinen",
       },
@@ -1333,7 +1337,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         subSections: [
           {
             h3: "Farbgleichheit bei Multimaterial-Baugruppen (ABS + PP + Aluminium)",
-            body: "Moderne Hausgeräte, Leuchten oder Elektronikprodukte bestehen oft aus mehreren Bauteilen unterschiedlicher Werkstoffe. Eine Einfärbung im Kunststoffgranulat führt immer zu sichtbaren Farbunterschieden (Metamerie). Durch das Lackieren aller Sichtteile mit demselben Decklacksystem bei STANIAX erzielen wir 100% identische Farbe und Mattierung über das gesamte Produkt.",
+            body: "Moderne Hausgeräte, Leuchten oder Elektronikprodukte bestehen oft aus mehreren Bauteilen unterschiedlicher Werkstoffe. Eine Einfärbung im Kunststoffgranulat führt häufig zu sichtbaren Farbunterschieden. Durch das Lackieren aller Sichtteile mit demselben Decklacksystem bei STANIAX erzielen wir 100% identische Farbe und Mattierung über das gesamte Produkt.",
             bullets: [
               "Farbtonkontrolle nach RAL, NCS, Pantone und physischen Kunden-Grenzmustern.",
               "1-, 2- und 3-Schicht-Aufbauten (Haftprimer + Farb-/Metallicbasis + 2K-/UV-Klarlack).",
@@ -1479,7 +1483,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       steps: [
         {
           num: "01",
-          title: "Chemische Reinigung, Maskierung & Entelektrisierung",
+          title: "Chemische Reinigung, Maskierung & Ionisierung",
           desc: "Entfernung von Trennmittelspuren, Abdecken von Rastnasen/Kontakten und Neutralisierung statischer Ladungen mittels Ionisationsluft.",
           param: "Staubfreie Ionisationsvorbereitung",
         },
@@ -1487,7 +1491,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           num: "02",
           title: "Auftrag von Haftvermittler / Kunststoffprimer",
           desc: "Bei PP, PE, PA und Blends applizieren wir einen abgestimmten Haftpromoter für eine dauerhafte chemische Verankerung.",
-          param: "Haftklasse 5B nach ISO 2409",
+          param: "Haftung Gt 0 nach ISO 2409",
         },
         {
           num: "03",
@@ -1557,7 +1561,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "SONDERFARBTÖNE & HOCHGLANZ",
           h3: "Serie komplexer ABS/PC-Spritzgussteile in Hochglanz",
           desc: "Makelloser Lackverlauf auf dreidimensional geformten Kunststoffteilen ohne Läufer oder Staubeinschlüsse.",
-          param: "Glanzgrad: 94 GU · Haftung 5B",
+          param: "Glanzgrad: 94 GU · Haftung Gt 0",
           imageKey: "plasticPaint1",
           alt: "Hochglanzlackierte Kunststoffbauteile im Werk STANIAX",
         },
@@ -1573,7 +1577,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "UV-SCHUTZLACKIERUNG",
           h3: "UV-stabilisierter Decklack auf Polycarbonat- & ABS-Komponenten",
           desc: "Dauerhafter Schutz vor Vergilbung und Witterungseinflüssen für außenliegende Kunststoffteile.",
-          param: "Geprüft im UV- und Feuchtekammertest",
+          param: "Geprüft auf Haftung, Glanzgrad und Farbton",
           imageKey: "plasticPaint3",
           alt: "Fertige Kunststoffkomponenten mit UV-Schutzlackierung bei STANIAX",
         },
@@ -1643,7 +1647,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           path: "/de/glas-und-keramiklackierung",
           anchorText:
-            "Glaslackierung & Keramikbeschichtung (Ombre, Frost, Flakons)",
+            "Glaslackierung & Keramiklackierung (Ombre, Frost, Flakons)",
           badge: "GLAS & VERPACKUNG",
           desc: "Dekorative und UV-schützende Einbrennlackierungen auf Flakons, Flaschen und Gläsern.",
         },
@@ -1663,7 +1667,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
     breadcrumbLabel: "Glas- & Keramiklackierung",
     heroBadge:
       "Thermische Einbrennhärtung bis 180°C + UV · Alkohol- & Abfülllinienfest",
-    h1: "Glaslackierung & Keramikbeschichtung für Flakons, Flaschen und Tiegel",
+    h1: "Glaslackierung & Keramiklackierung für Flakons, Flaschen und Tiegel",
     lead: "Die spezialisierte Glas- und Keramiklackierung (industrielle Glas Lackierung) bei STANIAX verwandelt standardisiertes Klarglas - Parfümflakons, Spirituosenflaschen, Kosmetiktiegel, Leuchtengläser und Kerzengefäße - in unverwechselbare Markenverpackungen. Wir realisieren deckende RAL-/Pantone-Lackierungen, transparente Einfärbungen, fließende Ombre-Farbverläufe, säurefreie Mattierungen (Frost-Effekt), Soft-Touch-Glas sowie spiegelnde PVD-Metallisierungen.",
     ctaPrimaryLabel: "Glas- & Keramiklackierung anfragen →",
     ctaSecondaryLabel: "Dekorative Glaseffekte entdecken ↓",
@@ -1869,7 +1873,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: "01",
           title: "Thermisch-chemische Wäsche & Flammaktivierung",
-          desc: "Entfernung der Hüttengleitbeschichtung (Cold-End-Coating), Staub und Fett sowie anschließende Flammaktivierung der Silikatoberfläche.",
+          desc: "Entfernung der Kaltendvergütung (Cold-End-Coating), Staub und Fett sowie anschließende Flammaktivierung der Silikatoberfläche.",
           param: "Restlose Entfernung von Hüttenwachsen",
         },
         {
@@ -1911,7 +1915,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         "Säurefreies Glas-Frosten (Satin-Eisglas)",
         "Transparente Pantone- & RAL-Glaslackierung",
         "Haptische Soft-Touch-Lacke auf Flakons",
-        "Vakuumvergoldung & Verchromung von Flaschen",
+        "Metallisierung von Flaschen in Gold- und Chromoptik",
         "FEA-Mündungsmaskierung & Füllstand-Sichtfenster",
         "Siebdruck- & Heißfolienpräge-kompatibel",
         "Transportsichere Verpackung in Karton-Gefachen",
@@ -1920,14 +1924,14 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: "PARFÜMERIE & KOSMETIKMARKEN",
           h3: "Individuelle Flakons & Tiegel schon ab kleinen Serien",
-          body: "Umgehen Sie Mindestmengen von 200.000 Stück in der Glashütte. Liefern Sie Standard-Klarglas an - wir veredeln es in Ihrem Wunsch-Pantone, Ombre, Frost oder 24K Gold.",
+          body: "Umgehen Sie Mindestmengen von 200.000 Stück in der Glashütte. Liefern Sie Standard-Klarglas an - wir veredeln es in Ihrem Wunsch-Pantone, Ombre, Frost oder 24K-Gold-Optik.",
           spec: "Express-Vorserienbemusterung in 2-3 Werktagen",
         },
         {
           badge: "SPIRITUOSEN- & GETRÄNKEINDUSTRIE",
           h3: "Flaschenveredelung für Sondereditionen & Premium-Marken",
           body: "Wir lackieren und metallisieren Wodka-, Gin-, Likör- und Sektflaschen mit geprüfter Eiswasserfestigkeit (Ice-Bucket-Test) und Abriebschutz.",
-          spec: "Freibleibende Sichtfenster und Etikettenfelder möglich",
+          spec: "Frei bleibende Sichtfenster und Etikettenfelder möglich",
         },
         {
           badge: "KERZEN, LEUCHTEN & KERAMIK",
@@ -1954,7 +1958,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "OMBRE-VERLÄUFE & TRANSPARENTLACK",
           h3: "Fließende Farbverläufe auf konturierten Glasverpackungen",
           desc: "Thermisch eingebrannter organischer Glaslack mit kristallklarer Farbtiefe ohne Schleier oder Orangenhaut.",
-          param: "Haftung nach Wasserlagerung: 5B (ISO 2409)",
+          param: "Haftung nach Wasserlagerung: Gt 0 (ISO 2409)",
           imageKey: "glassPaint2",
           alt: "Glasverpackungen mit Ombre-Farbverlauf und transparenter Lackierung bei STANIAX",
         },
@@ -2051,7 +2055,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       "Industrielle Spritzlackierung (Nasslackierung) und Industrielackierung bei STANIAX. Metalle, Alu-/ZnAl-Druckguss, Kunststoffe & Komposite in RAL und NCS.",
     breadcrumbLabel: "Spritzlackierung & Industrielackierung",
     heroBadge:
-      "Industrielle Nasslackiererei · 213 RAL-Classic-Töne + NCS · Metall & Kunststoff",
+      "Industrielle Nasslackiererei · 216 RAL-Classic-Töne + NCS · Metall & Kunststoff",
     h1: "Industrielle Spritzlackierung & Nasslackierung in RAL und NCS",
     lead: "Die Industrielackiererei STANIAX in Józefów bei Warschau bietet präzise Spritzlackierung (Nasslackierung) für Metallbauteile, Aluminium- und Zinkdruckguss (ZnAl), Faserverbundwerkstoffe, technische Kunststoffe sowie MDF. Im Gegensatz zur Hochtemperatur-Pulverbeschichtung ermöglicht unsere Nasslackiertechnik die Beschichtung hitzeempfindlicher Baugruppen, liefert glatte Class-A-Oberflächen ohne Orangenhaut und garantiert 100% identische RAL-, NCS- oder Pantone-Farbtöne auf Metall- und Kunststoffteilen.",
     ctaPrimaryLabel: "Spritzlackierung anfragen →",
@@ -2061,7 +2065,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
       "Industrielle Spritzlackierung technischer Bauteile in der Lackierkabine von STANIAX",
     metrics: [
       {
-        value: 213,
+        value: 216,
         label: "RAL-Classic-Standardfarben",
         detail:
           "Plus 1.950 NCS-Farbtöne, Pantone-Abmusterung und individuelle Farbrezeptierung",
@@ -2148,7 +2152,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
             body: "Nichteisenmetalle und Edelstahl bilden passive Oxidschichten, auf denen Standardlacke nicht haften. Unser Vorbehandlungsprozess umfasst:",
             bullets: [
               "Mehrstufige chemische Entfettung und mechanisches Anschleifen/Strahlen zur Oberflächenaktivierung.",
-              "Zweikomponentige Epoxidgrundierungen (2K-EP) und Reaktivprimer (Wash Primer) für Korrosionsschutzklassen C2-C4 und Haftwert 5B.",
+              "Zweikomponentige Epoxidgrundierungen (2K-EP) und Reaktivprimer (Wash Primer) für besseren Korrosionsschutz und Haftung (Prüfung nach ISO 2409).",
               "Spritzfüller-Ausgleich von Gussporen und Schleifspuren auf Aluguss und GFK-Laminaten vor dem Decklackauftrag.",
             ],
           },
@@ -2213,7 +2217,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           num: "02",
           title: "Korrosionsschutz- / Haftgrundierung (2K-EP / Wash Primer)",
           desc: "Applikation von 2K-Epoxidgrundierung, Reaktivprimer oder Füller passend zu Stahl, Aluminium, ZnAl-Guss, Komposit oder Kunststoff.",
-          param: "Korrosionsschutz & Haftung 5B",
+          param: "Korrosionsschutz & Haftung nach ISO 2409",
         },
         {
           num: "03",
@@ -2283,7 +2287,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
           badge: "INDUSTRIEGEHÄUSE",
           h3: "2K-PUR-Spritzlackierung von technischen Druckgussgehäusen",
           desc: "Mehrschichtiger Epoxid-Polyurethan-Aufbau auf Metallguss mit präziser Abdeckung aller Gewindedom- und Flanschflächen.",
-          param: "Gesamtschichtdicke DFT: 55 µm · Haftung 5B",
+          param: "Gesamtschichtdicke DFT: 55 µm · Haftung Gt 0",
           imageKey: "sprayPaint1",
           alt: "Industrielle Spritzlackierung technischer Gehäuse und Gussteile bei STANIAX",
         },
@@ -2362,7 +2366,7 @@ export const SERVICES_DE: Record<ServiceId, ServiceLocaleContent> = {
         {
           path: "/de/glas-und-keramiklackierung",
           anchorText:
-            "Glaslackierung & Keramikbeschichtung - Ombre, Frost & Flakons",
+            "Glaslackierung & Keramiklackierung - Ombre, Frost & Flakons",
           badge: "GLAS & KERAMIK",
           desc: "Thermisch eingebrannte Dekor- und Schutzlacke auf Glas und Keramik.",
         },

@@ -47,7 +47,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       specs: [
         { parameter: 'Obsługiwane systemy projektorów', value: 'Hella E55 / Intemo, Valeo, Bosch AL, ZKW, Koito (Toyota/Lexus)' },
         { parameter: 'Materiały czaszy odbłyśnika', value: 'Duroplast BMC, odlew magnezowy/Al, tłoczona stal, poliwęglan PC-HT' },
-        { parameter: 'Parametry optyczne po PVD', value: '>92% refleksyjności kierunkowej · ostra granica światłocienia ECE' },
+        { parameter: 'Parametry optyczne po PVD', value: '~90-92% refleksyjności kierunkowej · ostra granica światłocienia ECE' },
         { parameter: 'Odporność cieplna nad żarnikiem', value: '200-220 °C w strefie łuku D1S / D2S / D3S / D4S oraz H7' },
         { parameter: 'Cena i trwałość STANIAX', value: 'Od 150-260 zł/szt. (dostarczone odbłyśniki) · trwałość 3-5 lat' },
       ],
@@ -55,11 +55,11 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         {
           heading: 'Wypalony odbłyśnik soczewki: dlaczego sama wymiana żarników Xenon nie pomaga?',
           paragraphs: [
-            'Kierowcy zlecający hasła „regeneracja lamp xenon” lub „wypalony odbłyśnik” często wcześniej kupują komplet drogich żarników D1S/D2S i ze zdziwieniem odkrywają, że światła mijania nadal nie oświetlają mokrej jezdni. Przyczyną jest degradacja lustrzanej warstwy w górnej części czaszy soczewki - dokładnie tam, gdzie skupia się największa temperatura łuku elektrycznego i promieniowanie UV.',
+            'Kierowcy wpisujący hasła „regeneracja lamp xenon” lub „wypalony odbłyśnik” często wcześniej kupują komplet drogich żarników D1S/D2S i ze zdziwieniem odkrywają, że światła mijania nadal nie oświetlają mokrej jezdni. Przyczyną jest degradacja lustrzanej warstwy w górnej części czaszy soczewki - dokładnie tam, gdzie skupia się największa temperatura łuku elektrycznego i promieniowanie UV.',
             'Szczególnie podatne na zmatowienie są fabryczne projektory Koito (Toyota Avensis T25/T27, Lexus IS/RX), Valeo (VW Passat B6, Audi A4/Q7), Hella E55 (Audi A6 C6, BMW E60/E65, Mercedes W211) oraz ZKW. Napylanie świeżego aluminium PVD w komorze STANIAX całkowicie eliminuje brązowy nalot i przywraca fabryczny zasięg wiązki.',
           ],
           bullets: [
-            'Zachowanie 100% fabrycznej homologacji ECE oraz mechanizmów skrętnych AFS / Dynamic',
+            'Zachowanie oryginalnego reflektora z oznaczeniami homologacji ECE oraz mechanizmów skrętnych AFS / Dynamic',
             'Czyszczenie optyczne dostarczonej szklanej soczewki z mlecznego osadu przed montażem w warsztacie',
             'Bezpieczna wysyłka samych wymontowanych projektorów kurierem z całej Polski do Józefowa',
           ],
@@ -92,7 +92,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         },
         {
           q: 'Czy po regeneracji lampa przejdzie przegląd na Stacji Kontroli Pojazdów?',
-          a: 'Tak, zachowujesz oryginalną homologację lampy i uzyskujesz wzorcową granicę światłocienia na przyrządzie diagnostycznym.',
+          a: 'Zachowujesz oryginalny reflektor i jego geometrię, więc na przyrządzie diagnostycznym wraca wyraźna granica światłocienia. Ostateczną ocenę wydaje diagnosta po ustawieniu świateł.',
         },
       ],
       relatedLinks: [
@@ -118,7 +118,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       specs: [
         { parameter: 'Projector Systems Serviced', value: 'Hella E55 / Intemo, Valeo, Bosch AL, ZKW, Koito (Toyota/Lexus)' },
         { parameter: 'Reflector Substrates', value: 'BMC thermoset, Mg/Al die-casting, stamped steel, optical PC-HT' },
-        { parameter: 'Optical Output After PVD', value: '>92% specular reflectance · crisp ECE / MOT cutoff line' },
+        { parameter: 'Optical Output After PVD', value: '~90-92% specular reflectance · crisp ECE cutoff line' },
         { parameter: 'Arc-Zone Heat Resistance', value: '200-220 °C continuous above D1S / D2S / D3S / H7 bulbs' },
         { parameter: 'Rate & Durability', value: 'From €45-€68 / bowl · 3-5 year industrial PVD durability' },
       ],
@@ -130,7 +130,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
             'STANIAX restores thousands of Hella, Valeo, ZKW, and Koito bowls (including Toyota Avensis T25/T27, Audi A6, BMW E60/E65, and Mercedes projectors) inside industrial high-vacuum chambers, returning showroom road illumination without altering OEM electronics.',
           ],
           bullets: [
-            'Preserves 100% ECE homologation and dynamic cornering AFS actuators',
+            'Keeps the original housing with ECE markings and the dynamic cornering AFS actuators',
             'Eliminates internal outgassing fog on glass projector lenses',
             'Fast EU parcel turnaround for loose projector bowls sent by workshops',
           ],
@@ -170,7 +170,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         },
         {
           q: 'Will restored bowls pass MOT / TÜV beam alignment checks?',
-          a: 'Yes, original geometry and >92% specular reflectivity produce a factory-sharp beam cutoff.',
+          a: 'The original geometry is kept and the mirror layer reflects about 90-92% of light again, which gives a sharp beam cutoff. The inspection result itself depends on your national rules and on correct headlight alignment.',
         },
       ],
       relatedLinks: [
@@ -184,19 +184,19 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
     de: {
       metaTitle: 'Bi-Xenon Linsen & LED Scheinwerfer bedampfen | STANIAX',
       metaDesc:
-        'Verbrannte Bi-Xenon-Reflektoren (Hella, Valeo, Bosch, Koito) & LED-Scheinwerfer neu bedampfen: >92 % Al-99,99-%-Spiegel, HU/TÜV-konform & 3-5 Jahre Haltbarkeit.',
+        'Verbrannte Bi-Xenon-Reflektoren (Hella, Valeo, Bosch, Koito) & LED-Scheinwerfer neu bedampfen: ~90-92 % Reflexion, klare Hell-Dunkel-Grenze, 3-5 Jahre.',
       badge: 'Kfz-Optik: Bi-Xenon / LED / H7',
       polymerCode: 'BMC / Magnesium / Stahl / PC-HT',
-      h1: 'Bi-Xenon-Projektorlinsen und LED-Scheinwerfer-Reflektoren neu bedampfen',
+      h1: 'Scheinwerfer bedampfen: Bi-Xenon- und LED-Reflektoren neu verspiegeln',
       subtitle:
         'Industrielle 99,99-%-Aluminium-Vakuumbedampfung mit UV-Schutzschicht für blinde Hella-, Valeo-, Bosch-AL-, ZKW- und Koito-Reflektoren.',
       directAnswerQuestion: 'Wie lässt man verbrannte Bi-Xenon-Projektorreflektoren und LED-Spiegelschalen fachgerecht neu verspiegeln?',
       directAnswer:
-        'Verbrannte Reflektorschalen aus BMC-Duroplast, Magnesiumguss, Stahl oder PC-HT werden bei STANIAX schonend entschichtet, mit einem bis 220 °C stabilen Hitzeschutzprimer geglättet, im Hochvakuum (10⁻⁴ mbar) mit 99,99 % Reinaluminium bedampft und mit UV-Schutzlack versiegelt - für >92 % Werksreflexion binnen 5-7 Werktagen.',
+        'Verbrannte Reflektorschalen aus BMC-Duroplast, Magnesiumguss, Stahl oder PC-HT werden bei STANIAX schonend entschichtet, mit einem bis 220 °C stabilen Hitzeschutzprimer geglättet, im Hochvakuum (10⁻⁴ mbar) mit 99,99 % Reinaluminium bedampft und mit UV-Schutzlack versiegelt - für ~90-92 % Lichtreflexion binnen 5-7 Werktagen.',
       specs: [
         { parameter: 'Unterstützte Projektorsysteme', value: 'Hella E55 / Intemo, Valeo, Bosch AL, ZKW, Koito (Toyota/Lexus)' },
         { parameter: 'Reflektor-Grundwerkstoffe', value: 'Duroplast BMC, Mg-/Al-Druckguss, Tiefziehstahl, PC-HT' },
-        { parameter: 'Lichtwerte nach PVD-Prozess', value: '>92 % gerichtete Spiegelreflexion · scharfe HU/TÜV-Hell-Dunkel-Grenze' },
+        { parameter: 'Lichtwerte nach PVD-Prozess', value: '~90-92 % gerichtete Spiegelreflexion · scharfe Hell-Dunkel-Grenze' },
         { parameter: 'Temperaturfestigkeit über Brenner', value: '200-220 °C dauerhaft für D1S / D2S / D3S / H7' },
         { parameter: 'Richtpreis & Haltbarkeit', value: 'Ca. 48-72 € je Projektor · 3-5 Jahre Haltbarkeit' },
       ],
@@ -206,11 +206,11 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           paragraphs: [
             'Wenn Bi-Xenon-Scheinwerfer nachts kaum noch die Straße ausleuchten, bringt selbst ein neuer Marken-Xenonbrenner selten Besserung: Direkt über dem Lichtbogen ist die werkseitige Aluminiumschicht durch jahrelange Hitze mattbraun verbrannt.',
             'Indem Kfz-Werkstätten und Fahrzeughalter den originalen Reflektor neu verspiegeln lassen, bleibt die komplette Fahrzeugsensorik samt Kurvenlicht (AFS) unverändert erhalten. Besonders häufig bearbeiten wir Hella-E55-, Valeo-, ZKW- sowie Koito-Projektoren (u. a. Audi A6, BMW E60/E65, VW Passat, Toyota Avensis T25/T27).',
-            'Vor der Rücksendung nach Deutschland oder Österreich wird jede Spiegelschale im Prüffeld unter gerichtetem Prüflightspektrum kontrolliert und einzeln in antistatischen Schaumhüllen verpackt.',
+            'Vor der Rücksendung nach Deutschland oder Österreich wird jede Spiegelschale im Prüffeld unter gerichtetem Prüflicht kontrolliert und einzeln in antistatischen Schaumhüllen verpackt.',
           ],
           bullets: [
-            '100 % Erhalt der ECE-Bauartgenehmigung für die deutsche HU/TÜV-Prüfung',
-            'Kein inneres Beschlagen der Glaslinse dank lösemittelfreier Vakuumpassivierung',
+            'Originalgehäuse mit ECE-Prüfzeichen bleibt erhalten',
+            'Kein Ausgasen auf die Glaslinse dank ausgehärteter UV-Schutzversiegelung',
             'Attraktive B2B-Staffelpreise für Kfz-Betriebe und Scheinwerfer-Aufbereiter',
           ],
         },
@@ -251,7 +251,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         },
         {
           q: 'Besteht das Fahrzeug danach problemlos die Hauptuntersuchung (TÜV/DEKRA)?',
-          a: 'Ja, da Originalgehäuse und Brennpunktgeometrie unverändert bleiben, liefert der Scheinwerfer wieder ein exaktes Prüfprotokoll.',
+          a: 'Originalgehäuse und Brennpunktgeometrie bleiben unverändert, und die Hell-Dunkel-Grenze ist wieder klar. Ein Prüfergebnis können wir nicht garantieren: Ob die Instandsetzung zulässig ist (Bauartgenehmigung nach § 22a StVZO), klären Sie bitte vorab mit TÜV oder DEKRA.',
         },
       ],
       relatedLinks: [
@@ -289,7 +289,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
           heading: 'Spójność kolorystyczna nakrętki z tworzywa i szklanego flakonu na jednej półce',
           paragraphs: [
             'Największym wyzwaniem marek kosmetycznych jest utrzymanie identycznego odcienia złota lub różowego złota pomiędzy polipropylenową nasadką a szklanym korpusem słoika czy butelki. Ponieważ w zakładzie STANIAX realizujemy zarówno metalizację tworzyw sztucznych, jak i lakierowanie szkła pod jednym dachem, dobieramy receptury pigmentowe z wysoką powtarzalnością między nakrętką a flakonem.',
-            'Zastosowanie lakierów utwardzanych promieniowaniem UV eliminuje emisję LZO i pozwala zachować nieskazitelną czystość gwintów wewnętrznych, dzięki czemu nasadki zamykają się na automatycznych liniach rozlewniczych z fabrycznym momentem dokręcania.',
+            'Zastosowanie lakierów utwardzanych promieniowaniem UV ogranicza emisję LZO i pozwala zachować nieskazitelną czystość gwintów wewnętrznych, dzięki czemu nasadki zamykają się na automatycznych liniach rozlewniczych z fabrycznym momentem dokręcania.',
           ],
           bullets: [
             'Pełna zgodność z europejskimi wymogami REACH i RoHS (zero sześciowartościowego chromu Cr6+)',
@@ -320,7 +320,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
       faq: [
         {
           q: 'Czy powłoka PVD na nakrętce perfum nie ściera się od alkoholu?',
-          a: 'Nie - stosujemy wysoko usieciowane lakiery nawierzchniowe UV i silanowe certyfikowane na odporność wobec 96% etanolu oraz kompozycji zapachowych.',
+          a: 'Nie - stosujemy wysoko usieciowane lakiery nawierzchniowe UV i silanowe sprawdzane pod kątem odporności na 96% etanol oraz kompozycji zapachowych.',
         },
         {
           q: 'Czy na metalizowanym wieczku można wykonać nadruk logo lub hot-stamping?',
@@ -437,7 +437,7 @@ export const SUBSTRATES_WAVE2: Record<Wave2SubstrateId, Record<Lang, SubstrateLo
         { parameter: 'Veredelte Packmittel', value: 'Parfümkappen, Zerstäuberringe, Cremetiegel, Airless-Spender, Lippenstifthülsen' },
         { parameter: 'Verarbeitete Substrate', value: 'Monomaterial-PP & rPP, ABS, SAN, PETG sowie Weiß- und Opalglas' },
         { parameter: 'Oberflächendesigns', value: 'Hochglanz-Chrom, Gold, Champagner, Roségold, Satin-Frost, Ombré' },
-        { parameter: 'Beständigkeiten', value: '96 % Parfümethanol, ätherische Öle, Kartonabrieb & Klimatest' },
+        { parameter: 'Beständigkeiten', value: '96 % Parfümethanol, ätherische Öle, Kartonabrieb' },
         { parameter: 'Serienleistung & QS', value: 'Hohe Packungsdichte auf Drehgestellen · strenge Chargen-Farbkonstanz' },
       ],
       sections: [

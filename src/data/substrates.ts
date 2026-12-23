@@ -215,7 +215,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         { label: 'Compare: PVD vs Electroplating', path: '/en/compare/vacuum-metallization-vs-electroplating' },
         { label: 'Service: Plastic Chrome Plating', path: '/en/plastic-chrome-plating' },
         { label: 'Service: Plastic Parts Painting', path: '/en/plastic-parts-painting' },
-        { label: 'Gallery: 115+ PVD & Spray Projects', path: '/en/gallery' },
+        { label: 'Gallery: 129 PVD & Spray Projects', path: '/en/gallery' },
       ],
       breadLabel: 'ABS Plastics',
     },
@@ -292,7 +292,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Ist die Beschichtung beständig gegen Handcreme und Reiniger?',
-          a: 'Ja, UV-vernetzte Decklacke erfüllen gängige Automobil- und Kosmetiknormen gegen Handfett, Ethanol und Milchreste.',
+          a: 'Ja, UV-vernetzte Decklacke sind beständig gegen Handcreme, Ethanol und übliche Reinigungsmittel.',
         },
         {
           q: 'Können auch Muster vor dem Serienanlauf getestet werden?',
@@ -313,7 +313,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     pl: {
       metaTitle: 'Metalizacja poliwęglanu PC i Ultem PVD | STANIAX',
       metaDesc:
-        'Metalizacja PVD poliwęglanu PC, BMC i Ultem PEI w STANIAX: odbłyśniki do 220 °C, bez odgazowania w próżni, odbicie >92% oraz twarde lakiery ochronne UV.',
+        'Metalizacja PVD poliwęglanu PC, BMC i Ultem PEI w STANIAX: odbłyśniki do 220 °C, bez odgazowania w próżni, odbicie ~90-92% oraz twarde lakiery ochronne UV.',
       badge: 'Matryca materiałów: PC / PEI Ultem / BMC',
       polymerCode: 'PC / PEI Ultem / BMC',
       h1: 'Metalizacja poliwęglanu PC, Ultem PEI i tworzyw termoodpornych',
@@ -324,7 +324,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Poliwęglan PC i polieteroimid Ultem PEI chłoną wilgoć, co powoduje mgłę i pęcherze przy szybkim obniżaniu ciśnienia w komorze. W STANIAX stosujemy kontrolowane dosuszanie, primer termostabilny do 220 °C oraz wysokopróżniową metalizację Al 99,99% z pasywacją UV - uzyskując odbicie kierunkowe powyżej 92% bez efektu tęczowania.',
       specs: [
         { parameter: 'Obsługiwane polimery optyczne/HT', value: 'Poliwęglan PC, PC-HT, Ultem PEI, PSU, PPS, termoutwardzalne BMC' },
-        { parameter: 'Maksymalna stabilność powłoki', value: 'Do 135 °C (PC-HT) oraz 200-220 °C na podłożach PEI / BMC / metal' },
+        { parameter: 'Maksymalna stabilność powłoki', value: 'Do 135 °C (PC-HT), do 220 °C na BMC i metalu; PEI po próbie technologicznej' },
         { parameter: 'Współczynnik odbicia optyki', value: 'Wysoki współczynnik odbicia w paśmie widzialnym (Al PVD + warstwa ochronna)' },
         { parameter: 'Ochrona zewnętrzna dla kloszy PC', value: 'Twardy lakier UV hamujący żółknięcie i ścieranie poliwęglanu' },
         { parameter: 'Kontrola odgazowania', value: 'Wstępne kondycjonowanie i dedykowana bariera podkładowa' },
@@ -338,8 +338,8 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           ],
           bullets: [
             'Powłoki o wysokiej czystości bez kraterów w strefie wlewu i żeber usztywniających',
-            'Ochrona przeciwodblaskowa lub lustrzana (>92% Al) zgodnie ze specyfikacją oprawy',
-            'Przejście przez testy szoku termicznego od -40 °C do +150 °C na elementach automotive',
+            'Ochrona przeciwodblaskowa lub lustrzana (~90-92% Al) zgodnie ze specyfikacją oprawy',
+            'Testy szoku termicznego według specyfikacji klienta, w laboratorium zewnętrznym',
           ],
         },
         {
@@ -363,7 +363,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Jak unikacie zjawiska rozpuszczenia poliwęglanu przez lakier bazowy?',
-          a: 'Stosujemy bezagresywne rozcieńczalniki i systemy UV o minimalnej zawartości wolnych rozpuszczalników, dopasowane specjalnie do wrażliwości chemicznej PC.',
+          a: 'Stosujemy łagodne rozcieńczalniki i systemy UV o minimalnej zawartości wolnych rozpuszczalników, dopasowane specjalnie do wrażliwości chemicznej PC.',
         },
         {
           q: 'Czy można metalizować częściowo - zostawiając przezroczyste okienko świetlne na PC?',
@@ -385,7 +385,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     en: {
       metaTitle: 'Polycarbonate PC & Ultem PVD Metallization | STANIAX',
       metaDesc:
-        'Vacuum metallization of polycarbonate (PC), PC-HT, BMC, and Ultem PEI at STANIAX: >92% optical reflectance up to 220°C, outgassing control & UV hard-coats.',
+        'Vacuum metallization of polycarbonate (PC), PC-HT, BMC, and Ultem PEI at STANIAX: ~90-92% optical reflectance, outgassing control & UV hard-coats.',
       badge: 'Substrate Matrix: PC / PEI Ultem / BMC',
       polymerCode: 'PC / PC-HT / Ultem PEI',
       h1: 'Vacuum Metallization & UV Coating of Polycarbonate (PC) & PEI',
@@ -393,10 +393,10 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Outgassing-controlled aluminum PVD for automotive lighting optics, technical polymer housings, LED luminaires, and UV-protected lenses.',
       directAnswerQuestion: 'How is polycarbonate (PC) and Ultem PEI metallized without vacuum hazing or solvent crazing?',
       directAnswer:
-        'Polycarbonate and high-temp Ultem PEI absorb ambient moisture that causes cloudy aluminum bloom inside a vacuum chamber. STANIAX performs pre-conditioning degassing, applies non-aggressive UV or high-temp barrier primers (up to 220 °C on PEI/BMC), deposits 99.99% aluminum (>92% reflectance), and seals optics with a protective topcoat.',
+        'Polycarbonate and high-temp Ultem PEI absorb ambient moisture that causes cloudy aluminum bloom inside a vacuum chamber. STANIAX performs pre-conditioning degassing, applies non-aggressive UV or high-temp barrier primers (up to 220 °C on PEI/BMC), deposits 99.99% aluminum (~90-92% reflectance), and seals optics with a protective topcoat.',
       specs: [
         { parameter: 'High-Spec Resins', value: 'Optical PC, High-Temp PC-HT, Ultem PEI, PSU, thermoset BMC' },
-        { parameter: 'Thermal Service Rating', value: 'Up to 135 °C (PC-HT) and 200-220 °C on PEI/BMC reflectors' },
+        { parameter: 'Thermal Service Rating', value: 'Up to 135 °C (PC-HT), up to 220 °C on BMC; PEI confirmed by trial' },
         { parameter: 'Specular Light Return', value: 'High mirror reflectance with PVD aluminum + protective barrier' },
         { parameter: 'Clear Polycarbonate Shield', value: 'Industrial abrasion- & UV-resistant hard clearcoat' },
         { parameter: 'Chamber Control', value: 'Pre-bake moisture conditioning + antistatic ionization' },
@@ -411,13 +411,13 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           bullets: [
             'Clean optical gates without silvery burn around ribs and bosses',
             'Selective masking shields transparent light guides or sensor windows',
-            'Validated -40 °C to +150 °C automotive thermal shock stability',
+            'Thermal shock testing to customer specification in an external laboratory',
           ],
         },
         {
           heading: 'Reflector Protective Topcoats vs Exterior Lens UV Hard-Coats',
           paragraphs: [
-            'Internal projector optics require bare-metal reflectance (>92%) coupled with corrosion shielding from headlamp condensation - achieved cleanly via ultra-thin protective topcoat sealing. Exposed polycarbonate housings and lenses receive thicker UV-crosslinked clearcoats blocking road abrasion and yellowing.',
+            'Internal projector optics require bare-metal reflectance (~90-92%) coupled with corrosion shielding from headlamp condensation - achieved cleanly via ultra-thin protective topcoat sealing. Exposed polycarbonate housings and lenses receive thicker UV-crosslinked clearcoats blocking road abrasion and yellowing.',
             'Our tooling department fabricates custom silicone shields so complex PC-HT headlamp bezels and light-guide frames receive razor-sharp transitions between high-reflection PVD zones and low-gloss black anti-glare surfaces in a single integrated production flow.',
             'Before serial release, sample moldings from each polycarbonate or PEI tool cavity are evaluated for residual molding stress, cross-cut tape adhesion per PN-EN ISO 2409, dry-film thickness (DFT), and visual mirror clarity under collimated inspection lighting. Parts should be molded without silicone release sprays and packed in dust-free dividers so high-vacuum aluminum deposition achieves uniform ~90-92% visible reflectance across multi-thousand-piece lighting runs.',
           ],
@@ -458,7 +458,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
     de: {
       metaTitle: 'Polycarbonat PC & Ultem PVD-Metallisierung | STANIAX',
       metaDesc:
-        'Vakuummetallisierung von Polycarbonat (PC), PC-HT, BMC und Ultem PEI bei STANIAX: >92 % Lichtreflexion bis 220 °C, Entgasungskontrolle und UV-Hartlack.',
+        'Vakuummetallisierung von Polycarbonat (PC), PC-HT, BMC und Ultem PEI bei STANIAX: ~90-92 % Lichtreflexion bis 220 °C, Entgasungskontrolle und UV-Hartlack.',
       badge: 'Materialmatrix: PC / PEI Ultem / BMC',
       polymerCode: 'PC / PC-HT / Ultem PEI',
       h1: 'PVD-Metallisierung von Polycarbonat (PC), Ultem PEI und BMC',
@@ -466,7 +466,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Kontrollierte Entgasung und Reinaluminium-PVD für Fahrzeugscheinwerfer, LED-Optik, technische Gehäuse und UV-Hartlacke.',
       directAnswerQuestion: 'Wie werden Polycarbonat (PC) und Ultem PEI ohne Ausgasungsschleier vakuummetallisiert?',
       directAnswer:
-        'Da PC und Ultem PEI Feuchtigkeit aufnehmen, entstehen im Vakuum schnell Regenbogen- oder Milchschleier. STANIAX vortrocknet gezielt, appliziert spannungsfreie Sperrprimer (bis 220 °C auf PEI/BMC), bedampft 99,99 % Reinaluminium (>92 % Reflexion) und versiegelt die Spiegelschicht mit einer dünnen Schutzschicht.',
+        'Da PC und Ultem PEI Feuchtigkeit aufnehmen, entstehen im Vakuum schnell Regenbogen- oder Milchschleier. STANIAX vortrocknet gezielt, appliziert spannungsfreie Sperrprimer (bis 220 °C auf PEI/BMC), bedampft 99,99 % Reinaluminium (~90-92 % Reflexion) und versiegelt die Spiegelschicht mit einer dünnen Schutzschicht.',
       specs: [
         { parameter: 'Verarbeitete Werkstoffe', value: 'Optisches PC, PC-HT, Ultem PEI, PSU, Duroplast BMC' },
         { parameter: 'Temperaturbeständigkeit', value: 'Bis 135 °C (PC-HT) bzw. 200-220 °C auf PEI/BMC' },
@@ -484,7 +484,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           bullets: [
             'Schlierenfreie Spiegelqualität bis in tiefe Reflektor-Geometrien',
             'Teilmaskierung transparenter Lichtleiterbereiche möglich',
-            'Temperaturwechseltest -40 °C bis +150 °C im Automotive-Standard',
+            'Temperaturbeständig bis 135 °C (PC-HT), bis 220 °C auf BMC',
           ],
         },
         {
@@ -498,7 +498,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Hochvakuum-Prozessführung für optische LED- und Hochtemperaturteile',
           paragraphs: [
             'Bei stark thermisch belasteten Bauteilen aus PEI Ultem oder duroplastischem BMC überwachen wir die Vakuumkammerkurve elektronisch auf Restdruck und Verdampfungsrate des 99,99 %-Reinaluminiums. Dadurch entsteht eine extrem dichte, korrosionsstabile Spiegelschicht ohne lokale Überhitzung am Spritzgusskörper.',
-            'Anschließend wird eine transparente Schutzschicht aufgetragen, welche die hochreflektierende Aluminiumoberfläche vor Kondenswasser, Schwefelverbindungen und Reinigungschemikalien schützt. So erreichen Scheinwerferreflektoren, Kollimatoren und optische Sensoren dauerhaft über 92 Prozent gerichtete Lichtreflexion ohne Mikrorisse oder Delamination im Dauerbetrieb. Jedes Bauteil wird vor dem Verpacken im Prüffeld unter gerichtetem Prüflightspektrum auf makellose Spiegelhomogenität, saubere Kantenabdeckung und Maßhaltigkeit an den Aufnahmepunkten kontrolliert. Für Serienabrufe stellen wir auf Wunsch komplette Erstmusterdokumentationen bereit.',
+            'Anschließend wird eine transparente Schutzschicht aufgetragen, welche die hochreflektierende Aluminiumoberfläche vor Kondenswasser, Schwefelverbindungen und Reinigungschemikalien schützt. So erreichen Scheinwerferreflektoren, Kollimatoren und optische Sensoren dauerhaft rund 90-92 Prozent gerichtete Lichtreflexion ohne Mikrorisse oder Delamination im Dauerbetrieb. Jedes Bauteil wird vor dem Verpacken im Prüffeld unter gerichtetem Prüflicht auf makellose Spiegelhomogenität, saubere Kantenabdeckung und Maßhaltigkeit an den Aufnahmepunkten kontrolliert. Für Serienabrufe stellen wir auf Wunsch komplette Erstmusterdokumentationen bereit.',
             'Darüber hinaus umfasst unser internes Qualitätsprotokoll für Polycarbonat- und PEI-Serien die Messung der Trockenschichtdicke (DFT), den Gitterschnitttest nach DIN EN ISO 2409 sowie die Kontrolle von Glanzgrad und Farbneutralität an Referenzmustern. Für einen störungsfreien Serienstart empfehlen wir silikonfreie Entformung im Spritzgusswerk sowie einzelteilgetrennte Tray-Verpackungen für den Hin- und Rücktransport zwischen Ihrem Werk und unserer Beschichtungsanlage in Józefów.',
             'Bei der Auslegung neuer Spritzgusswerkzeuge für optische PC- und PC-HT-Bauteile beraten wir Konstrukteure bereits in der Entwicklungsphase zu optimalen Anspritzpunkten, Wandstärkenübergängen und Aufnahmepunkten für die Planetenrotation im Hochvakuum. Dadurch vermeiden Serienzulieferer lokale Eigenspannungen, Abschattungen an tiefen Lichtschächten sowie unnötigen Maskieraufwand an Rastnasen, Steckverbindern und Klebeflanschen. Musterlose aus Erstmusterwerkzeugen bearbeiten wir kurzfristig inklusive vollständiger Rückmeldung zur Beschichtbarkeit. Für wiederkehrende Abrufe im Leuchten- und Fahrzeugbau hinterlegen wir produktspezifische Trocknungs-, Rotations- und Lackierparameter fest in unserer Arbeitsvorbereitung, sodass jede Folgecharge dieselbe optische Gleichmäßigkeit und Haftfestigkeit erreicht.',
           ],
@@ -606,7 +606,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Dlaczego przejście z ABS na PP z powłoką w STANIAX się opłaca?',
-          a: 'Granulat PP jest znacznie tańszy od ABS galwanicznego i ułatwia certyfikowany monomateriałowy recykling opakowań zgodnie z przepisami UE PPWR.',
+          a: 'Granulat PP jest znacznie tańszy od ABS galwanicznego i ułatwia projektowanie opakowań monomateriałowych; wpływ powłoki na recykling wymaga oceny.',
         },
       ],
       relatedLinks: [
@@ -633,7 +633,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         { parameter: 'Raw Polyolefin Tension', value: 'Non-polar 29-31 mN/m (poor wettability untreated)' },
         { parameter: 'Activated Surface Target', value: '≥44-48 mN/m (checked via Dyne inks before coating)' },
         { parameter: 'Activation Chemistry', value: 'Flame / physicochemical activation + chlorinated CPO primer' },
-        { parameter: 'Flexibility & Peel Rating', value: 'ISO 2409 Class 0 · passes cold-flex cracking on PP+EPDM' },
+        { parameter: 'Flexibility & Peel Rating', value: 'ISO 2409 Class 0 · resists cracking in cold-flex checks on PP+EPDM' },
         { parameter: 'Finish Options', value: 'Mirror PVD chrome/gold, 2K satin matte, Soft-Touch velvet' },
       ],
       sections: [
@@ -685,7 +685,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Why switch packaging from ABS to coated PP?',
-          a: 'Lower raw polymer price and full mono-material recyclability under upcoming European packaging rules.',
+          a: 'Lower raw polymer price and a mono-material PP body that supports EU packaging (PPWR) goals; recyclability is assessed per design.',
         },
       ],
       relatedLinks: [
@@ -725,7 +725,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           bullets: [
             'Kostensenkung durch Ersatz von teurem Galvanik-ABS durch recyclingfähiges PP',
             'Elastifizierte 2K-PUR-Systeme für schlagfeste Automotive-Stoßfängerblenden',
-            'Brillante PVD-Chrom- und Goldoptik für EU-PPWR-konforme Monomaterial-Verpackungen',
+            'Brillante PVD-Chrom- und Goldoptik für Monomaterial-Verpackungen aus PP',
           ],
         },
         {
@@ -803,7 +803,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Zarządzanie wilgocią i chropowatością w elementach PA66 z włóknem szklanym',
           paragraphs: [
-            'Konstrukcyjne detale pod maską silnika, korpusy pomp, armatura kolektorowa czy klamki maszyn budowlanych odlewane są z poliamidu wzmacnianego 30% włóknem szklanym (PA66 GF30). Zyskują wysoką sztywność mechaniczną, jednak na powierzchni pojawia się szorstki rysunek wystających włókien, a wewnątrz wiąże się woda z powietrza.',
+            'Konstrukcyjne detale pod maską silnika, korpusy pomp, armatura kolektorowa czy klamki maszyn budowlanych wtryskiwane są z poliamidu wzmacnianego 30% włóknem szklanym (PA66 GF30). Zyskują wysoką sztywność mechaniczną, jednak na powierzchni pojawia się szorstki rysunek wystających włókien, a wewnątrz wiąże się woda z powietrza.',
             'W natryskowej lakierni przemysłowej STANIAX łączymy kontrolowane odgazowanie termiczne z dwuskładnikowymi podkładami wysoko-wypełniającymi (high-build primer). Taka bariera zamyka pory powierzchniowe przed nałożeniem lakieru nawierzchniowego 2K PU lub metalizacji PVD.',
           ],
           bullets: [
@@ -843,7 +843,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Czy powłoka na poliamidzie wytrzymuje kontakt z olejem i benzyną?',
-          a: 'Tak. Przemysłowe lakiery poliuretanowe 2K PU oraz epoksydowe są w pełni odporne na węglowodory, oleje hydrauliczne i płyny chłodnicze.',
+          a: 'Tak. Przemysłowe lakiery poliuretanowe 2K PU oraz epoksydowe wykazują wysoką odporność na węglowodory, oleje hydrauliczne i płyny chłodnicze.',
         },
         {
           q: 'Czy możliwa jest metalizacja PVD detali z poliamidu zbrojonego włóknem?',
@@ -998,7 +998,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         },
         {
           q: 'Woher stammen Nadelstiche bei der Polyamidlackierung?',
-          a: 'Hygroskopische Feuchtigkeit gast bei Ofentemperaturen aus dem Werkstoff aus, sofern keine Vortemperung erfolgt.',
+          a: 'Aufgenommene Feuchtigkeit gast bei Ofentemperaturen aus dem Werkstoff aus, sofern keine Vortemperung erfolgt.',
         },
         {
           q: 'Ist der 2K-PUR-Aufbau gegen Öl und Diesel resistent?',
@@ -1044,7 +1044,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Adhezja kowalencyjna do krzemionki i odporność na perfumy wysokoprocentowe',
           paragraphs: [
             'Flakon perfumeryjny lub butelka ekskluzywnego alkoholu ma bezpośredni i wielokrotny kontakt ze stężonym alkoholem etylowym, olejkami eterycznymi oraz transportem zbiorczym. Klasyczna farba meblowa czy samochodowa odpada od szkła po kontakcie z wodą lub pojedynczą kroplą perfum przy atomizerze.',
-            'W STANIAX pracujemy na przemysłowych systemach dedykowanych wyłącznie dla hutniczego szkła opakowaniowego i technicznego. Promotory silanowe tworzą mostki chemiczne Si-O-C bezpośrednio z matrycą szkła, a sieciowanie UV lub wygrzewanie tworzy twardą powłokę przechodzącą restrykcyjne próby namaczania alkoholowego.',
+            'W STANIAX pracujemy na przemysłowych systemach dedykowanych wyłącznie dla hutniczego szkła opakowaniowego i technicznego. Promotory silanowe tworzą wiązania siloksanowe Si-O-Si bezpośrednio z matrycą szkła, a sieciowanie UV lub wygrzewanie tworzy twardą powłokę przechodzącą restrykcyjne próby namaczania alkoholowego.',
           ],
           bullets: [
             'Ekologiczna alternatywa dla trawienia kwasem HF - satynowy efekt „szronienia / frosted” w dowolnym kolorze',
@@ -1055,7 +1055,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Personalizacja seryjnych butelek bez kosztów nowych form hutniczych',
           paragraphs: [
-            'Uruchomienie dedykowanej masy barwionego szkła w hucie wymaga zamówień przekraczających setki tysięcy sztuk jednej referencji. Przemysłowe lakierowanie oraz PVD na standardowym bezbarwnym szkle flintowym w STANIAX pozwala marce beauty lub spirytusowej wdrożyć edycje sezonowe, gradienty oraz eleganckie złocenia od kilku tysięcy sztuk w 5-10 dni roboczych.',
+            'Uruchomienie dedykowanej masy barwionego szkła w hucie wymaga zamówień przekraczających setki tysięcy sztuk jednej referencji. Przemysłowe lakierowanie oraz PVD na standardowym bezbarwnym szkle flintowym w STANIAX pozwala marce beauty lub spirytusowej wdrożyć edycje sezonowe, gradienty oraz eleganckie złocenia od kilkuset sztuk w 5-10 dni roboczych.',
           ],
         },
       ],
@@ -1105,7 +1105,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Smooth glass rejects regular paints unless bonded chemically. STANIAX prepares glass via silane organofunctional adhesion promoters and thermal/UV curing cycles compatible with 99.99% aluminum PVD and Pantone spray lacquers. Finishes pass ISO 2409 Class 0 cross-hatch tests and withstand 96% perfumery ethanol without softening.',
       specs: [
         { parameter: 'Container Formats', value: 'Perfume flacons, cosmetic jars, spirits bottles, candle vessels' },
-        { parameter: 'Bonding Mechanism', value: 'Organosilane primers forming covalent Si-O-C glass linkages' },
+        { parameter: 'Bonding Mechanism', value: 'Organosilane primers forming covalent Si-O-Si glass linkages' },
         { parameter: 'Perfumery QA Standard', value: '96% ethanol, fragrance oils & transit rub resistance tested' },
         { parameter: 'Decorative Portfolio', value: 'HF-free frosted matte, translucent tints, gradient ombre, PVD mirror' },
         { parameter: 'Color Consistency', value: 'Pantone / RAL / NCS reference matching with high batch repeatability' },
@@ -1118,7 +1118,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
             'Using organosilane glass primers combined with UV or baked curing, STANIAX achieves dense chemical crosslinking across clear flint bottles without toxic hydrofluoric acid (HF) etching baths.',
           ],
           bullets: [
-            'Eco-friendly frosted velvet etching finishes across unlimited custom hues',
+            'Acid-free frosted coatings in custom tints',
             'Gradient two-tone ombre spraying from opaque black/gold down to clear base',
             'Selective masking windows showcasing natural beverage or serum levels',
           ],
@@ -1126,7 +1126,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         {
           heading: 'Transforming Stock Glass Without Expensive Furnace Color Campaigns',
           paragraphs: [
-            'Ordering custom furnace-colored glass runs often demands 100,000+ bottle MOQs. Coating off-the-shelf clear flint stock glass with STANIAX lets indie beauty brands and craft distilleries launch signature matte, chrome PVD, or ruby-lacquered SKUs at manageable batch quantities within 3-7 days.',
+            'Ordering custom furnace-colored glass runs often demands 100,000+ bottle MOQs. Coating off-the-shelf clear flint stock glass with STANIAX lets indie beauty brands and craft distilleries launch signature matte, chrome PVD, or ruby-lacquered SKUs at manageable batch quantities within 5-10 business days.',
             'Each production lot undergoes strict reference shade and gloss verification, cross-hatch tape adhesion testing after water immersion, and carton-rub abrasion checks so luxury flacons arrive on high-speed filling lines free of scratches or collar-fit issues.',
           ],
         },
@@ -1184,7 +1184,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
         'Unporöses Verpackungsglas erfordert Silan-Haftvermittler für eine kovalente Anbindung an die SiO₂-Oberfläche. STANIAX veredelt Glasflakons mit wasserbasierten/UV-Lacksystemen oder 99,99 % PVD-Aluminium inklusive Schutzlack - geprüft auf ISO 2409 Gt 0 sowie 96 % Parfümethanol ohne Anquellen.',
       specs: [
         { parameter: 'Gebindearten', value: 'Parfümflakons, Cremetiegel, Spirituosenflaschen, Kerzengläser' },
-        { parameter: 'Haftbrücke', value: 'Organosilan-Primer mit kovalenter Si-O-C-Bindung zum Glas' },
+        { parameter: 'Haftbrücke', value: 'Organosilan-Primer mit kovalenter Si-O-Si-Bindung zum Glas' },
         { parameter: 'Chemikalienfestigkeit', value: '96 % Ethanol-, Parfümöl- und Kartonscheuer-Beständigkeit' },
         { parameter: 'Design-Effekte', value: 'Flusssäurefreie Satinierung (Frost), Ombré-Verlauf, Spiegel-PVD' },
         { parameter: 'Farbgenauigkeit', value: 'Pantone-, RAL- & NCS-Rezepte mit hoher Chargenkonstanz' },
@@ -1212,7 +1212,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
           heading: 'Logistik & Palettenhandling für europäische Abfüller',
           paragraphs: [
             'Glasflakons und schwere Spirituosenflaschen liefern Abfüller aus Polen, Deutschland und Österreich direkt auf Zwischenlagen nach Józefów. Nach der Einbrenn- bzw. UV-Vernetzung durchläuft jede Charge eine visuelle Lichtkontrolle auf Läufer, Staubeinschlüsse sowie exakte Farb- und Glanzgradkonstanz anhand verbindlicher Referenzmuster.',
-            'Darüber hinaus unterziehen wir Rückstellmuster jeder Produktionscharge einem verschärften Immersionstest mit 96-prozentigem Parfümethanol, einem Kondenswassertest sowie einer Abriebprüfung für den automatisierten Karton- und Etikettierdurchlauf. Durch staubfreie Neuverpackung in Zellstoff-Gefachen oder thermoformierten Trays können die veredelten Flakons ohne Zwischenreinigung direkt in Ihre Abfülllinie eingespeist werden. Auf Wunsch realisieren unsere Lackierer mehrstufige Farbverläufe, transparente Edelstein-Lasuren, matte Soft-Feel-Haptiken oder kombinierte Gold- und Platin-PVD-Spiegelzonen mit gestochen scharfen Sichtfenstern für die Füllstandskontrolle. Für Markenhersteller und Lohnabfüller aus dem DACH-Raum bemustern wir Ihre Originalflakons kurzfristig in mehreren Farb- und Glanzabstufungen nach Pantone-, RAL- oder NCS-Vorgabe.',
+            'Darüber hinaus unterziehen wir Rückstellmuster jeder Produktionscharge einem verschärften Immersionstest mit 96-prozentigem Parfümethanol, einem Kondenswassertest sowie einer Abriebprüfung für den automatisierten Karton- und Etikettierdurchlauf. Durch staubfreie Neuverpackung in Zellstoff-Gefachen oder thermoformierten Trays können die veredelten Flakons ohne Zwischenreinigung direkt in Ihre Abfülllinie eingespeist werden. Auf Wunsch realisieren unsere Lackierer mehrstufige Farbverläufe, transparente Edelstein-Lasuren, matte Soft-Feel-Haptiken oder kombinierte Spiegelzonen in Gold- und Platinoptik mit gestochen scharfen Sichtfenstern für die Füllstandskontrolle. Für Markenhersteller und Lohnabfüller aus dem DACH-Raum bemustern wir Ihre Originalflakons kurzfristig in mehreren Farb- und Glanzabstufungen nach Pantone-, RAL- oder NCS-Vorgabe.',
             'Bei metallisierten Glasflakons entsteht der Chrom-, Gold-, Roségold- oder Kupferglanz durch thermisches Aufdampfen von 99,99-%-Reinaluminium auf einen silanvernetzten Grundlack und anschließende Versiegelung mit einem klaren oder lasierend eingefärbten UV-/2K-Topcoat, dokumentiert nach DIN EN ISO 2409, Schichtdicke (DFT) und Glanzgrad.',
           ],
         },
@@ -1226,7 +1226,7 @@ export const SUBSTRATES: Record<SubstrateId, Record<Lang, SubstrateLocalePage>> 
       faq: [
         {
           q: 'Übersteht die Beschichtung Kontakt mit 96 %igem Alkohol?',
-          a: 'Ja, alle Glaslacksysteme bei STANIAX sind speziell für Parfümerie-Ethanol und ätherische Öle zertifiziert.',
+          a: 'Ja, alle Glaslacksysteme bei STANIAX sind auf Parfümethanol und ätherische Öle ausgelegt und werden darauf geprüft.',
         },
         {
           q: 'Erzeugen Sie Frostglas-Optik umweltfreundlich ohne Säure?',

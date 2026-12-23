@@ -74,7 +74,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Visuelle Referenzen aus der laufenden Produktion finden Sie in der [STANIAX-Projektgalerie](/de/gallery) mit über 115 Aufnahmen aus den Bereichen Gold-PVD, Spiegelchrom, Flakonlackierung und Reflektor-Aufbereitung. Im Werk Józefów bei Warschau (Fortführung von über 25 Jahren Vakuumpraxis seit 1993 gemeinsam mit Mentor Dariusz Staniak) greifen sechs Fertigungslinien nahtlos ineinander:',
+      text: 'Visuelle Referenzen aus der laufenden Produktion finden Sie in der [STANIAX-Projektgalerie](/de/gallery) mit 129 Aufnahmen aus den Bereichen Gold-PVD, Spiegelchrom, Flakonlackierung und Reflektor-Aufbereitung. Im Werk Józefów bei Warschau (Fortführung von über 25 Jahren Vakuumpraxis seit 1993 gemeinsam mit Mentor Dariusz Staniak) greifen sechs Kernprozesse nahtlos ineinander:',
     },
     {
       type: 'ul',
@@ -141,7 +141,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: '**Automotive-Optik:** Ist die Spiegelschicht eines Bi-Xenon-Projektors oberhalb des Brenners verbrannt, übernimmt die Kfz-Partnerwerkstatt den Ausbau und das Öffnen des Scheinwerfers, während STANIAX die angelieferten Reflektorschalen chemisch entlackt, in der staubfreien Kabine mit Hochtemperatur-Grundlack egalisiert, im Hochvakuum mit 99,99 % Aluminium neu bedampft, UV-versiegelt und binnen 5-7 Werktagen zurücksendet (Details im [Ratgeber Scheinwerfer-Reflektoren Regeneration](/de/news/scheinwerfer-reflektoren-regeneration-und-polieren)).',
+      text: '**Automotive-Optik:** Ist die Spiegelschicht eines Bi-Xenon-Projektors oberhalb des Brenners verbrannt, übernimmt die Kfz-Partnerwerkstatt den Ausbau und das Öffnen des Scheinwerfers, während STANIAX die angelieferten Reflektorschalen chemisch entlackt, in der staubfreien Kabine mit Hochtemperatur-Grundlack egalisiert, im Hochvakuum mit 99,99 % Aluminium neu bedampft, UV-versiegelt und binnen 5-7 Werktagen zurücksendet (Details im [Ratgeber Scheinwerfer-Reflektoren-Regeneration](/de/news/scheinwerfer-reflektoren-regeneration-und-polieren)).',
     },
     {
       type: 'p',
@@ -173,7 +173,7 @@ const article: BlogArticle = {
   faq: [
     {
       q: 'Veröffentlicht STANIAX Kundennamen in seinen Fallstudien?',
-      a: 'Nein. Wir wahren strikte Vertraulichkeit im B2B-Geschäft und zeigen in unserer Galerie über 115 reale Produktionsaufnahmen und Musterteile ohne Nennung geschützter Kundennamen.',
+      a: 'Nein. Wir wahren strikte Vertraulichkeit im B2B-Geschäft und zeigen in unserer Galerie 129 reale Produktionsaufnahmen und Musterteile ohne Nennung geschützter Kundennamen.',
     },
     {
       q: 'Welche Branchen beliefert das STANIAX-Werk in Józefów?',
@@ -181,7 +181,7 @@ const article: BlogArticle = {
     },
     {
       q: 'Können auch Bauteile aus unpolarem Polypropylen (PP) im Vakuum metallisiert werden?',
-      a: 'Ja. Durch definierte Beflammung bzw. physikalisch-chemische Aktivierung (>=44 mN/m), CPO-Haftvermittler und abgestimmten Base Coat erzielen wir auf PP volle Spiegelbrillanz und Haftklasse Gt 0 (5B) nach ISO 2409.',
+      a: 'Ja. Durch definierte Beflammung bzw. physikalisch-chemische Aktivierung (>=44 mN/m), CPO-Haftvermittler und abgestimmten Base Coat erzielen wir auf PP volle Spiegelbrillanz und Haftklasse Gt 0 nach ISO 2409.',
     },
     {
       q: 'Wie schnell sind Erstmuster vor dem Serienstart verfügbar?',
@@ -197,7 +197,7 @@ const article: BlogArticle = {
     { label: 'Kunststoff verchromen im Vakuum - STANIAX', url: '/de/kunststoff-verchromen' },
     { label: 'Industrielle Kunststofflackierung - STANIAX', url: '/de/kunststofflackierung' },
     { label: 'Glas- und Keramiklackierung - STANIAX', url: '/de/glas-und-keramiklackierung' },
-    { label: 'STANIAX-Projektgalerie (115+ Referenzfotos)', url: '/de/gallery' },
+    { label: 'STANIAX-Projektgalerie (129 Referenzfotos)', url: '/de/gallery' },
     { label: 'ISO 2409 Beschichtungsstoffe - Gitterschnittprüfung (ISO)', url: 'https://www.iso.org/standard/76795.html' },
     { label: 'EU-REACH-Verordnung im Überblick (ECHA)', url: 'https://echa.europa.eu/regulations/reach/understanding-reach' },
   ],
@@ -211,7 +211,7 @@ const article: BlogArticle = {
       url: '/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung',
     },
     {
-      label: 'Analyse: Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
+      label: 'Analyse: geplantes Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
       url: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
     },
     {

@@ -203,7 +203,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
           value: lang === 'pl' ? 300 : 75,
           lead_source: 'service_page_form',
           service_id: serviceId,
-          lang,
+          page_language: lang,
           project_type: projectType,
           selected_variant: selectedVariant || 'standard',
         })
@@ -357,7 +357,7 @@ export function ServicePage({ serviceId, lang = 'pl' }: ServicePageProps) {
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
                   <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-2xl border border-white/15 bg-slate-950/75 px-4 py-3 text-xs font-mono text-white backdrop-blur-md">
                     <span>STANIAX Sp. z o.o. · PVD & Coating</span>
-                    <span className="text-blue-300 font-bold">ISO 2409 Class 5B</span>
+                    <span className="text-blue-300 font-bold">ISO 2409 Class 0</span>
                   </div>
                 </div>
               </div>

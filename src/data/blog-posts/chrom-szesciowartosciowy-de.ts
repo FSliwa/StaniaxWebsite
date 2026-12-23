@@ -10,7 +10,7 @@ const article: BlogArticle = {
     de: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
   },
   heading: 'Sechswertiges Chrom Cr(VI) unter REACH - Ist die Vakuummetallisierung die passende Alternative?',
-  metaTitle: 'Chrom(VI)-Verbot REACH & Vakuummetallisierung | STANIAX',
+  metaTitle: 'Chrom(VI)-Verbot? REACH-Stand 2026 & Alternative | STANIAX',
   metaDescription:
     'Sechswertiges Chrom Cr(VI) unter EU-REACH, RoHS & ELV: Aktueller ECHA-Stand und wann PVD-Vakuummetallisierung das Verchromen von Kunststoff ersetzt.',
   lead: 'Sechswertiges Chrom Cr(VI) zählt seit Jahren zu den am strengsten regulierten Stoffen der europäischen Galvanik. Angesichts des laufenden REACH-Beschränkungsverfahrens der ECHA prüfen Einkauf, Qualitätsmanagement und Entwicklung verstärkt chromfreie Verfahren für zukünftige Serienprojekte. Für dekorative verchromte Kunststoffteile ist die PVD-Vakuummetallisierung - das trockene Aufdampfen von 99,99 % Reinstaluminium im Hochvakuum ganz ohne Cr(VI)-Bäder - eine bewährte industrielle Lösung. Dennoch gehört zu einer seriösen Bewertung ohne Greenwashing auch der ehrliche Blick auf Lacksysteme, Energiebedarf und technische Einsatzgrenzen.',
@@ -22,7 +22,7 @@ const article: BlogArticle = {
     'Aktueller Stand des EU-REACH-Verfahrens zu Cr(VI) und sachlicher Umwelt- und Technikvergleich zwischen Vakuummetallisierung und Verchromen.',
   ctaLabel: 'Cr(VI)-REACH-Analyse & PVD-Alternative lesen',
   datePublished: '2026-11-20',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-23',
   readTime: '17 Min. Lesezeit',
   image: 'vacuumChamber',
   imageAlt: 'Chromfreie Hochvakuumkammer zur PVD-Metallisierung im STANIAX-Werk Józefów',
@@ -51,7 +51,7 @@ const article: BlogArticle = {
         ],
         [
           'Geplante REACH-Beschränkung',
-          'ECHA legte im April 2025 das Beschränkungsdossier vor (inkl. Gruppe 2: Galvanisieren auf Kunststoffsubstraten); RAC- und SEAC-Stellungnahmen laufen Ende 2026 aus, Kommissionsentscheidung voraussichtlich 2027-2028 plus 18 Monate Übergangsfrist.',
+          'ECHA legte im April 2025 das Beschränkungsdossier vor (inkl. Gruppe 2: Galvanisieren auf Kunststoffsubstraten); die finalen Stellungnahmen von RAC und SEAC liegen seit dem 8. Dezember 2026 vor, die Kommissionsentscheidung steht aus (voraussichtlich 2027-2028). Das Dossier sah 18 Monate Übergangsfrist vor, SEAC empfiehlt mindestens 36 Monate.',
         ],
         [
           'Arbeitsplatzgrenzwert (EU)',
@@ -59,7 +59,7 @@ const article: BlogArticle = {
         ],
         [
           'Produktvorgaben (RoHS & ELV)',
-          'RoHS 2011/65/EU begrenzt Cr(VI) in Elektrogeräten auf max. 0,1 Gew.-%; die Altfahrzeug-Richtlinie 2000/53/EG untersagt Cr(VI) im Fahrzeugbau.',
+          'RoHS 2011/65/EU begrenzt Cr(VI) in Elektrogeräten auf max. 0,1 Gew.-%; die Altfahrzeug-Richtlinie 2000/53/EG beschränkt Cr(VI) in Fahrzeugen mit gelisteten Ausnahmen.',
         ],
         [
           'Dreiwertiges Chrom Cr(III)',
@@ -91,11 +91,11 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Da Cr(VI)-Anträge über die Hälfte aller SVHC-Zulassungsverfahren blockierten und der EuGH in der Rechtssache C-144/21 eine Sammelzulassung teilweise aufhob, beauftragte die EU-Kommission die ECHA im September 2023 mit einem Beschränkungsdossier nach [REACH-Verordnung (EG) Nr. 1907/2006](https://eur-lex.europa.eu/eli/reg/2006/1907/oj).',
+      text: 'Da Cr(VI)-Anträge über die Hälfte aller SVHC-Zulassungsanträge ausmachten und der EuGH in der Rechtssache C-144/21 eine Sammelzulassung teilweise aufhob, beauftragte die EU-Kommission die ECHA im September 2023 mit einem Beschränkungsdossier nach [REACH-Verordnung (EG) Nr. 1907/2006](https://eur-lex.europa.eu/eli/reg/2006/1907/oj).',
     },
     {
       type: 'p',
-      text: 'Der im April 2025 veröffentlichte ECHA-Entwurf gliedert die Anwendungen in sechs Gruppen - darunter ausdrücklich das **Galvanisieren auf Kunststoffsubstraten** - und sieht strenge Expositions- und Emissionsschwellen sowie 18 Monate Übergangsfrist vor. Nach dem SEAC-Entwurf vom Juni 2026 und dem Abschluss der Ausschussvoten Ende 2026 rechnen Branchenverbände zwischen Ende 2027 und Ende 2028 mit der Verabschiedung durch die EU-Kommission. Parallel gelten bereits heute der verschärfte Arbeitsplatzgrenzwert nach [Richtlinie 2004/37/EG](https://eur-lex.europa.eu/eli/dir/2004/37/oj), [RoHS 2011/65/EU](https://eur-lex.europa.eu/eli/dir/2011/65/oj) und die [Altfahrzeug-Richtlinie 2000/53/EG](https://eur-lex.europa.eu/eli/dir/2000/53/oj).',
+      text: 'Der im April 2025 veröffentlichte ECHA-Entwurf gliedert die Anwendungen in sechs Gruppen - darunter ausdrücklich das **Galvanisieren auf Kunststoffsubstraten** - und sieht strenge Expositions- und Emissionsschwellen sowie 18 Monate Übergangsfrist vor. RAC hat seine Stellungnahme am 1. Juni 2026 und SEAC am 19. November 2026 verabschiedet; beide wurden am [8. Dezember 2026 veröffentlicht](https://www.cirs-group.com/en/chemicals/echa-publishes-opinions-on-restriction-proposal-for-chromium-vi). SEAC empfiehlt [mindestens 36 Monate Übergangsfrist](https://ecomundo.eu/en/blog/reach-restriction-crvi-rac-seac). Branchenverbände rechnen zwischen Ende 2027 und Ende 2028 mit der Verabschiedung durch die EU-Kommission. Parallel gelten bereits heute der verschärfte Arbeitsplatzgrenzwert nach [Richtlinie 2004/37/EG](https://eur-lex.europa.eu/eli/dir/2004/37/oj), [RoHS 2011/65/EU](https://eur-lex.europa.eu/eli/dir/2011/65/oj) und die [Altfahrzeug-Richtlinie 2000/53/EG](https://eur-lex.europa.eu/eli/dir/2000/53/oj).',
     },
     {
       type: 'h2',
@@ -166,11 +166,11 @@ const article: BlogArticle = {
     },
     {
       q: 'Ab wann gilt das EU-REACH-Verbot bzw. die Beschränkung für Cr(VI)?',
-      a: 'Ende 2026 schließen die ECHA-Ausschüsse RAC und SEAC ihre Stellungnahmen ab; mit der Verabschiedung durch die EU-Kommission wird branchenweit zwischen Ende 2027 und Ende 2028 gerechnet, gefolgt von voraussichtlich 18 Monaten Übergangsfrist. Zulassungspflicht und der strenge Arbeitsplatzgrenzwert von 0,005 mg/m3 gelten bereits heute.',
+      a: 'Ein Verbot gilt noch nicht. Die ECHA-Ausschüsse RAC (Juni 2026) und SEAC (November 2026) haben ihre finalen Stellungnahmen verabschiedet, veröffentlicht am 8. Dezember 2026; mit der Verabschiedung durch die EU-Kommission wird branchenweit zwischen Ende 2027 und Ende 2028 gerechnet, gefolgt von einer Übergangsfrist (Vorschlag 18 Monate, SEAC-Empfehlung mindestens 36 Monate). Zulassungspflicht und der strenge Arbeitsplatzgrenzwert von 0,005 mg/m3 gelten bereits heute.',
     },
     {
       q: 'Was kostet es, Kunststoffteile im Vakuum verchromen zu lassen statt galvanisch?',
-      a: 'Die Stückkosten hängen von Bauteilgröße (Bestückungsdichte auf den Planetensatelliten), Polymerart und Losgröße ab und liegen bei dekorativen Serien oft 30-50 % unter mehrstufigen Galvanikaufbauten, da auch kostengünstiges Standard-ABS oder PP statt Spezial-Galvanik-ABS eingesetzt werden kann.',
+      a: 'Die Stückkosten hängen von Bauteilgröße (Bestückungsdichte auf den Planetensatelliten), Polymerart und Losgröße ab und können bei dekorativen Serien unter mehrstufigen Galvanikaufbauten liegen, da auch kostengünstiges Standard-ABS oder PP statt Spezial-Galvanik-ABS eingesetzt werden kann.',
     },
     {
       q: 'Warum ersetzt die Vakuummetallisierung kein Hartchrom auf Hydraulikstangen?',

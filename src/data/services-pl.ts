@@ -71,7 +71,7 @@ export const RAL_CLASSIC_21: RalColorOption[] = [
     hex: "#13447C",
     category: "Błękit",
   },
-    { code: 'RAL 5015', name: 'Błękit niebieski (Sky Blue)', hex: '#2874B2', category: 'Błękit' },
+    { code: 'RAL 5015', name: 'Błękit nieba (Sky Blue)', hex: '#2874B2', category: 'Błękit' },
   {
     code: "RAL 3000",
     name: "Czerwień ognista (Flame Red)",
@@ -139,7 +139,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     breadcrumbLabel: "Regeneracja reflektorów i odbłyśników",
     heroBadge: "Józefów k. Warszawy + obsługa wysyłkowa dla warsztatów i kierowców w całej Polsce",
     h1: "Regeneracja reflektorów i odbłyśników samochodowych metodą próżniową",
-    lead: "Przywracamy fabryczną sprawność świetlną dostarczonym reflektorom samochodowym, motocyklowym oraz klasykom - kompleksowe odnawianie lamp samochodowych, renowacja reflektorów zabytkowych, czyszczenie lamp samochodowych z osadów, polerowanie reflektorów (poliwęglanowych kloszy PC z lakierem UV) oraz regeneracja odbłyśnika lampy i regeneracja lampy samochodowej po wypaleniu soczewki. Nasza regeneracja reflektorów i regeneracja lamp samochodowych w zakładzie STANIAX w Józefowie pod Warszawą polega na usunięciu wypalonej powłoki z wymontowanego odbłyśnika, nałożeniu lakieru podkładowego wysokotemperaturowego i próżniowym napyleniu czystego aluminium (99,99% Al) z trwałą powłoką ochronną UV.",
+    lead: "Przywracamy fabryczną sprawność świetlną dostarczonym reflektorom samochodowym, motocyklowym oraz klasykom - kompleksowe odnawianie lamp samochodowych, renowacja reflektorów zabytkowych, czyszczenie lamp samochodowych z osadów, polerowanie reflektorów (poliwęglanowych kloszy PC z lakierem UV) oraz regeneracja odbłyśnika lampy i regeneracja lampy samochodowej po wypaleniu odbłyśnika. Nasza regeneracja reflektorów i regeneracja lamp samochodowych w zakładzie STANIAX w Józefowie pod Warszawą polega na usunięciu wypalonej powłoki z wymontowanego odbłyśnika, nałożeniu lakieru podkładowego wysokotemperaturowego i próżniowym napyleniu czystego aluminium (99,99% Al) z trwałą powłoką ochronną UV.",
     ctaPrimaryLabel: "Wyceń regenerację reflektorów →",
     ctaSecondaryLabel: "Sprawdź cennik i zakres naprawy ↓",
     heroImageKey: "reflectorsHero",
@@ -175,10 +175,10 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Każda naprawa lamp samochodowych rozpoczyna się od diagnostyki stanu powierzchni odbłyśnika soczewki lub reflektora swobodnego (FF), szczelności obudowy oraz przejrzystości klosza poliwęglanowego. W STANIAX specjalizujemy się w części powierzchniowej regeneracji: metalizacji próżniowej PVD i natryskowej oraz powłokach ochronnych UV dostarczonych odbłyśników H4/H7, Xenon D1S/D2S/D3S, Bi-Xenon, AFS i LED (wyjęcie lampy z pojazdu oraz rozklejenie obudowy wykonuje zazwyczaj wyspecjalizowany warsztat samochodowy).",
       cardTitle: "Co obejmuje profesjonalna regeneracja reflektorów w STANIAX?",
       cardSubtitle:
-        "Pełny proces technologiczny zgodny z reżimem fabrycznym producentów oświetlenia Hella, Valeo, Bosch, Koito i AL",
+        "Proces metalizacji odbłyśników stosowanych m.in. w lampach Hella, Valeo, Bosch, Koito i AL",
       highlights: [
         "Chemiczne usunięcie starej, zmatowiałej lub wypalonej warstwy aluminium i utlenionego podkładu bez naruszania geometrii czaszy.",
-        "Aplikacja termoutwardzalnego lakieru podkładowego (Base Coat) odpornego na temperatury pracy żarników ksenonowych do 220°C.",
+        "Aplikacja termoutwardzalnego lakieru podkładowego (Base Coat) odpornego na temperaturę odbłyśnika do 220°C.",
         "Metalizacja próżniowa PVD czystym aluminium 99,99% w komorze wysokiej próżni (10⁻⁴ mbar) dająca efekt lustra optycznego.",
         "Zabezpieczenie powierzchni przemysłową powłoką ochronną (Top Coat UV) chroniącą przed utlenianiem, temperaturą i wilgocią.",
         "Wieloetapowe polerowanie reflektorów i kloszy poliwęglanowych (PC) wraz z aplikacją trwałego lakieru ochronnego UV.",
@@ -223,14 +223,14 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         h2: "Dlaczego reflektory tracą jasność, a samo polerowanie lamp nie wystarcza?",
         paragraphs: [
           "Kierowcy zgłaszający się na polerowanie reflektorów często zauważają, że mimo idealnie przejrzystego klosza światła mijania nadal świecą słabo i mają rozmyty światłocień na stacji kontroli pojazdów. Przyczyną w ponad 80% przypadków jest wypalenie odbłyśnika ukrytego za soczewką projekcyjną (w lampach Xenon, Bi-Xenon oraz H7 soczewkowych) lub utlenienie lustra głównego w reflektorach refleksyjnych.",
-          "Żarnik ksenonowy lub żarówka halogenowa generuje w górnej części komory odbłyśnika temperaturę przekraczającą 180-220°C oraz intensywne promieniowanie UV. Po przebiegu 120 000 - 180 000 km fabryczna warstwa aluminium o grubości kilkudziesięciu nanometrów ulega degradacji termicznej: najpierw żółknie i matowieje, a następnie wypala się do czarnego tworzywa BMC/PPS lub odsłania stalową blachę. W takim stanie odbłyśnik pochłania światło zamiast kierować je przez soczewkę na drogę, przez co natężenie oświetlenia spada nawet o 70%.",
+          "Palnik ksenonowy lub żarówka halogenowa nagrzewa górną część komory odbłyśnika nawet do 180-220°C oraz intensywne promieniowanie UV. Po przebiegu 120 000 - 180 000 km fabryczna warstwa aluminium o grubości kilkudziesięciu nanometrów ulega degradacji termicznej: najpierw żółknie i matowieje, a następnie wypala się do czarnego tworzywa BMC/PPS lub odsłania stalową blachę. W takim stanie odbłyśnik pochłania światło zamiast kierować je przez soczewkę na drogę, przez co natężenie oświetlenia spada nawet o 70%.",
         ],
         subSections: [
           {
             h3: "Metalizacja próżniowa odbłyśników a domowe „chromowanie w sprayu”",
             body: "Na rynku wtórnym można spotkać farby określane jako „chrom w sprayu” lub oklejanie odbłyśników folią lustrzaną. Takie metody nie sprawdzają się w układach optycznych reflektorów samochodowych z trzech powodów inżynieryjnych:",
             bullets: [
-              "Współczynnik odbicia kierunkowego farby chromowej wynosi zaledwie 45-55%, podczas gdy napylone próżniowo aluminium 99,99% osiąga >92% refleksji zwierciadlanej.",
+              "Współczynnik odbicia kierunkowego farby chromowej wynosi zaledwie 45-55%, podczas gdy napylone próżniowo aluminium 99,99% osiąga ~90-92% refleksji zwierciadlanej.",
               "Farby aerozolowe gazują i miękną już przy 80-90°C, co powoduje zadymienie wnętrza lampy i osadzanie tłustego nalotu na wewnętrznej stronie klosza oraz soczewki.",
               "Tylko próżniowa metalizacja odbłyśników (PVD) daje nanometryczną gładkość (Ra < 0,02 µm) niezbędną do uzyskania ostrej linii odcięcia światłocienia wymaganej podczas przeglądu technicznego.",
             ],
@@ -244,7 +244,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: "Jakie rodzaje lamp i odbłyśników regenerujemy w zakładzie STANIAX?",
         paragraphs: [
-          "Obsługujemy zarówno klientów indywidualnych szukających trwałej alternatywy dla drogich nowych lamp ASO lub niskiej jakości zamienników TYC/Depo, jak i warsztaty elektromechaniczne, studia auto-detailingu oraz kolekcjonerów motoryzacji zabytkowej z całej Polski i Niemiec.",
+          "Obsługujemy zarówno klientów indywidualnych szukających trwałej alternatywy dla drogich nowych lamp ASO lub tanich zamienników, jak i warsztaty elektromechaniczne, studia auto-detailingu oraz kolekcjonerów motoryzacji zabytkowej z całej Polski i Niemiec.",
         ],
         subSections: [
           {
@@ -270,7 +270,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       afterAlt:
         "Odbłyśnik reflektora samochodowego po metalizacji próżniowej aluminium w STANIAX z lustrzanym połyskiem",
       sliderSummary:
-        "Po metalizacji próżniowej strumień świetlny na drodze wzrasta średnio o 200-300% względem wypalonego odbłyśnika, przywracając pełny zasięg świateł mijania i drogowych.",
+        "Po metalizacji próżniowej natężenie światła na drodze wyraźnie wzrasta względem wypalonego odbłyśnika, przywracając pełny zasięg świateł mijania i drogowych.",
     },
     processSection: {
       h2: "Jak przebiega regeneracja odbłyśników i reflektorów krok po kroku?",
@@ -293,7 +293,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           num: "03",
           title: "Napylanie próżniowe czystego aluminium PVD",
           desc: "W komorze wysokiej próżni (10⁻⁴ mbar) odparowujemy termicznie aluminium o czystości 99,99%, które kondensuje na rotujących odbłyśnikach w postaci jednorodnego lustra optycznego.",
-          param: "Refleksja światła >92%",
+          param: "Refleksja światła ~90-92%",
         },
         {
           num: "04",
@@ -356,7 +356,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: "BI-XENON / SOCZEWKI",
           h3: "Seria odbłyśników soczewkowych Hella i Valeo po napyleniu Al 99,99%",
-          desc: "Kompleksowa regeneracja wypalonych czasz magnezowych i kompozytowych BMC z odtworzeniem >92% refleksji zwierciadlanej w górnej strefie nad żarnikiem.",
+          desc: "Kompleksowa regeneracja wypalonych czasz magnezowych i kompozytowych BMC z odtworzeniem ~90-92% refleksji zwierciadlanej w górnej strefie nad żarnikiem.",
           param: "Odtworzenie lustra Al 99,99% (~90-92% VIS) bez skaz optycznych",
           imageKey: "reflectors1",
           alt: "Zregenerowane odbłyśniki soczewkowe Bi-Xenon po metalizacji próżniowej w STANIAX",
@@ -394,7 +394,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Czy lepiej zregenerować oryginalny reflektor OEM, czy kupić nowy zamiennik?",
-          a: "Regeneracja oryginalnego reflektora (Hella, Valeo, Bosch, AL, Koito) jest rozwiązaniem znacznie trwalszym i bezpieczniejszym niż zakup taniego zamiennika. Zamienniki mają często nieprecyzyjną geometrię odbłyśnika, cieńsze tworzywo i słabe odprowadzanie ciepła, przez co wypalają się po roku i mają problemy z ustawieniem światła na przeglądzie. Zregenerowany oryginał zachowuje fabryczną homologację i optykę, a kosztuje ułamek ceny nowej lampy z ASO.",
+          a: "Regeneracja oryginalnego reflektora (Hella, Valeo, Bosch, AL, Koito) jest rozwiązaniem znacznie trwalszym i bezpieczniejszym niż zakup taniego zamiennika. Zamienniki mają często nieprecyzyjną geometrię odbłyśnika, cieńsze tworzywo i słabe odprowadzanie ciepła, przez co potrafią szybciej się wypalać i sprawiać problemy z ustawieniem światła na przeglądzie. Zregenerowany oryginał zachowuje fabryczną konstrukcję, oznaczenia homologacji ECE i optykę, a kosztuje ułamek ceny nowej lampy z ASO.",
         },
         {
           q: "Jak zabezpieczyć odbłyśniki przed wysyłką kurierem do STANIAX?",
@@ -402,7 +402,15 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Czy po regeneracji reflektor przejdzie przegląd na stacji kontroli pojazdów?",
-          a: "Tak. Próżniowa metalizacja odbłyśnika odtwarza >92% fabrycznego współczynnika odbicia kierunkowego oraz idealnie ostrą granicę światła i cienia (cut-off line). Dzięki temu strumień świetlny spełnia wymagania diagnostyczne na stacji kontroli pojazdów i nie oślepia kierowców jadących z naprzeciwka.",
+          a: "Próżniowa metalizacja odbłyśnika odtwarza warstwę lustrzaną (ok. 90-92% odbicia) na oryginalnej geometrii reflektora, dzięki czemu wraca ostra granica światła i cienia (cut-off line). O wyniku badania na stacji kontroli pojazdów decyduje diagnosta, a po ponownym montażu lamp trzeba ustawić światła.",
+        },
+        {
+          q: "Czy metalizacja odbłyśników w domu ma sens?",
+          a: "Nie polecamy. Farba do odbłyśników lamp i spray chromowy odbijają ok. 45-55% światła i źle znoszą temperaturę żarówki, a aluminium napylone w próżni odbija ok. 90-92%. Napylanie odbłyśników wymaga komory wysokiej próżni, więc w domu lub warsztacie można jedynie wymontować część i bezpiecznie ją wysłać.",
+        },
+        {
+          q: "Wymiana odbłyśników czy regeneracja - co wybrać?",
+          a: "Sam odbłyśnik rzadko jest dostępny jako osobna część, dlatego wymiana odbłyśników zwykle oznacza zakup całej lampy. Regeneracja ma sens, gdy czasza nie jest pęknięta ani przetopiona; stan sprawdzamy bezpłatnie przed rozpoczęciem pracy.",
         },
         {
           q: "Na jak długo wystarcza zregenerowany odbłyśnik i polerowany klosz?",
@@ -413,7 +421,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     quoteSection: {
       h2: "Bezpłatna wycena regeneracji reflektorów i odbłyśników",
       intro:
-        "Opisz model samochodu, typ reflektorów (H7, Xenon, Bi-Xenon, LED, klasyk) oraz wskaż, liczbę i rodzaj wymontowanych odbłyśników lub kloszy do regeneracji. Odpowiadamy w ciągu 24 godzin w dni robocze.",
+        "Opisz model samochodu, typ reflektorów (H7, Xenon, Bi-Xenon, LED, klasyk) oraz wskaż liczbę i rodzaj wymontowanych odbłyśników lub kloszy do regeneracji. Odpowiadamy w ciągu 24 godzin w dni robocze.",
       projectTypes: [
         "Metalizacja samych odbłyśników (wysyłkowo / osobiście)",
         "Metalizacja próżniowa odbłyśników + polerowanie i lakier UV kloszy (części dostarczone)",
@@ -443,7 +451,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           anchorText:
             "Poradnik kierowcy: objawy wypalonego odbłyśnika i konserwacja lamp",
           badge: "ARTYKUŁ EKSPERCKI",
-          desc: "Sprawdź, jak samodzielnie rozpoznać wypalenie soczewki i jak dbać o reflektory po renowacji.",
+          desc: "Sprawdź, jak samodzielnie rozpoznać wypalenie odbłyśnika i jak dbać o reflektory po renowacji.",
         },
       ],
     },
@@ -539,8 +547,8 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           ],
           [
             "Przyczepność powłoki wielowarstwowej",
-            "Klasa 0 / 5B (najwyższa przyczepność)",
-            "Brak odspajania powłoki przy zginaniu, uderzeniach i szokach termicznych",
+            "Klasa 0 wg ISO 2409 (najwyższa przyczepność)",
+            "Brak odspajania powłoki w teście siatki nacięć",
             "Test siatki nacięć (Cross-Cut) wg normy PN-EN ISO 2409",
           ],
         ],
@@ -552,8 +560,8 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: "Na czym polega fizyka metalizacji próżniowej i budowa powłoki 4-warstwowej?",
         paragraphs: [
-          "W ujęciu inżynierii powierzchni metalizacja próżniowa metodą odparowania termicznego (Thermal Evaporation PVD) wykorzystuje zjawisko przejścia metalu w stan pary w warunkach głębokiej próżni. Po odpompowaniu powietrza z komory do ciśnienia rzędu 10⁻⁴ mbar czyste aluminium umieszczone na wolframowych elementach grzejnych zostaje błyskawicznie odparowane. Ponieważ w komorze nie ma cząsteczek powietrza, atomy aluminium poruszają się po liniach prostych i kondensują na chłodniejszych detalach obracających się na planetarnym bębnie wsadowym.",
-          "Sama warstwa napylonego metalu ma grubość poniżej 0,1 mikrometra - dlatego idealnie odwzorowuje topografię podłoża, na którym spoczywa. Aby uzyskać głębokie, bezbłędne lustro na wyprasce wtryskowej lub odlewie, kluczowe jest połączenie procesu próżniowego z zaawansowaną technologią lakierniczą.",
+          "W ujęciu inżynierii powierzchni metalizacja próżniowa metodą odparowania termicznego (Thermal Evaporation PVD) wykorzystuje zjawisko przejścia metalu w stan pary w warunkach głębokiej próżni. Po odpompowaniu powietrza z komory do ciśnienia rzędu 10⁻⁴ mbar czyste aluminium umieszczone na wolframowych elementach grzejnych zostaje błyskawicznie odparowane. Ponieważ w wysokiej próżni zderzenia z cząsteczkami powietrza są rzadkie, atomy aluminium poruszają się po liniach prostych i kondensują na chłodniejszych detalach obracających się na planetarnym bębnie wsadowym.",
+          "Sama warstwa napylonego metalu ma grubość 0,05-0,12 mikrometra - dlatego idealnie odwzorowuje topografię podłoża, na którym spoczywa. Aby uzyskać głębokie, bezbłędne lustro na wyprasce wtryskowej lub odlewie, kluczowe jest połączenie procesu próżniowego z zaawansowaną technologią lakierniczą.",
         ],
         subSections: [
           {
@@ -561,14 +569,14 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             body: "Kompletny system metalizacji próżniowej STANIAX składa się z czterech współpracujących warstw inżynieryjnych:",
             bullets: [
               "Warstwa 1 - Podłoże przygotowane chemicznie i antystatycznie: odtłuszczone w izopropanolu/kąpieli wodnej i zjonizowane powietrzem w celu usunięcia ładunków elektrostatycznych przyciągających kurz.",
-              "Warstwa 2 - Lakier podkładowy (Base Coat): wypełnia linie płynięcia tworzywa, pory i mikro-rysy formy wtryskowej, tworząc szklistą powierzchnię o napięciu powierzchniowym zoptymalizowanym pod adhezję aluminium.",
+              "Warstwa 2 - Lakier podkładowy (Base Coat): wypełnia linie płynięcia tworzywa, pory i mikrorysy formy wtryskowej, tworząc szklistą powierzchnię o napięciu powierzchniowym zoptymalizowanym pod adhezję aluminium.",
               "Warstwa 3 - Aluminium PVD (99,99%): nadaje 100% metaliczny blask, nieprzezroczystość świetlną oraz właściwości refleksyjne lub ekranujące.",
               "Warstwa 4 - Lakier nawierzchniowy (Top Coat): zamyka mikropory aluminium, chroni przed ścieraniem, potem dłoni, alkoholami i promieniowaniem UV oraz pozwala barwić powłokę pigmentami transparentnymi.",
             ],
           },
           {
             h3: "Metalizacja próżniowa PVD a chromowanie galwaniczne - porównanie dla przemysłu",
-            body: "Tradycyjne chromowanie galwaniczne jest ograniczone głównie do metali oraz wąskiej grupy tworzyw (ABS do galwanizacji) wytrawianych w agresywnych kąpielach kwasu chromowego i soli palladu. Metalizacja próżniowa eliminuje toksyczne kąpiele, jest średnio o 30-50% tańsza w produkcji seryjnej i pozwala metalizować znacznie szerszą gamę materiałów: PC, PMMA, PA, PP, PS, kompozyty BMC/SMC, szkło oraz ceramikę.",
+            body: "Tradycyjne chromowanie galwaniczne jest ograniczone głównie do metali oraz wąskiej grupy tworzyw (ABS do galwanizacji) wytrawianych w kąpielach kwasu chromowego i aktywowanych solami palladu. Metalizacja próżniowa eliminuje toksyczne kąpiele, jest średnio o 30-50% tańsza w produkcji seryjnej i pozwala metalizować znacznie szerszą gamę materiałów: PC, PMMA, PA, PP, PS, kompozyty BMC/SMC, szkło oraz ceramikę.",
           },
         ],
       },
@@ -580,7 +588,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         subSections: [
           {
             h3: "Przemysł oświetleniowy, optyczny i motoryzacyjny",
-            body: "Produkujemy i regenerujemy zwierciadła reflektorów, rastry opraw przemysłowych LED, odbłyśniki lamp operacyjnych i drogowych oraz listwy i emblematy samochodowe wymagające odporności na warunki atmosferyczne i temperaturę.",
+            body: "Metalizujemy i regenerujemy zwierciadła reflektorów, rastry opraw przemysłowych LED, odbłyśniki lamp operacyjnych i drogowych oraz listwy i emblematy samochodowe wymagające odporności na warunki atmosferyczne i temperaturę.",
           },
           {
             h3: "Opakowania kosmetyczne (Beauty), perfumeria, elektronika i AGD",
@@ -646,7 +654,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KOMORA WYSOKIEJ PRÓŻNI",
           title: "Próżniowo napylona warstwa czystego aluminium (50-120 nm)",
           description:
-            "Osadzana w próżni 10⁻⁴ mbar warstwa metalu odpowiedzialna za lustrzany połysk, refleksyjność świetlną (>92%) oraz przewodnictwo ekranujące EMI/RFI.",
+            "Osadzana w próżni 10⁻⁴ mbar warstwa metalu odpowiedzialna za lustrzany połysk, refleksyjność świetlną (~90-92%) oraz przewodnictwo ekranujące EMI/RFI.",
           specs: [
             {
               label: "Grubość warstwy metalu",
@@ -658,7 +666,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             },
             {
               label: "Współczynnik odbicia",
-              value: ">92% w paśmie widzialnym VIS",
+              value: "~90-92% w paśmie widzialnym VIS",
             },
           ],
           previewStyle:
@@ -698,7 +706,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       steps: [
         {
           num: "01",
-          title: "Montaż na oprzyrządowaniu i mycie jonizacyjne",
+          title: "Montaż na oprzyrządowaniu i odpylanie zjonizowanym powietrzem",
           desc: "Dobieramy dedykowane uchwyty (satelity) eliminujące cienie napylania, odtłuszczamy detale i odmuchujemy je zjonizowanym powietrzem w strefie czystej.",
           param: "Eliminacja wtrąceń pyłowych",
         },
@@ -706,7 +714,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           num: "02",
           title: "Aplikacja i wygrzewanie lakieru Base Coat",
           desc: "Nakładamy lakier podkładowy dopasowany chemicznie do rodzaju tworzywa lub metalu, a następnie polimeryzujemy powłokę w piecu grzewczym lub tunelu UV.",
-          param: "Adhezja międzywarstwowa 5B",
+          param: "Adhezja międzywarstwowa: klasa 0 (ISO 2409)",
         },
         {
           num: "03",
@@ -761,7 +769,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           badge: "OPTYKA I OŚWIETLENIE PRZEMYSŁOWE",
-          h3: "Zwierciadła techniczne o refleksji >92%",
+          h3: "Zwierciadła techniczne o refleksji ~90-92%",
           body: "Metalizujemy rastry, reflektory halowe, szperacze i elementy aparatury medycznej wymagające najwyższej czystości optycznej i odporności na podwyższoną temperaturę pracy.",
           spec: "Podkłady wysokotemperaturowe do 220°C",
         },
@@ -777,7 +785,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           h3: "Wsad produkcyjny detali technicznych w komorze wysokiej próżni",
           desc: "Równomierne napylanie złożonych geometrycznie komponentów na dedykowanym oprzyrządowaniu planetarnym zaprojektowanym w zakładzie STANIAX.",
           param:
-            "Powtarzalność partii: >99,2% detali zgodnych w pierwszym przebiegu",
+            "Kontrola powtarzalności partii względem zatwierdzonego wzorca",
           imageKey: "vacuumChamber",
           alt: "Wnętrze komory do metalizacji próżniowej PVD w zakładzie STANIAX Józefów",
         },
@@ -793,7 +801,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KOMPONENTY MASZYNOWE I OŚWIETLENIOWE",
           h3: "Powłoki refleksyjne i dekoracyjne na detalach technicznych",
           desc: "Połączenie wysokiej przyczepności podkładu technicznego z lustrzaną warstwą aluminium zabezpieczoną bezbarwnym lakierem poliuretanowym.",
-          param: "Klasa przyczepności: 5B (ISO 2409)",
+          param: "Przyczepność: klasa 0 (ISO 2409)",
           imageKey: "vacuumPart",
           alt: "Detale przemysłowe i oświetleniowe po procesie metalizacji próżniowej w STANIAX",
         },
@@ -815,6 +823,10 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         {
           q: "Czy metalizacja próżniowa zmienia wymiary detalu lub blokuje gwinty i zatrzaski?",
           a: "Sama warstwa aluminium napylana w próżni ma grubość zaledwie 50-120 nanometrów (0,05-0,12 µm), więc jest całkowicie pomijalna wymiarowo. Całkowita grubość układu z lakierem podkładowym i nawierzchniowym wynosi 15-35 µm. Jeśli detal posiada bardzo ciasne pasowania lub gwinty, stosujemy maskowanie stref montażowych na etapie mocowania na oprzyrządowaniu.",
+        },
+        {
+          q: "Od czego zależy cena metalizacji próżniowej?",
+          a: "Metalizacja próżniowa - cena zależy od wielkości detalu (ile sztuk mieści się w komorze), liczby sztuk, materiału, przygotowania powierzchni i lakieru nawierzchniowego (bezbarwny, barwiony, mat). Krótka seria kosztuje więcej za sztukę niż pełny wsad komory. Do wyceny wystarczą zdjęcia, wymiary i planowana ilość.",
         },
         {
           q: "Jaka jest minimalna wielkość zamówienia (MOQ) i czas realizacji?",
@@ -882,7 +894,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       "Metalizacja próżniowa tworzyw sztucznych, chromowanie tworzyw sztucznych i chromowanie plastiku w STANIAX. Lustrzany chrom, złoto i satyna na ABS, PC, PP.",
     breadcrumbLabel: "Metalizacja tworzyw sztucznych (chromowanie plastiku)",
     heroBadge:
-      "Ekologiczna alternatywa dla galwanizacji ABS · 0% Cr6+ · Dowolny polimer",
+      "Ekologiczna alternatywa dla galwanizacji ABS · 0% Cr6+ · Większość tworzyw",
     h1: "Metalizacja próżniowa tworzyw sztucznych - chromowanie tworzyw sztucznych i plastiku",
     lead: "Metalizacja tworzyw sztucznych (określana potocznie jako chromowanie plastiku lub metalizacja plastiku) pozwala nadać lekkim wypraskom wtryskowym oraz elementom drukowanym 3D perfekcyjny wygląd litego metalu. W zakładzie STANIAX nakładamy powłoki lustrzanego chromu, złota, miedzi oraz satynowego inoxu na detale z ABS, PC, PC/ABS, PMMA, PS, PA oraz poliolefin (PP/PE) bez ograniczeń klasycznej galwanizacji.",
     ctaPrimaryLabel: "Wyceń metalizację tworzyw sztucznych →",
@@ -916,7 +928,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
     scopeSection: {
       h2: "Jakie tworzywa sztuczne metalizujemy i jak dobieramy technologię?",
       intro:
-        "W klasycznej galwanizacji chemicznej można chromować niemal wyłącznie drogie gatunki tworzywa ABS/PC-ABS przez przeznaczony do trawienia w kwasie chromowym. Próżniowa metalizacja tworzyw sztucznych w STANIAX zdejmuje to ograniczenie: dzięki dedykowanym gruntom adhezyjnym i aktywacji fizykochemicznej uzyskujemy pełną przyczepność powłoki metalicznej na większości polimerów konstrukcyjnych i opakowaniowych.",
+        "W klasycznej galwanizacji chemicznej można chromować niemal wyłącznie drogie gatunki tworzywa ABS i PC/ABS przeznaczone do trawienia w kwasie chromowym. Próżniowa metalizacja tworzyw sztucznych w STANIAX zdejmuje to ograniczenie: dzięki dedykowanym gruntom adhezyjnym i aktywacji fizykochemicznej uzyskujemy pełną przyczepność powłoki metalicznej na większości polimerów konstrukcyjnych i opakowaniowych.",
       cardTitle: "Zakres usług metalizacji i chromowania plastiku w STANIAX",
       cardSubtitle:
         "Od przygotowania niskoenergetycznych poliolefin po dekoracyjne barwienie Top Coat UV",
@@ -971,7 +983,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: "Chromowanie plastiku w próżni - dlaczego wypiera galwanizację i ciężkie metale?",
         paragraphs: [
-          "Hasło „chromowanie plastiku” jeszcze dekadę temu kojarzyło się wyłącznie z kąpielami galwanicznymi. Dziś ze względu na unijne regulacje REACH (ograniczające stosowanie trójtlenku chromu) oraz nacisk na redukcję masy wyrobów, ciężar rynku przeniósł się na próżniową metalizację tworzyw sztucznych PVD. Wypraska z tworzywa sztucznego pokryta nanometryczną warstwą aluminium i twardym lakierem bezbarwnym jest wizualnie nieodróżnialna od detalu chromowanego galwanicznie, a waży o 60-70% mniej od odlewu znalowego (ZnAl) czy mosiężnego.",
+          "Hasło „chromowanie plastiku” jeszcze dekadę temu kojarzyło się wyłącznie z kąpielami galwanicznymi. Dziś ze względu na unijne regulacje REACH (ograniczające stosowanie trójtlenku chromu) oraz nacisk na redukcję masy wyrobów, ciężar rynku przeniósł się na próżniową metalizację tworzyw sztucznych PVD. Wypraska z tworzywa sztucznego pokryta nanometryczną warstwą aluminium i twardym lakierem bezbarwnym daje efekt wizualny zbliżony do detalu chromowanego galwanicznie, a waży o 60-70% mniej od odlewu znalowego (ZnAl) czy mosiężnego.",
           "Dla producentów opakowań kosmetycznych, armatury sanitarnej, oświetlenia czy akcesoriów meblowych oznacza to podwójną korzyść: niższy koszt wtrysku (możliwość stosowania tańszych granulatów PP lub PS zamiast drogiego ABS galwanicznego) oraz pełną swobodę kreowania kolorów, których tradycyjna galwanizacja w ogóle nie potrafi uzyskać.",
         ],
         subSections: [
@@ -1015,7 +1027,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "NAJCZĘŚCIEJ WYBIERANY",
           title: "Klasyczny lustrzany chrom PVD na ABS, PC i PP",
           description:
-            "Idealnie gładka, srebrzysta powłoka o refleksji >92% zastępująca chrom galwaniczny. Stosowana w emblematach motoryzacyjnych, oprawach oświetleniowych, przyciskach i zamknięciach opakowań.",
+            "Idealnie gładka, srebrzysta powłoka o refleksji ~90-92% zastępująca chrom galwaniczny. Stosowana w emblematach motoryzacyjnych, oprawach oświetleniowych, przyciskach i zamknięciach opakowań.",
           specs: [
             {
               label: "Stopień połysku (60°)",
@@ -1035,7 +1047,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           id: "luxury-gold",
-          label: "Złoto 24K & Rose Gold",
+          label: "Odcień złota 24K & Rose Gold",
           badge: "SEGMENT BEAUTY & LUXURY",
           title:
             "Złoto szampańskie, żółte 24K, Rose Gold i miedź na opakowaniach",
@@ -1150,7 +1162,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: "AUTOMOTIVE & TUNING",
           h3: "Chromowanie i dechroming (Dark Chrome) detali plastikowych",
-          body: "Odnawiamy fabryczne chromy na elementach z ABS/PC lub zmieniamy ich wykończenie na przydymiony czarny chrom i satynę z pełną odpornością na warunki drogowe.",
+          body: "Odnawiamy fabryczne chromy na elementach z ABS/PC lub zmieniamy ich wykończenie na przydymiony czarny chrom i satynę z lakierem ochronnym na warunki drogowe.",
           spec: "Możliwość realizacji od 1 sztuki lub kompletu listew",
         },
         {
@@ -1169,7 +1181,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: "KOSMETYKI & PERFUMERIA",
           h3: "Kolekcja opakowań z ABS i PP w wykończeniu złota, fioletu i chromu",
-          desc: "Zastosowanie wysoko-połyskowego podkładu UV oraz barwionych lakierów Top Coat pozwoliło uzyskać lustrzaną głębię w 6 odcieniach kolorystycznych na jednej formie wtryskowej.",
+          desc: "Zastosowanie wysokopołyskowego podkładu UV oraz barwionych lakierów Top Coat pozwoliło uzyskać lustrzaną głębię w 6 odcieniach kolorystycznych na jednej formie wtryskowej.",
           param: "Połysk zwierciadlany: >95 GU (kąt 60°)",
           imageKey: "colorfulPackaging",
           alt: "Kolorowe metalizowane opakowania kosmetyczne z tworzyw sztucznych w odcieniach złota, różu i chromu",
@@ -1203,11 +1215,11 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Ile kosztuje chromowanie plastiku / metalizacja tworzyw sztucznych?",
-          a: "W produkcji seryjnej koszt jednostkowy zależy od gabarytu detalu (ile sztuk mieści się na jednym bębnie wsadowym komory próżniowej), rodzaju tworzywa i wybranego lakieru nawierzchniowego - przy małych detalach opakowaniowych są to kwoty od kilkudziesięciu groszy do kilku złotych za sztukę. Przy pojedynczych detalach motoryzacyjnych (np. renowacja grilla, listew czy emblematów) wycena jest indywidualna i zaczyna się od ok. 150-250 zł.",
+          a: "Chromowanie plastiku - cena zależy od skali. W produkcji seryjnej koszt jednostkowy zależy od gabarytu detalu (ile sztuk mieści się na jednym bębnie wsadowym komory próżniowej), rodzaju tworzywa i wybranego lakieru nawierzchniowego - przy małych detalach opakowaniowych są to kwoty od kilkudziesięciu groszy do kilku złotych za sztukę. Przy pojedynczych detalach motoryzacyjnych (np. renowacja grilla, listew czy emblematów) wycena jest indywidualna i zaczyna się od ok. 150-250 zł.",
         },
         {
           q: "Czy powłoka chromowana na plastiku nie odpryskuje i nie ściera się od dotyku?",
-          a: "Prawidłowo wykonana metalizacja próżniowa z lakierem podkładowym i utwardzanym lakierem nawierzchniowym (Top Coat 2K lub UV) osiąga najwyższą klasę przyczepności 0/5B wg normy ISO 2409. Powłoka nie łuszczy się, nie ciemnieje od potu dłoni i jest odporna na codzienne użytkowanie oraz mycie.",
+          a: "Prawidłowo wykonana metalizacja próżniowa z lakierem podkładowym i utwardzanym lakierem nawierzchniowym (Top Coat 2K lub UV) osiąga najwyższą klasę przyczepności 0 wg normy ISO 2409 (odpowiednik 5B wg ASTM D3359). Powłoka jest odporna na łuszczenie i pot dłoni i jest odporna na codzienne użytkowanie oraz mycie.",
         },
         {
           q: "Czy wykonujecie metalizację wydruków 3D (żywic SLA, SLS, FDM)?",
@@ -1275,7 +1287,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       "Usługowe lakierowanie tworzyw sztucznych i elementów plastikowych w STANIAX (Józefów k. Warszawy). Piano Black, Soft-Touch, mat, metalik, kolory RAL i NCS.",
     breadcrumbLabel: "Lakierowanie tworzyw sztucznych i plastiku",
     heroBadge:
-      "Systemy 2K poliuretanowe, akrylowe, Soft-Touch i UV · Klasa adhezji 5B",
+      "Systemy 2K poliuretanowe, akrylowe, Soft-Touch i UV · Przyczepność: klasa 0 (ISO 2409)",
     h1: "Lakierowanie tworzyw sztucznych i elementów plastikowych",
     lead: "Profesjonalne lakierowanie tworzyw sztucznych (lakierowanie plastiku) nadaje surowym wypraskom wtryskowym jednolity kolor, szlachetną fakturę w dotyku oraz odporność na zarysowania, promieniowanie UV i agresywną chemię. W lakierni przemysłowej STANIAX w Józefowie pod Warszawą malujemy detale z ABS, PC, PP, PA, PS i PMMA w wykończeniach od głębokiego połysku Piano Black, przez aksamitny Soft-Touch, po powłoki strukturalne i metaliczne.",
     ctaPrimaryLabel: "Wyceń lakierowanie tworzyw sztucznych →",
@@ -1301,7 +1313,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         value: 5,
         suffix: "B",
-        label: "Przyczepność wg ISO 2409",
+        label: "Przyczepność wg ASTM D3359 (klasa 0 wg ISO 2409)",
         detail:
           "Najwyższa klasa adhezji powłoki lakierniczej do podłoża polimerowego w teście siatki nacięć",
       },
@@ -1334,7 +1346,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           [
             "Piano Black / High Gloss 2K & UV",
             "90 - 96 GU (lustrzany połysk)",
-            "Wysoka twardość powierzchniowa (do 3H), głębia koloru, odporność na mikro-zarysowania i chemię",
+            "Wysoka twardość powierzchniowa (do 3H), głębia koloru, odporność na mikrozarysowania i chemię",
             "Dekory wnętrz aut, obudowy sprzętu audio, flakony i zamknięcia premium",
           ],
           [
@@ -1345,7 +1357,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           ],
           [
             "Soft-Touch (powłoka haptyczna PUR)",
-            "2 - 5 GU (ultramatt aksamitny)",
+            "2 - 5 GU (ultramat aksamitny)",
             "Przyjemny, ciepły chwyt antypoślizgowy, tłumienie drgań i dźwięku, wysoka elastyczność",
             "Rączki urządzeń medycznych, obudowy powerbanków, nakrętki kosmetyczne, uchwyty",
           ],
@@ -1354,6 +1366,12 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             "5 - 15 GU (faktura ziarnista)",
             "Skuteczne krycie wad odlewniczych i wtryskowych (sink marks, weld lines) bez szpachlowania",
             "Obudowy maszyn, aparatury pomiarowej, kas fiskalnych i terminali płatniczych",
+          ],
+          [
+            "Metalik / Perła / Kameleon",
+            "od satyny do wysokiego połysku",
+            "Efekt metaliczny lub zmienny odcień zależny od kąta patrzenia, warstwa ochronna 2K lub UV",
+            "Opakowania premium, elementy dekoracyjne, sprzęt sportowy, akcesoria motoryzacyjne",
           ],
         ],
         footnote:
@@ -1370,7 +1388,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         subSections: [
           {
             h3: "Spójność kolorystyczna detali z różnych tworzyw (ABS + PP + metal)",
-            body: "Urządzenia elektroniczne, sprzęt AGD czy opakowania często składają się z kilku elementów wykonanych z różnych materiałów (np. korpus z ABS, elastyczna klapka z PP i metalowa ramka). Barwienie ich w masie granulatu zawsze daje widoczną różnicę odcienia (metameryzm). Lakierowanie wszystkich części jednym systemem nawierzchniowym w STANIAX gwarantuje 100% identyczny kolor i stopień połysku na całym wyrobie.",
+            body: "Urządzenia elektroniczne, sprzęt AGD czy opakowania często składają się z kilku elementów wykonanych z różnych materiałów (np. korpus z ABS, elastyczna klapka z PP i metalowa ramka). Barwienie ich w masie granulatu często daje widoczną różnicę odcienia, także zależną od oświetlenia (metameryzm). Lakierowanie wszystkich części jednym systemem nawierzchniowym w STANIAX pozwala uzyskać spójny kolor i stopień połysku na całym wyrobie w uzgodnionej tolerancji.",
             bullets: [
               "Kontrola barwy w oparciu o wzorce wzornikowe RAL, NCS i wzorce referencyjne klienta.",
               "Możliwość lakierowania jedno-, dwu- i trójwarstwowego (podkład adhezyjny + baza kolorystyczna/metaliczna + lakier bezbarwny 2K/UV).",
@@ -1379,7 +1397,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           },
           {
             h3: "Przygotowanie antystatyczne i odtłuszczanie wyprasek przed malowaniem",
-            body: "Przed wejściem do kabiny lakierniczej detale przechodzą mycie w dobranych alkoholach izopropylowych lub kąpielach wodnych z detergentami przemysłowymi, a następnie zdmuchiwanie zjonizowanym sprężonym powietrzem. Neutralizacja ładunku elektrostatycznego na powierzchni plastiku zapobiega osiadaniu drobinek pyłu i pozwala na idealne rozlanie lakieru typu Piano Black.",
+            body: "Przed wejściem do kabiny lakierniczej detale przechodzą mycie w alkoholu izopropylowym lub kąpielach wodnych z detergentami przemysłowymi, a następnie zdmuchiwanie zjonizowanym sprężonym powietrzem. Neutralizacja ładunku elektrostatycznego na powierzchni plastiku zapobiega osiadaniu drobinek pyłu i pozwala na idealne rozlanie lakieru typu Piano Black.",
           },
         ],
       },
@@ -1413,7 +1431,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             { label: "Połysk pod kątem 60°", value: "90 - 96 GU" },
             {
               label: "Twardość ołówkowa",
-              value: "2H - 3H (odporność na mikro-rysy)",
+              value: "2H - 3H (odporność na mikrorysy)",
             },
             {
               label: "Podłoża docelowe",
@@ -1537,7 +1555,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           num: "02",
           title: "Aplikacja promotora adhezji / podkładu na tworzywo",
           desc: "Dla PP, PE, PA i trudnych mieszanek nakładamy dedykowany grunt adhezyjny gwarantujący chemiczne związanie warstwy nawierzchniowej z polimerem.",
-          param: "Przyczepność 5B wg ISO 2409",
+          param: "Przyczepność: klasa 0 wg ISO 2409",
         },
         {
           num: "03",
@@ -1594,7 +1612,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "MOTORYZACJA I WNĘTRZA",
           h3: "Renowacja i produkcja dekorów Piano Black oraz Soft-Touch",
           body: "Usuwamy starą, lepiącą się powłokę gumowaną z przycisków i konsol samochodowych lub lakierujemy nowe serie detali wnętrza z odpornością na ścieranie i UV.",
-          spec: "Wysoka odporność na testy ścieralności i kremy do rąk",
+          spec: "Wysoka odporność na ścieranie i kremy do rąk",
         },
       ],
     },
@@ -1607,7 +1625,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KOLORYSTYKA SPECJALNA & METALIK",
           h3: "Seria detali z tworzyw sztucznych lakierowanych w wysokim połysku",
           desc: "Idealnie gładkie pokrycie skomplikowanych geometrycznie wyprasek z ABS/PC bez zacieków i wtrąceń pyłowych.",
-          param: "Połysk powłoki: 94 GU · Przyczepność 5B",
+          param: "Połysk powłoki: 94 GU · Przyczepność: klasa 0",
           imageKey: "plasticPaint1",
           alt: "Lakierowane detale z tworzyw sztucznych o wysokim połysku w zakładzie STANIAX",
         },
@@ -1623,7 +1641,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "POWŁOKI FUNKCJONALNE I OCHRONNE",
           h3: "Wykończenie ochronne UV na komponentach z poliwęglanu i ABS",
           desc: "Zabezpieczenie wyprasek pracujących w trudnych warunkach środowiskowych przed żółknięciem i zarysowaniem.",
-          param: "Test komory UV i wilgotnościowej: pełna odporność",
+          param: "Lakier z filtrem UV ograniczający żółknięcie i zarysowania",
           imageKey: "plasticPaint3",
           alt: "Gotowe komponenty z tworzyw sztucznych pokryte lakierem ochronnym w STANIAX",
         },
@@ -1636,7 +1654,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       items: [
         {
           q: "Czy lakier na plastiku nie będzie odpryskiwał przy zginaniu elementu?",
-          a: "Nie, pod warunkiem zastosowania właściwego promotora adhezji oraz uelastycznionego lakieru dwuskładnikowego (2K PUR). Dla elastycznych tworzyw (takich jak PP, TPE czy cienkościenny ABS) dobieramy żywice o wysokiej elastyczności wydłużenia, dzięki czemu powłoka pracuje razem z podłożem i nie pęka przy montażu na zatrzaski.",
+          a: "Nie, pod warunkiem zastosowania właściwego promotora adhezji oraz uelastycznionego lakieru dwuskładnikowego (2K PUR). Dla elastycznych tworzyw (takich jak PP, TPE czy cienkościenny ABS) dobieramy żywice o wysokiej elastyczności, dzięki czemu powłoka pracuje razem z podłożem i nie pęka przy montażu na zatrzaski.",
         },
         {
           q: "Czym jest powłoka Soft-Touch i jak zachowuje się w codziennym użytkowaniu?",
@@ -1648,7 +1666,11 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Czy usuwacie starą, zniszczoną gumę (Soft-Touch) z plastików samochodowych?",
-          a: "Tak, realizujemy renowację plastików wnętrza samochodów (przyciski, konsole, rączki drzwi, kratki nawiewów), w których fabryczna powłoka uległa degradacji i stała się lepka. Bezpiecznie usuwamy starą warstwę i nakładamy nowy, trwały lakier Soft-Touch, satynowy mat lub Piano Black.",
+          a: "Tak, realizujemy renowację plastików wnętrza samochodów (przyciski, konsole, rączki drzwi, kratki nawiewów), w których fabryczna powłoka uległa degradacji i stała się lepka. Bezpiecznie usuwamy starą warstwę i nakładamy nowy, trwały lakier Soft-Touch, satynowy mat lub Piano Black. Malowanie plastików samochodowych wykonujemy na elementach wymontowanych z auta.",
+        },
+        {
+          q: "Od czego zależy cena lakierowania plastiku?",
+          a: "Lakierowanie plastiku - cena zależy od rodzaju tworzywa, wielkości i kształtu detalu, liczby sztuk, maskowania oraz wykończenia. Malowanie elementów plastikowych z PP lub PA wymaga dodatkowej aktywacji i podkładu, a malowanie plastiku na połysk (Piano Black) - większej liczby warstw niż mat. Wycenę przygotowujemy na podstawie zdjęć, rysunku lub próbki.",
         },
         {
           q: "Jakie są minimalne ilości zamówienia przy lakierowaniu tworzyw sztucznych?",
@@ -1709,7 +1731,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         metaTitle: 'Lakierowanie Szkła, Flakonów i Butelek B2B | STANIAX',
     metaDesc: 'Przemysłowe lakierowanie szkła (flakonów perfum, butelek, słoiczków, kloszy) w STANIAX. Ombre, mrożenie (frost), metalik, pełne krycie RAL/Pantone i ceramika.',
     breadcrumbLabel: 'Lakierowanie szkła, flakonów i ceramiki',
-    heroBadge: 'Utwardzanie termiczne do 180°C + UV · Odporność na alkohole i pasteryzację',
+    heroBadge: 'Utwardzanie termiczne do 180°C + UV · Odporność na alkohole',
     h1: 'Lakierowanie szkła, flakonów i butelek - produkcja B2B',
     lead: "Specjalistyczne lakierowanie szkła i ceramiki (przemysłowe malowanie szkła) w zakładzie STANIAX pozwala przekształcić standardowe bezbarwne opakowania szklane - flakony perfum, butelki na alkohole premium, słoiczki kosmetyczne, szkło oświetleniowe oraz znicze - w unikalne wyroby o wysokiej wartości rynkowej. Realizujemy lakierowanie kryjące, transparentne, gradientowe (ombre), szronione (efekt mrożonego szkła frost) oraz metalizowane.",
     ctaPrimaryLabel: "Wyceń lakierowanie szkła i flakonów →",
@@ -1780,7 +1802,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           [
             "Pełne krycie (Opaque Gloss / Matte / Soft-Touch)",
             "0 - 5% (ochrona zawartości przed UV)",
-            "Całkowita blokada promieniowania światła chroniąca światłoczułe formuły kosmetyczne (retinol, wit. C)",
+            "Silne ograniczenie dostępu światła i UV chroniąca światłoczułe formuły kosmetyczne (retinol, wit. C)",
             "Słoiczki i butelki dermokosmetyków, butelki alkoholowe edycji limitowanych",
           ],
           [
@@ -1807,7 +1829,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             body: "Największym wyzwaniem przy lakierowaniu flakonów perfumeryjnych i butelek alkoholowych jest kontakt powłoki ze stężonym alkoholem etylowym (80-96%) oraz olejkami zapachowymi podczas nalewania i użytkowania, a także tarcie butelek o siebie na transporterach. W STANIAX rozwiązujemy ten problem poprzez:",
             bullets: [
               "Stosowanie silanowych promotorów przyczepności tworzących trwałe wiązania kowalencyjne Si-O-Si z powierzchnią szkła.",
-              "Wygrzewanie (wypalanie) polakierowanego szkła w temperaturze 150-180°C lub sieciowanie promieniami UV, co zapewnia pełną odporność chemiczną i twardość ołówkową powłoki.",
+              "Wygrzewanie (wypalanie) polakierowanego szkła w temperaturze 150-180°C lub sieciowanie promieniami UV, co zwiększa odporność chemiczną i twardość powłoki.",
               "Precyzyjne maskowanie szyjki i pierścienia zaciskowego (neck finish FEA 15/18/20), dzięki czemu lakier nie dostaje się pod kołnierz pompki atomizera.",
             ],
           },
@@ -1985,7 +2007,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "ŚWIECE, OŚWIETLENIE I CERAMIKA",
           h3: "Powłoki termoodporne na szkło świecowe i klosze lamp",
           body: "Stosujemy systemy lakiernicze wygrzewane w wysokiej temperaturze, które nie żółkną i nie wydzielają zapachu podczas nagrzewania szkła przez płomień świecy lub źródło LED.",
-          spec: "Pełna odporność termiczna do 180°C",
+          spec: "Utwardzanie termiczne do 180°C",
         },
       ],
     },
@@ -2006,7 +2028,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "SZKŁO UŻYTKOWE I DEKORACYJNE",
           h3: "Efekty przejść tonalnych (ombre) i barwienia transparentnego",
           desc: "Równomierne napylenie lakieru organicznego utwardzanego termicznie w piecu na szkle o zróżnicowanym przekroju.",
-          param: "Przyczepność na szkle po teście wodnym: 5B (ISO 2409)",
+          param: "Przyczepność na szkle po teście wodnym: klasa 0 (ISO 2409)",
           imageKey: "glassPaint2",
           alt: "Szklane opakowania po procesie lakierowania gradientowego ombre i barwienia w STANIAX",
         },
@@ -2014,7 +2036,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "SERIE B2B DLA MAREK PREMIUM",
           h3: "Wykończenie połyskowe i satynowe na szkle opakowaniowym",
           desc: "Powtarzalna produkcja seryjna z kontrolą odcienia w świetle dziennym D65 i bezpiecznym pakowaniem w kratownice.",
-          param: "Kompatybilność z hot-stampingiem i sitodrukiem: 100%",
+          param: "Przygotowanie pod hot-stamping i sitodruk (po próbie)",
           imageKey: "glassPaint3",
           alt: "Seria polakierowanych butelek i słoiczków szklanych gotowych do konfekcjonowania",
         },
@@ -2035,7 +2057,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: "Dlaczego niektóre nowe butelki z huty wymagają specjalnego mycia przed lakierowaniem?",
-          a: "Huty szkła nakładają na zewnętrzną ściankę gorących butelek tzw. powłoki poślizgowe (hot-end i cold-end coating, np. na bazie polietylenu lub kwasu oleinowego), aby butelki nie rysowały się na taśmach w hucie. Taka warstwa drastycznie obniża przyczepność lakieru. W STANIAX usuwamy ją termiczno-chemicznie i aktywujemy szkło płomieniowo przed malowaniem.",
+          a: "Huty szkła nakładają na zewnętrzną ściankę gorących butelek tzw. powłoki poślizgowe (cold-end coating, np. na bazie polietylenu lub kwasu oleinowego), aby butelki nie rysowały się na taśmach w hucie. Taka warstwa drastycznie obniża przyczepność lakieru. W STANIAX usuwamy ją termiczno-chemicznie i aktywujemy szkło płomieniowo przed malowaniem.",
         },
         {
           q: "Jaka jest minimalna ilość flakonów lub słoiczków do lakierowania (MOQ)?",
@@ -2097,11 +2119,11 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
   "spray-painting": {
     navLabel: "Lakierowanie natryskowe",
     shortSummary:
-      "Usługowa lakiernia przemysłowa (mokro na mokro / 2K PUR / epoksyd / akryl) w pełnej palecie RAL i NCS na metalu, tworzywach, szkle i kompozytach.",
+      "Usługowa lakiernia przemysłowa (na mokro: 2K PUR / epoksyd / akryl) w pełnej palecie RAL i NCS na metalu, tworzywach, szkle i kompozytach.",
         metaTitle: 'Lakiernia: Lakierowanie Przemysłowe i Ozdobne RAL | STANIAX',
     metaDesc: 'Lakierowanie natryskowe, przemysłowe i lakierowanie ozdobne w STANIAX (Józefów k. Warszawy). Malowanie na mokro metali, odlewów i tworzyw w palecie RAL i NCS.',
     breadcrumbLabel: 'Lakierowanie natryskowe i przemysłowe',
-    heroBadge: 'Lakiernia przemysłowa na mokro · 213 kolorów RAL Classic + NCS · Metale i tworzywa',
+    heroBadge: 'Lakiernia przemysłowa na mokro · 216 kolorów RAL Classic + NCS · Metale i tworzywa',
     h1: 'Lakiernia przemysłowa - lakierowanie natryskowe i lakierowanie ozdobne RAL / NCS',
     lead: "Lakiernia przemysłowa STANIAX w Józefowie pod Warszawą (obsługująca zlecenia B2B, jakich wymagają nowoczesne lakiernie przemysłowe) świadczy kompleksowe usługi lakierowania natryskowego (malowania na mokro) komponentów metalowych, odlewów aluminiowych i znalowych, laminatów kompozytowych, tworzyw sztucznych oraz drewna/MDF. W przeciwieństwie do malowania proszkowego nasza technologia natrysku hydrodynamicznego i pneumatycznego pozwala lakierować materiały wrażliwe na wysoką temperaturę, uzyskiwać gładkość klasy automotive (A-Class Surface) oraz łączyć na jednym wyrobie detale z różnych surowców w identycznym odcieniu RAL, NCS lub Pantone.",
     ctaPrimaryLabel: "Wyceń lakierowanie natryskowe →",
@@ -2111,7 +2133,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       "Przemysłowe lakierowanie natryskowe komponentów technicznych w kabinie lakierniczej STANIAX",
     metrics: [
       {
-        value: 213,
+        value: 216,
         label: "Kolorów wzornika RAL Classic",
         detail:
           "Plus pełna paleta NCS (1950 odcieni), Pantone oraz recepturowanie wg wzorca klienta",
@@ -2189,7 +2211,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: "Kiedy lakierowanie natryskowe na mokro jest lepszym wyborem niż lakiernia proszkowa?",
         paragraphs: [
-          "Inżynierowie produktu i działy zakupów często stają przed wyborem technologii wykończenia obudów, paneli czołowych, radiatorów aluminiowych czy armatury. Choć malowanie proszkowe sprawdza się na prostych konstrukcjach stalowych, lakierowanie natryskowe na mokro w lakierni przemysłowej STANIAX jest niezastąpione w czterech sytuacjach produkcyjnych:",
+          "Inżynierowie produktu i działy zakupów często stają przed wyborem technologii wykończenia obudów, paneli czołowych, radiatorów aluminiowych czy armatury. Choć malowanie proszkowe sprawdza się na prostych konstrukcjach stalowych, lakierowanie natryskowe na mokro w lakierni przemysłowej STANIAX sprawdza się szczególnie w dwóch sytuacjach produkcyjnych:",
           "Po pierwsze - gdy detal jest wykonany z odlewu znalowego (ZnAl) lub ciśnieniowego odlewu aluminiowego z mikroporowatością, który w piecu proszkowym w temperaturze 200°C „gazuje”, tworząc pęcherze i kratery na powierzchni. W lakierowaniu na mokro utwardzamy powłokę 2K PUR w temperaturze 60°C, uzyskując gładką powierzchnię bez wad odlewniczych. Po drugie - gdy urządzenie składa się z części metalowych i plastikowych, które po zmontowaniu muszą mieć identyczny odcień i stopień matowości.",
         ],
         subSections: [
@@ -2198,7 +2220,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
             body: "Metale nieżelazne i stal kwasoodporna posiadają pasywną warstwę tlenkową utrudniającą przyczepność zwykłych farb. W naszym procesie technologicznym stosujemy:",
             bullets: [
               "Odtłuszczanie wieloetapowe i obróbkę strumieniowo-ścierną lub włókninami scotti dla rozwinięcia powierzchni właściwej metalu.",
-              "Podkłady epoksydowe dwuskładnikowe (2K EP) oraz grunty reaktywne (Wash Primer) zapewniające ochronę antykorozyjną w klasach C2-C4 i przyczepność 5B.",
+              "Podkłady epoksydowe dwuskładnikowe (2K EP) oraz grunty reaktywne (Wash Primer) poprawiające ochronę antykorozyjną i przyczepność (kontrola wg ISO 2409).",
               "Szpachlowanie natryskowe i wyrównywanie porów na odlewach aluminiowych, żeliwnych oraz laminatach kompozytowych przed nałożeniem bazy kolorystycznej.",
             ],
           },
@@ -2238,7 +2260,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           id: "matte",
           label: "Głęboki Mat (Deep Matte)",
           gloss: "4 - 10 GU",
-          desc: "Nowoczesna, całkowicie bezrefleksyjna powierzchnia architektoniczna i techniczna.",
+          desc: "Nowoczesna, powierzchnia architektoniczna i techniczna o bardzo niskim połysku.",
         },
         {
           id: "structure",
@@ -2264,7 +2286,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           title:
             "Aplikacja podkładu antykorozyjnego / adhezyjnego (2K EP / Primer)",
           desc: "Nakładamy podkład epoksydowy, reaktywny lub wypełniający dopasowany do stali, aluminium, odlewu ZnAl, kompozytu lub tworzywa sztucznego.",
-          param: "Izolacja korozyjna i adhezja 5B",
+          param: "Izolacja korozyjna i adhezja wg ISO 2409",
         },
         {
           num: "03",
@@ -2300,7 +2322,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         "Lakiery dwuskładnikowe 2K poliuretanowe i epoksydowe",
         "Wykończenia strukturalne i młotkowe",
         "Powłoki Soft-Touch na metalu i tworzywach",
-        "Lakiery metaliczne, perłowe i anodowane",
+        "Lakiery metaliczne, perłowe i z efektem anodowania",
         "Maskowanie gwintów i stref stykowych EMC",
         "Lakierowanie krótkich serii i prototypów (2-3 dni)",
       ],
@@ -2334,13 +2356,13 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "KOMPONENTY PRZEMYSŁOWE",
           h3: "Lakierowanie natryskowe 2K PUR obudów i korpusów technicznych",
           desc: "Wielowarstwowy układ epoksydowo-poliuretanowy na odlewach metalowych z precyzyjnym maskowaniem otworów montażowych.",
-          param: "Grubość układu DFT: 55 µm · Przyczepność 5B",
+          param: "Grubość układu DFT: 55 µm · Przyczepność: klasa 0",
           imageKey: "sprayPaint1",
           alt: "Przemysłowe lakierowanie natryskowe korpusów i detali technicznych w STANIAX",
         },
         {
           badge: "DETALE DEKORACYJNE I OŚWIETLENIOWE",
-          h3: "Wykończenie metaliczne i wysoko-połyskowe w palecie specjalnej",
+          h3: "Wykończenie metaliczne i wysokopołyskowe w palecie specjalnej",
           desc: "Aplikacja lakieru bazowego metalicznego oraz bezbarwnego lakieru 2K dająca głębię klasy automotive bez skórki pomarańczy.",
           param: "Połysk powierzchni: >92 GU (kąt 60°)",
           imageKey: "sprayPaint2",
@@ -2350,7 +2372,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           badge: "SERIE PRODUKCYJNE NA ZAWIESZKACH",
           h3: "Seryjne malowanie natryskowe elementów 3D - standard nowoczesnych lakierni przemysłowych",
           desc: "Równomierne pokrycie trudno dostępnych zakamarków i krawędzi na dedykowanych stojakach obrotowych.",
-          param: "100% powtarzalności koloru RAL/NCS w partii",
+          param: "Kontrola powtarzalności koloru RAL/NCS w partii",
           imageKey: "sprayPaint3",
           alt: "Seryjne lakierowanie natryskowe elementów przemysłowych w lakierni STANIAX Józefów",
         },
@@ -2378,7 +2400,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
           a: "Tak. Posiadamy własną mieszalnię i współpracujemy z dostawcami przemysłowych systemów lakierniczych, dzięki czemu dorabiamy dowolny odcień z wzorników RAL Classic, RAL Design, NCS, Pantone lub na podstawie dostarczonego detalu wzorcowego już od pojedynczych sztuk i krótkich serii.",
         },
         {
-          q: "Jakie są maksymalne wymiary elementów malowanych w kabinie STANIAX?",
+          q: "Jakiej wielkości elementy malujecie w kabinie STANIAX?",
           a: "W naszych kabinach lakierniczych malujemy zarówno drobne elementy precyzyjne o wymiarach kilku milimetrów (mocowane na dedykowanych stelażach), jak i większe obudowy urządzeń, osłony oraz detale konstrukcyjne.",
         },
         {
@@ -2420,7 +2442,7 @@ export const SERVICES_PL: Record<ServiceId, ServiceLocaleContent> = {
         {
           path: "/metalizacja-prozniowa",
           anchorText:
-            "Metalizacja próżniowa PVD - lustrzane powłoki aluminiowe i chromowe",
+            "Metalizacja próżniowa PVD - lustrzane powłoki aluminiowe z efektem chromu",
           badge: "METALIZACJA PRÓŻNIOWA",
           desc: "Połącz lakierowanie natryskowe z napylaniem próżniowym, aby uzyskać efekt chromu i złota.",
         },

@@ -8,6 +8,7 @@ export type NewsImageKey =
   | 'plasticPainting'
   | 'vacuumPart'
   | 'sprayPainting'
+  | 'paintedCaps'
 
 export interface NewsItemData {
   title: string
@@ -80,7 +81,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       excerpt:
         'Branża kosmetyczna przechodzi rewolucję opakowaniową. Poznaj zalety metalizacji próżniowej oraz lakierowania tworzyw i szkła w segmencie beauty.',
       homeSummary:
-        'Zastosowanie chromu, złota PVD i powłok UV na zamknięciach, atomizerach i opakowaniach kosmetycznych z PP, ABS i szkła.',
+        'Zastosowanie efektu chromu i złota PVD oraz powłok UV na zamknięciach, atomizerach i opakowaniach kosmetycznych z PP, ABS i szkła.',
       ctaLabel: 'Czytaj studium metalizacji w branży beauty',
       imageKey: 'colorfulPackaging',
       path: '/news/metalizacja-prozniowa-rewolucjonizuje-branze-beauty',
@@ -92,7 +93,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       excerpt:
         'Nasz zespół technologiczny rozwija procedury kontroli przyczepności metodą siatki nacięć ISO 2409 oraz pomiaru połysku i powtarzalności barwy dla serii B2B.',
       homeSummary:
-        'Badania adhezji metodą siatki nacięć klasy 5B, pomiar połysku GU oraz wysoka powtarzalność barwy przy lakierowaniu tworzyw.',
+        'Badania adhezji metodą siatki nacięć wg ISO 2409 (klasa 0), pomiar połysku GU oraz wysoka powtarzalność barwy przy lakierowaniu tworzyw.',
       ctaLabel: 'Sprawdź standardy lakierowania tworzyw B2B',
       imageKey: 'plasticPainting',
       path: '/lakierowanie-tworzyw-sztucznych',
@@ -155,7 +156,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       excerpt:
         'Our engineering team expanded ISO 2409 cross-cut adhesion testing, 60-degree gloss unit (GU) verification, and batch-to-batch color consistency protocols for high-volume cosmetic flacons, ABS housings, and automotive headlamp reflector batches across all vacuum chambers.',
       homeSummary:
-        'Cross-cut adhesion Class 5B validation, GU gloss repeatability, and color consistency for industrial plastic parts painting.',
+        'ISO 2409 Class 0 cross-cut adhesion checks, GU gloss repeatability, and color consistency for industrial plastic parts painting.',
       ctaLabel: 'Explore industrial plastic painting QA',
       imageKey: 'plasticPainting',
       path: '/en/plastic-parts-painting',
@@ -218,7 +219,7 @@ export const NEWS_ITEMS_BY_LANG: Record<'pl' | 'en' | 'de', NewsItemData[]> = {
       excerpt:
         'Unser Ingenieurteam hat erweiterte Prüfprotokolle nach ISO 2409 sowie Glanzgrad- und Farbkonstanzprüfungen für Kosmetik- und Automotive-Serien eingeführt.',
       homeSummary:
-        'Gitterschnittprüfung Klasse 5B, GU-Glanzgradkontrolle und reproduzierbare RAL-/NCS-Serienlackierung auf Kunststoffteilen.',
+        'Gitterschnittprüfung nach ISO 2409 (Gt 0), GU-Glanzgradkontrolle und reproduzierbare RAL-/NCS-Serienlackierung auf Kunststoffteilen.',
       ctaLabel: 'Standards der Kunststofflackierung ansehen',
       imageKey: 'plasticPainting',
       path: '/de/kunststofflackierung',
@@ -259,12 +260,12 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Przygotowanie podłoża i aktywacja powierzchni',
           detail:
-            'Tworzywa trudnozwilżalne (PP, PE, PA) wymagają kontrolowanej obróbki płomieniowej lub aktywacji fizykochemicznej oraz dobranego podkładu adhezyjnego (Base Coat) wygładzającego mikrostrukturę wypraski przed wprowadzeniem do komory wysokiej próżni.',
+            'Tworzywa wymagające specjalnego przygotowania (PP, PE, PA) wymagają kontrolowanej obróbki płomieniowej lub aktywacji fizykochemicznej oraz dobranego podkładu adhezyjnego (Base Coat) wygładzającego mikrostrukturę wypraski przed wprowadzeniem do komory wysokiej próżni.',
         },
         {
           label: 'Kontrola przyczepności wg PN-EN ISO 2409 i pomiar połysku GU',
           detail:
-            'Każda seria próbna i produkcyjna weryfikowana jest testem siatki nacięć wg PN-EN ISO 2409 (oczekiwana klasa 0 / 5B), pomiarem grubości warstwy i połysku GU, testem odporności na stężony etanol w branży perfumeryjnej oraz odpornością termiczną dla odbłyśników samochodowych.',
+            'Każda seria próbna i produkcyjna weryfikowana jest testem siatki nacięć wg PN-EN ISO 2409 (oczekiwana klasa 0), pomiarem grubości warstwy i połysku GU, testem odporności na stężony etanol w branży perfumeryjnej oraz odpornością termiczną dla odbłyśników samochodowych.',
         },
         {
           label: 'Dobór wykończenia pod konkretny sektor przemysłu',
@@ -308,12 +309,12 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Substrate Pretreatment & Surface Activation',
           detail:
-            'Low-surface-energy polymers (PP, PE, PA) undergo flame or physicochemical activation followed by leveling UV Base Coat lacquers so the nanometer-scale aluminum mirror film achieves uniform gloss without orange-peel defects.',
+            'Low-surface-energy polymers (PP, PE) and hygroscopic PA undergo flame or physicochemical activation followed by leveling UV Base Coat lacquers so the nanometer-scale aluminum mirror film achieves uniform gloss without orange-peel defects.',
         },
         {
           label: 'ISO 2409 Adhesion & Chemical Resistance Testing',
           detail:
-            'Pilot and serial production batches are validated using ISO 2409 cross-cut adhesion tests (Class 0 / 5B target), cosmetic alcohol resistance protocols for perfume closures, and thermal aging stability for headlamp optics.',
+            'Pilot and serial production batches are validated using ISO 2409 cross-cut adhesion tests (Class 0 target), cosmetic alcohol resistance protocols for perfume closures, and thermal aging stability for headlamp optics.',
         },
         {
           label: 'Sector-Specific Topcoat Systems',
@@ -351,7 +352,7 @@ export const NEWS_PAGE_CONTENT = {
     editorialGuide: {
       title: 'STANIAX-Ingenieurstandards für PVD-Metallisierung & Industrielackierung',
       intro:
-        'Alle Fachbeiträge unserer Wissensdatenbank basieren unmittelbar auf der Serienpraxis unseres Werks in Józefów bei Warschau. Seit über 25 Jahren verbinden wir hochreine 99,99-%-Aluminium-PVD-Vakuummetallisierung in industriellen Hochvakuumkammern mit HVLP-Nasslackierung, thermischer Einbrenntechnik und UV-Schutzlacken. Unsere Praxisleitfäden unterstützen Konstrukteure, industrielle Einkäufer, Verpackungsentwickler und Kfz-Fachbetriebe dabei, die optimale Oberflächentechnologie zwischen Hochvakuumbedampfung, Kunststoffverchromung und Mehrschichtlackierung fundiert auszuwählen.',
+        'Alle Fachbeiträge unserer Wissensdatenbank basieren unmittelbar auf der Serienpraxis unseres Werks in Józefów bei Warschau. Aufbauend auf über 25 Jahren Erfahrung unseres Mentors Dariusz Staniak verbinden wir hochreine 99,99-%-Aluminium-PVD-Vakuummetallisierung in industriellen Hochvakuumkammern mit HVLP-Nasslackierung, thermischer Einbrenntechnik und UV-Schutzlacken. Unsere Praxisleitfäden unterstützen Konstrukteure, industrielle Einkäufer, Verpackungsentwickler und Kfz-Fachbetriebe dabei, die optimale Oberflächentechnologie zwischen Hochvakuumbedampfung, Kunststoffverchromung und Mehrschichtlackierung fundiert auszuwählen.',
       standardsTitle: 'Technische Prüfkriterien & Prozessparameter in der Serienfertigung',
       standards: [
         {
@@ -362,7 +363,7 @@ export const NEWS_PAGE_CONTENT = {
         {
           label: 'Gitterschnittprüfung PN-EN ISO 2409 & Beständigkeitstests für Kosmetik und Kfz',
           detail:
-            'Jede Vorserie und jedes Produktionslos prüfen wir systematisch auf Haftfestigkeit per Gitterschnitt nach PN-EN ISO 2409 (Zielklasse Gt 0 bzw. 5B) sowie Schichtdicke und Glanzgrad (GU). Darüber hinaus erfolgen Alkohol-, Parfümöl- und Schweißtests für Kosmetikverschlüsse sowie thermische Belastungsprüfungen für Scheinwerfer-Reflektoren.',
+            'Jede Vorserie und jedes Produktionslos prüfen wir systematisch auf Haftfestigkeit per Gitterschnitt nach PN-EN ISO 2409 (Zielklasse Gt 0) sowie Schichtdicke und Glanzgrad (GU). Darüber hinaus erfolgen Alkohol-, Parfümöl- und Schweißtests für Kosmetikverschlüsse sowie thermische Belastungsprüfungen für Scheinwerfer-Reflektoren.',
         },
         {
           label: 'Branchenspezifische Decklack- & PVD-Systeme (Chrom, Gold, RAL, NCS)',

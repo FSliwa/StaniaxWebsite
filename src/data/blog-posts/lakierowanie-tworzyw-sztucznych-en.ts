@@ -82,7 +82,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Injection-molded thermoplastics are lightweight, cost-effective, and give designers geometric freedom, yet raw molded surfaces rarely meet A-Class visual or durability targets. Weld lines, gate blush, glass-fiber surfacing, and gloss variations across ribs are visible right out of the mold. Moreover, when an assembly combines an ABS housing, a flexible PP cover, and a die-cast bezel, coloring resins in mass inevitably produces noticeable shade mismatch (metamerism).',
+      text: 'Injection-molded thermoplastics are lightweight, cost-effective, and give designers geometric freedom, yet raw molded surfaces rarely meet A-Class visual or durability targets. Weld lines, gate blush, glass-fiber surfacing, and gloss variations across ribs are visible right out of the mold. Moreover, when an assembly combines an ABS housing, a flexible PP cover, and a die-cast bezel, coloring resins in mass inevitably produces noticeable shade mismatch .',
     },
     {
       type: 'h3',
@@ -271,7 +271,7 @@ const article: BlogArticle = {
     {
       type: 'ul',
       items: [
-        '**Cross-cut adhesion per PN-EN ISO 2409:** A calibrated multi-blade cutter scores a lattice through the film down to the polymer, followed by standardized tape pull-off. Class 0 (5B) indicates crisp cuts with zero square detachment.',
+        '**Cross-cut adhesion per PN-EN ISO 2409:** A calibrated multi-blade cutter scores a lattice through the film down to the polymer, followed by standardized tape pull-off. Class 0 indicates crisp cuts with zero square detachment.',
         '**Dry film thickness & 60° gloss (GU):** Verified via ultrasonic / cross-section checks and calibrated glossmeters across batch reference samples.',
         '**Shade repeatability:** Checked under controlled D65 daylight illumination against physical RAL, NCS, Pantone, or signed master limit samples.',
         '**Chemical & abrasion testing:** Contact and rub tests using 96% perfumery ethanol, hand creams, sebum, or household cleaners matched to the end-use environment.',
@@ -303,7 +303,7 @@ const article: BlogArticle = {
   faq: [
     {
       q: 'Can almost any injection-molded plastic be painted industrially?',
-      a: 'Yes - ABS, PC, PC/ABS, PMMA, PS, SAN, and PA are routinely coated with tailored primers, while low-energy PP and PE achieve Class 0 (5B) adhesion after flame or physicochemical surface activation and polyolefin priming. Only pure PTFE and unprimed POM resist permanent bonding.',
+      a: 'Yes - ABS, PC, PC/ABS, PMMA, PS, SAN, and PA are routinely coated with tailored primers, while low-energy PP and PE achieve Class 0 adhesion after flame or physicochemical surface activation and polyolefin priming. Only pure PTFE and unprimed POM resist permanent bonding.',
     },
     {
       q: 'Why does paint peel or flake off plastic parts?',
@@ -352,7 +352,7 @@ const article: BlogArticle = {
       url: '/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization',
     },
     {
-      label: 'Analysis: Hexavalent Chromium REACH Ban & PVD Alternative',
+      label: 'Analysis: Hexavalent Chromium REACH Ban Proposal & PVD Alternative',
       url: '/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative',
     },
     {

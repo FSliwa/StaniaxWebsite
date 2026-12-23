@@ -6,6 +6,7 @@ import newReflectorsImage from '@/assets/odblysniki-nowe-1.jpeg'
 import plasticPaintingImage from '@/assets/lakierowanie-tworzyw-1.jpeg'
 import vacuumPartImage from '@/assets/vacuum-metalization.jpg'
 import sprayPaintingImage from '@/assets/lakierowanie-natryskowe-4.jpeg'
+import paintedCapsImage from '@/assets/lakierowanie-tworzyw-4.jpeg'
 
 /**
  * Zdjęcia kart aktualności i nagłówków artykułów.
@@ -23,4 +24,5 @@ export const NEWS_IMAGES: Record<NewsImageKey, string> = {
   plasticPainting: plasticPaintingImage,
   vacuumPart: vacuumPartImage,
   sprayPainting: sprayPaintingImage,
+  paintedCaps: paintedCapsImage,
 }

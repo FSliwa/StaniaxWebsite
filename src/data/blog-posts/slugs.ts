@@ -27,6 +27,11 @@ export const BLOG_POST_GROUPS: Array<{ pl: string; en: string; de: string }> = [
     en: '/en/news/uv-cured-vs-2k-coatings-differences-applications',
     de: '/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen',
   },
+  {
+    pl: '/news/lakierowanie-polipropylenu-przyczepnosc-plazma-primery',
+    en: '/en/news/polypropylene-painting-adhesion-flame-plasma-primers',
+    de: '/de/news/polypropylen-lackieren-haftung-beflammen-plasma-primer',
+  },
 ]
 
 export const BLOG_POST_SLUGS: string[] = BLOG_POST_GROUPS.flatMap((g) => [g.pl, g.en, g.de])
