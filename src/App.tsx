@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import React, { Suspense, lazy, useEffect } from 'react'
+import { Toaster } from 'sonner'
 import { ScrollProgress } from './components/ui/ScrollProgress'
 import { CookieBanner } from './components/CookieBanner'
 import { SERVICE_ORDER, SERVICE_SLUGS } from './data/services'
@@ -163,6 +164,7 @@ function App() {
         </Routes>
       </Suspense>
       <CookieBanner lang={detectedLang} />
+      <Toaster position="top-right" richColors />
     </>
   )
 }
