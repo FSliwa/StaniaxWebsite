@@ -35,7 +35,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     pl: {
       metaTitle: 'Metalizacja próżniowa vs malowanie proszkowe | STANIAX',
       metaDesc:
-        'Porównanie PVD i malowania proszkowego „chrom”: refleksyjność >92% vs ~55%, temperatura wygrzewania 60°C vs 180-200°C oraz obróbka tworzyw ABS, PC i metali.',
+        'Porównanie PVD i malowania proszkowego „chrom”: refleksyjność ~90-92% vs ~55%, temperatura wygrzewania 60°C vs 180-200°C oraz obróbka tworzyw ABS, PC i metali.',
       badge: 'Porównanie powłok: PVD vs Proszek',
       h1: 'Metalizacja próżniowa PVD vs malowanie proszkowe w efekcie chromu',
       subtitle:
@@ -44,12 +44,12 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Malowanie proszkowe „efekt chrom”',
       directAnswerQuestion: 'Czym różni się metalizacja próżniowa PVD od malowania proszkowego w kolorze chromu?',
       directAnswer:
-        'Malowanie proszkowe wymaga pieca 180-200 °C (co topi tworzywa ABS, PC i PP) oraz daje jedynie metaliczny srebrny półpołysk o odbiciu ok. 50-60% ze skórką pomarańczy. Metalizacja próżniowa PVD w STANIAX osadza czyste aluminium 99,99% poniżej 70 °C, zapewniając lustro optyczne >92% bez zaokrąglania ostrych krawędzi i gwintów.',
+        'Malowanie proszkowe wymaga pieca 180-200 °C (co topi tworzywa ABS, PC i PP) oraz daje jedynie metaliczny srebrny półpołysk o odbiciu ok. 50-60% ze skórką pomarańczy. Metalizacja próżniowa PVD w STANIAX osadza czyste aluminium 99,99% poniżej 70 °C, zapewniając lustro optyczne ~90-92% bez zaokrąglania ostrych krawędzi i gwintów.',
       verdictTitle: 'Werdykt technologiczny B2B',
       verdictSummary:
         'Wybierz malowanie proszkowe do grubowarstwowej ochrony antykorozyjnej stalowych ogrodzeń i felg. Wybierz metalizację próżniową PVD w STANIAX wszędzie tam, gdzie liczy się prawdziwe lustro chromu lub złota, obróbka tworzyw sztucznych, szkła lub odbłyśników oświetleniowych.',
       comparisonRows: [
-        { parameter: 'Efekt wizualny i odbicie światła', optionA: 'Prawdziwe lustro >92% (Al 99,99%)', optionB: 'Srebrny metalik ~50-60%, widoczne ziarno' },
+        { parameter: 'Efekt wizualny i odbicie światła', optionA: 'Prawdziwe lustro ~90-92% (Al 99,99%)', optionB: 'Srebrny metalik ~50-60%, widoczne ziarno' },
         { parameter: 'Temperatura procesu', optionA: '45-75 °C (bezpieczna dla ABS, PC, PP, PA)', optionB: '180-200 °C w piecu (wyłącznie metale)' },
         { parameter: 'Grubość układu powłokowego', optionA: '20-35 µm łącznie (zachowuje gwinty i pasowania)', optionB: '80-150 µm (zalewa drobne detale i zatrzaski)' },
         { parameter: 'Zastosowanie w optyce i lampach', optionA: 'Tak - standard OEM reflektorów i opraw LED', optionB: 'Nie - rozprasza wiązkę i przegrzewa czaszę' },
@@ -60,7 +60,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
           heading: 'Dlaczego proszkowy „chrom” nigdy nie daje głębi lustra PVD?',
           paragraphs: [
             'Osoby wyszukujące frazę „malowanie proszkowe chrom” zwykle oczekują efektu lustra. Lakiery proszkowe sprzedawane jako „chrom” zawierają jednak płatki aluminium zatopione w grubej żywicy poliestrowej lub epoksydowej. Po wypaleniu w 190 °C i nałożeniu bezbarwnego topcoatu płatki ulegają częściowej dezorientacji, przez co powierzchnia przypomina polerowane srebro lub jasny szary metalik, a nie lustro.',
-            'W komorach wysokiej próżni STANIAX napylanie aluminium odbywa się w fazie gazowej przy ciśnieniu 10⁻⁴ mbar na idealnie wypoziomowany podkład UV. Warstwa metalu o grubości 80-120 nm tworzy ciągłą taflę zwierciadlaną, którą można zabarwić na chrom, 24-karatowe złoto, miedź lub tytan z wysoką powtarzalnością odcienia.',
+            'W komorach wysokiej próżni STANIAX napylanie aluminium odbywa się w fazie gazowej przy ciśnieniu 10⁻⁴ mbar na idealnie wypoziomowany podkład UV. Warstwa metalu o grubości 80-120 nm tworzy ciągłą taflę zwierciadlaną, której barwiony lakier nawierzchniowy nadaje odcień chromu, złota 24k, miedzi lub tytanu z wysoką powtarzalnością odcienia.',
           ],
           bullets: [
             'Możliwość powlekania detali z ABS, PC, polipropylenu, poliamidu, szkła oraz odlewów ZnAl i stali',
@@ -69,7 +69,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
           ],
         },
         {
-          heading: 'Kiedy łączyć podkład proszkowy z metalizacją próżniową na stali i ZnAl?',
+          heading: 'Kiedy łączyć podkład epoksydowy z metalizacją próżniową na stali i ZnAl?',
           paragraphs: [
             'W przypadku zabytkowych stalowych odbłyśników, korpusów lamp motocyklowych lub porowatych odlewów ciśnieniowych ZnAl po piaskowaniu doskonałe rezultaty daje proces hybrydowy: wypełnienie wżerów podkładem epoksydowym, nałożenie gładkiej bazy lakierniczej oraz finalne napylanie próżniowe PVD z bezbarwnym lakierem ochronnym UV lub 2K.',
           ],
@@ -89,7 +89,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       faq: [
         {
           q: 'Czy malowanie proszkowe chromem nadaje się do odbłyśników reflektorów?',
-          a: 'Nie. Farba proszkowa rozprasza światło zamiast je skupiać, osiągając ok. 55% odbicia zamiast wymaganych >92% w technologii PVD.',
+          a: 'Nie. Farba proszkowa rozprasza światło zamiast je skupiać, osiągając ok. 55% odbicia zamiast wymaganych ~90-92% w technologii PVD.',
         },
         {
           q: 'Czy można malować proszkowo tworzywa ABS lub poliwęglan?',
@@ -115,7 +115,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     en: {
       metaTitle: 'PVD Metallization vs Chrome Powder Coating | STANIAX',
       metaDesc:
-        'Engineering comparison of PVD vacuum metallization vs chrome-effect powder coating: >92% mirror reflectance vs ~55%, 60°C polymer safety vs 190°C curing.',
+        'Engineering comparison of PVD vacuum metallization vs chrome-effect powder coating: ~90-92% mirror reflectance vs ~55%, 60°C polymer safety vs 190°C curing.',
       badge: 'Surface Comparison: PVD vs Powder',
       h1: 'PVD Vacuum Metallization vs Chrome-Effect Powder Coating',
       subtitle:
@@ -124,12 +124,12 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Chrome-Effect Powder Coating',
       directAnswerQuestion: 'How does PVD vacuum metallization differ from chrome-effect powder coating?',
       directAnswer:
-        'Chrome-effect powder coating requires 180-200 °C oven curing - melting ABS, PC, and PP plastics - and yields only a ~55% semi-reflective metallic silver with orange-peel texture. STANIAX PVD vacuum metallization deposits 99.99% pure aluminum below 70 °C, delivering >92% true mirror reflectance and crisp thread tolerances.',
+        'Chrome-effect powder coating requires 180-200 °C oven curing - melting ABS, PC, and PP plastics - and yields only a ~55% semi-reflective metallic silver with orange-peel texture. STANIAX PVD vacuum metallization deposits 99.99% pure aluminum below 70 °C, delivering ~90-92% true mirror reflectance and crisp thread tolerances.',
       verdictTitle: 'B2B Engineering Verdict',
       verdictSummary:
-        'Use powder coating for heavy structural corrosion protection on steel frames and wheels. Specify STANIAX PVD vacuum metallization whenever true mirror chrome/gold optics, polymer or glass compatibility, or >92% lighting reflectance is required.',
+        'Use powder coating for heavy structural corrosion protection on steel frames and wheels. Specify STANIAX PVD vacuum metallization whenever true mirror chrome/gold optics, polymer or glass compatibility, or ~90-92% lighting reflectance is required.',
       comparisonRows: [
-        { parameter: 'Optical Reflectance & Finish', optionA: '>92% true mirror specular chrome/gold', optionB: '~50-60% metallic silver with visible flake' },
+        { parameter: 'Optical Reflectance & Finish', optionA: '~90-92% true mirror specular chrome/gold', optionB: '~50-60% metallic silver with visible flake' },
         { parameter: 'Process Curing Temperature', optionA: '45-75 °C (safe for ABS, PC, PP, PA, glass)', optionB: '180-200 °C oven (metals only)' },
         { parameter: 'Total Film Build', optionA: '20-35 µm (preserves fine threads & snap-fits)', optionB: '80-150 µm (bridges sharp edges & tolerances)' },
         { parameter: 'Headlamp & LED Optics Use', optionA: 'Yes - OEM standard for reflectors', optionB: 'No - scatters beam pattern' },
@@ -140,7 +140,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
           heading: 'Why Chrome Powder Cannot Match Vapor-Deposited Aluminum',
           paragraphs: [
             'So-called chrome powders suspend leafing aluminum pigments inside a thick polyester or epoxy resin matrix. Once baked at 190 °C and sealed under clear powder, pigment leafing shifts, dulling the surface into bright silver rather than an image-forming mirror.',
-            'Inside STANIAX industrial high-vacuum chambers (10⁻⁴ mbar), 99.99% aluminum condenses atom-by-atom onto a flow-leveled UV basecoat. The resulting 80-120 nm metallic film achieves >92% specular reflectance and can be tinted to chrome, 24k gold, rose gold, or smoked titanium with high batch-to-batch color consistency.',
+            'Inside STANIAX industrial high-vacuum chambers (10⁻⁴ mbar), 99.99% aluminum condenses atom-by-atom onto a flow-leveled UV basecoat. The resulting 80-120 nm metallic film achieves ~90-92% specular reflectance and can be tinted to chrome, 24k gold, rose gold, or smoked titanium with high batch-to-batch color consistency.',
           ],
           bullets: [
             'Compatible with injection-molded ABS, PC, PP, PA66, glass flacons, and ZnAl/aluminum castings',
@@ -169,7 +169,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       faq: [
         {
           q: 'Can chrome powder coating be used inside headlight reflectors?',
-          a: 'No. Powder coatings scatter light (~55% diffuse reflection) and fail headlamp cutoff inspections, whereas PVD aluminum restores >92% directional reflectance.',
+          a: 'No. Powder coatings scatter light (~55% diffuse reflection) and fail headlamp cutoff inspections, whereas PVD aluminum restores ~90-92% directional reflectance.',
         },
         {
           q: 'Can ABS or polycarbonate parts be powder coated?',
@@ -195,7 +195,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     de: {
       metaTitle: 'Vakuummetallisierung vs. Pulverbeschichtung | STANIAX',
       metaDesc:
-        'Technischer Vergleich PVD-Vakuummetallisierung vs. Chrom-Pulverbeschichtung: >92 % Spiegelreflexion statt ~55 %, <70 °C für Kunststoffe statt 190 °C Einbrennen.',
+        'PVD-Vakuummetallisierung vs. Chrom-Pulverbeschichtung: ~90-92 % Spiegelreflexion statt ~55 %, <70 °C für Kunststoffe statt 190 °C Einbrennen.',
       badge: 'Verfahrensvergleich: PVD vs. Pulver',
       h1: 'PVD-Vakuummetallisierung vs. Chrom-Effekt-Pulverbeschichtung',
       subtitle:
@@ -204,12 +204,12 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Chrom-Effekt-Pulverbeschichtung',
       directAnswerQuestion: 'Worin unterscheidet sich PVD-Vakuummetallisierung von einer Chrom-Pulverbeschichtung?',
       directAnswer:
-        'Pulverbeschichtungen benötigen 180-200 °C Einbrenntemperatur (wodurch ABS, PC und PP schmelzen) und erzeugen nur ein silbergraues Metallic-Finish mit ca. 55 % Reflexion und Orangenhaut. Die PVD-Vakuummetallisierung bei STANIAX scheidet 99,99 % Reinaluminium unter 70 °C ab und liefert >92 % echten Spiegelglanz bei voller Maßhaltigkeit.',
+        'Pulverbeschichtungen benötigen 180-200 °C Einbrenntemperatur (wodurch ABS, PC und PP schmelzen) und erzeugen nur ein silbergraues Metallic-Finish mit ca. 55 % Reflexion und Orangenhaut. Die PVD-Vakuummetallisierung bei STANIAX scheidet 99,99 % Reinaluminium unter 70 °C ab und liefert ~90-92 % echten Spiegelglanz bei voller Maßhaltigkeit.',
       verdictTitle: 'Technisches B2B-Fazit',
       verdictSummary:
         'Nutzen Sie Pulverlacke für dickschichtigen Korrosionsschutz auf Stahlrahmen und Felgen. Wählen Sie die STANIAX PVD-Vakuummetallisierung für echte Chrom-/Goldspiegel, Kunststoffverchromung, Glasflakons sowie Scheinwerfer- und LED-Reflektoren.',
       comparisonRows: [
-        { parameter: 'Spiegelglanz & Reflexionsgrad', optionA: '>92 % gerichteter Echtspiegel (Al 99,99 %)', optionB: '~50-60 % Silbermetallic mit Pigmentkorn' },
+        { parameter: 'Spiegelglanz & Reflexionsgrad', optionA: '~90-92 % gerichteter Echtspiegel (Al 99,99 %)', optionB: '~50-60 % Silbermetallic mit Pigmentkorn' },
         { parameter: 'Prozesstemperatur', optionA: '45-75 °C (ideal für ABS, PC, PP, PA & Glas)', optionB: '180-200 °C Einbrennofen (nur Metalle)' },
         { parameter: 'Gesamtschichtdicke', optionA: '20-35 µm (Gewinde & Rastnasen bleiben frei)', optionB: '80-150 µm (rundet Kanten & Passungen ab)' },
         { parameter: 'Scheinwerfer- & Lichtoptik', optionA: 'Ja - OEM-Standard zum Reflektor bedampfen', optionB: 'Nein - streut den Lichtkegel unzulässig' },
@@ -220,7 +220,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
           heading: 'Warum Chrom-Pulverlacke keinen echten PVD-Spiegel erreichen',
           paragraphs: [
             'Sogenannte Chrom-Effektpulver bestehen aus Aluminiumplättchen in einer dicken Polyester- oder Epoxidharzmatrix. Beim Einbrennen bei 190 °C und anschließendem Überpulvern mit Klarlack kippen die Pigmente leicht ab, sodass optisch nur ein helles Felgensilber statt eines klaren Spiegels entsteht.',
-            'In den industriellen Hochvakuumkammern von STANIAX kondensiert 99,99-prozentiges Aluminium bei 10⁻⁴ mbar auf einem glatt verlaufenden UV-Primer. Die nanometrische Metallschicht erzeugt über 92 Prozent gerichtete Reflexion und lässt sich präzise in Chrom, Gold, Kupfer oder Rauchchrom mit hoher Chargenkonstanz einfärben.',
+            'In den industriellen Hochvakuumkammern von STANIAX kondensiert 99,99-prozentiges Aluminium bei 10⁻⁴ mbar auf einem glatt verlaufenden UV-Primer. Die nanometrische Metallschicht erzeugt rund 90-92 Prozent gerichtete Reflexion und lässt sich präzise in Chrom, Gold, Kupfer oder Rauchchrom mit hoher Chargenkonstanz einfärben.',
             'Zudem vermeidet das Niedertemperatur-Verfahren Ausgasungsblasen auf porösem Aluminium- und Zinkdruckguss (ZnAl), die im 200-°C-Pulverofen regelmäßig zu Ausschuss führen. Jedes Fertigungslos wird im Werk Józefów nach DIN EN ISO 2409 (Gitterschnitt Gt 0) geprüft und sicher für den EU-Versand verpackt.',
           ],
           bullets: [
@@ -232,7 +232,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         {
           heading: 'Wann ein Hybridaufbau auf Oldtimer-Stahlreflektoren sinnvoll ist',
           paragraphs: [
-            'Bei angerosteten Stahlreflektoren klassischer Fahrzeuge kombinieren wir Entrostung und korrosionsschützende Epoxid-Grundierung mit einem hochglatten Hitzeschutzprimer sowie anschließender PVD-Aluminiumbedampfung und UV-Schutzversiegelung - für langlebige HU/TÜV-Lichtwerte.',
+            'Bei angerosteten Stahlreflektoren klassischer Fahrzeuge kombinieren wir Entrostung und korrosionsschützende Epoxid-Grundierung mit einem hochglatten Hitzeschutzprimer sowie anschließender PVD-Aluminiumbedampfung und UV-Schutzversiegelung - für dauerhaft bessere Lichtausbeute.',
           ],
         },
       ],
@@ -250,7 +250,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       faq: [
         {
           q: 'Eignet sich Chrom-Pulverlack zum Scheinwerfer Reflektor bedampfen?',
-          a: 'Nein. Pulverlack streut das Licht diffus (~55 % Reflexion) und führt zum Durchfallen bei der Hauptuntersuchung, während PVD über 92 % Spiegelreflexion liefert.',
+          a: 'Nein. Pulverlack streut das Licht diffus (~55 % Reflexion) und erzeugt keine klare Hell-Dunkel-Grenze, während eine Aluminium-PVD-Schicht rund 90-92 % des Lichts spiegelnd reflektiert.',
         },
         {
           q: 'Können ABS- oder Polycarbonat-Gehäuse pulverbeschichtet werden?',
@@ -279,7 +279,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     pl: {
       metaTitle: 'Metalizacja próżniowa PVD vs hydrografika chrom | STANIAX',
       metaDesc:
-        'Porównanie metalizacji próżniowej PVD i hydrografiki (transferu wodnego): czystość lustra >92% bez zniekształceń folii PVA, powtarzalność serii B2B i trwałość.',
+        'Porównanie metalizacji próżniowej PVD i hydrografiki (transferu wodnego): czyste lustro bez zniekształceń folii PVA, powtarzalność serii B2B i trwałość.',
       badge: 'Porównanie: PVD vs Hydrografika',
       h1: 'Metalizacja próżniowa PVD vs hydrografika w efekcie chromu i metalu',
       subtitle:
@@ -288,14 +288,14 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Hydrografika (Water Transfer Printing)',
       directAnswerQuestion: 'Czy hydrografika może zastąpić metalizację próżniową PVD w efekcie chromu?',
       directAnswer:
-        'Nie. Hydrografika przenosi z powierzchni wody drukowaną folię PVA z wzorem (np. karbon, drewno), ale nie potrafi wytworzyć ciągłej warstwy czystego metalu - tzw. folie lustrzane rozciągają się na krzywiznach i dają przydymiony połysk ~45-55%. Metalizacja próżniowa PVD osadza prawdziwe aluminium 99,99% (>92% odbicia) powtarzalnie na tysiącach detali.',
+        'Nie. Hydrografika przenosi z powierzchni wody drukowaną folię PVA z wzorem (np. karbon, drewno), ale nie potrafi wytworzyć ciągłej warstwy czystego metalu - tzw. folie lustrzane rozciągają się na krzywiznach i dają przydymiony połysk ~45-55%. Metalizacja próżniowa PVD osadza prawdziwe aluminium 99,99% (~90-92% odbicia) powtarzalnie na tysiącach detali.',
       verdictTitle: 'Werdykt technologiczny',
       verdictSummary:
-        'Hydrografika sprawdza się wyłącznie przy jednostkowym tuningu wzorami karbonu lub kamuflażu. Do uzyskania metalicznego lustra chromu, złota, satyny OEM oraz seryjnej produkcji B2B jedynym standardem przemysłowym jest powłoka PVD.',
+        'Hydrografika sprawdza się wyłącznie przy jednostkowym tuningu wzorami karbonu lub kamuflażu. Do uzyskania metalicznego lustra chromu, złota, satyny OEM oraz seryjnej produkcji B2B sprawdzonym rozwiązaniem przemysłowym jest powłoka PVD.',
       comparisonRows: [
-        { parameter: 'Fizyczna natura warstwy', optionA: 'Czysty metal Al 99,99% napylony w próżni', optionB: 'Rozpuszczalna folia PVA z tuszem drukarskim' },
-        { parameter: 'Efekt lustra (chrom / złoto)', optionA: '>92% odbicia zwierciadlanego bez dystorsji', optionB: 'Brak prawdziwego lustra; rozciąganie na rogach' },
-        { parameter: 'Wydajność seryjna B2B', optionA: 'Setki/tysiące sztuk na cykl komory próżniowej', optionB: 'Ręczne zanurzanie pojedynczych elementów' },
+        { parameter: 'Fizyczna natura warstwy', optionA: 'Czysty metal Al 99,99% napylony w próżni', optionB: 'Warstwa tuszu przeniesiona z rozpuszczalnej folii PVA (folia jest spłukiwana)' },
+        { parameter: 'Efekt lustra (chrom / złoto)', optionA: '~90-92% odbicia zwierciadlanego bez dystorsji', optionB: 'Brak prawdziwego lustra; rozciąganie na rogach' },
+        { parameter: 'Wydajność seryjna B2B', optionA: 'Od ok. 30 do blisko 1000 sztuk na cykl komory próżniowej', optionB: 'Ręczne zanurzanie pojedynczych elementów' },
         { parameter: 'Powtarzalność koloru między partiami', optionA: 'Wysoka powtarzalność koloru i połysku serii', optionB: 'Zależna od kąta zanurzenia i temperatury wody' },
         { parameter: 'Odporność termiczna w reflektorze', optionA: 'Do 220 °C z podkładem wysokotemperaturowym', optionB: 'Folia żółknie i odspaja się powyżej 80 °C' },
       ],
@@ -304,7 +304,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
           heading: 'Fizyka metalu kontra druk transferowy na wodzie',
           paragraphs: [
             'Wyszukiwane w sieci hasło „hydrografika chrom” często prowadzi do nieporozumień: folia hydrograficzna służy do nanoszenia wielobarwnych grafik (imitacja włókna węglowego, słojów drewna, marmuru), natomiast atrament drukarski nie posiada swobodnych elektronów odpowiedzialnych za metaliczne odbicie światła.',
-            'W zakładzie STANIAX powłoka PVD powstaje przez odparowanie czystego aluminium w próżni 10⁻⁴ mbar na obracających się satelitach planetarnych. Każde zagłębienie, krawędź i kopuła otrzymuje jednorodną warstwę metalu bez zniekształceń geometrycznych ani szwów łączenia folii.',
+            'W zakładzie STANIAX powłoka PVD powstaje przez odparowanie czystego aluminium w próżni 10⁻⁴ mbar na obracających się satelitach planetarnych. Obrót detali na satelitach planetarnych wyrównuje warstwę metalu na krawędziach i kopułach; głębokie wnęki wymagają oceny geometrii bez zniekształceń geometrycznych ani szwów łączenia folii.',
           ],
           bullets: [
             'Możliwość uzyskania chromu lustrzanego, satynowego szczotkowanego aluminium, złota i miedzi',
@@ -351,14 +351,14 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         { label: 'Usługa: Metalizacja tworzyw sztucznych', path: '/metalizacja-tworzyw-sztucznych' },
         { label: 'Porównanie: PVD vs Chrom natryskowy', path: '/porownanie/metalizacja-prozniowa-vs-chromowanie-natryskowe' },
         { label: 'Matryca: Powlekanie tworzywa ABS', path: '/rozwiazania/powlekanie-tworzywa-abs' },
-        { label: 'Galeria 115+ realizacji PVD', path: '/gallery' },
+        { label: 'Galeria 129 realizacji PVD', path: '/gallery' },
       ],
       breadLabel: 'PVD vs Hydrografika',
     },
     en: {
       metaTitle: 'PVD Vacuum Metallization vs Hydrographics Chrome | STANIAX',
       metaDesc:
-        'Engineering comparison of PVD vacuum metallization vs water transfer printing (hydrographics): >92% real aluminum mirror vs printed PVA film, B2B repeatability.',
+        'Engineering comparison of PVD vacuum metallization vs water transfer printing (hydrographics): real aluminum mirror vs printed ink film, B2B repeatability.',
       badge: 'Comparison: PVD vs Hydrographics',
       h1: 'PVD Vacuum Metallization vs Hydrographics (Water Transfer Printing)',
       subtitle:
@@ -367,13 +367,13 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Hydrographics (Water Transfer)',
       directAnswerQuestion: 'Can hydrographics achieve the same chrome mirror finish as PVD vacuum metallization?',
       directAnswer:
-        'No. Hydrographics floats a printed polyvinyl alcohol (PVA) ink film on water to apply patterns like carbon fiber or woodgrain, but ink cannot replicate continuous metallic electron reflection - yielding muted ~45% sheen and corner stretching. STANIAX PVD deposits 99.99% pure aluminum in high vacuum for >92% distortion-free mirror chrome.',
+        'No. Hydrographics floats a printed polyvinyl alcohol (PVA) ink film on water to apply patterns like carbon fiber or woodgrain, but ink cannot replicate continuous metallic electron reflection - yielding muted ~45% sheen and corner stretching. STANIAX PVD deposits 99.99% pure aluminum in high vacuum for ~90-92% distortion-free mirror chrome.',
       verdictTitle: 'Engineering Verdict',
       verdictSummary:
         'Reserve hydrographics for one-off decorative patterns (camo, woodgrain, carbon weave). Specify STANIAX PVD vacuum metallization for authentic chrome, gold, smoked titanium, optical reflectors, and repeatable B2B production runs.',
       comparisonRows: [
         { parameter: 'Physical Coating Layer', optionA: '99.99% pure vapor-deposited aluminum metal', optionB: 'Dissolved PVA film with printed graphic inks' },
-        { parameter: 'Mirror Specular Clarity', optionA: '>92% true mirror without curvature distortion', optionB: 'No true mirror; pattern stretches on deep draws' },
+        { parameter: 'Mirror Specular Clarity', optionA: '~90-92% true mirror without curvature distortion', optionB: 'No true mirror; pattern stretches on deep draws' },
         { parameter: 'Production Throughput', optionA: 'High-density rotary chamber cycles (hundreds of parts)', optionB: 'Manual piece-by-piece water dipping' },
         { parameter: 'Batch-to-Batch Consistency', optionA: 'High batch-to-batch color and gloss consistency', optionB: 'Varies with dip angle and water temperature' },
         { parameter: 'Thermal Stability', optionA: 'Up to 220 °C with high-temp reflector primer', optionB: 'Degrades above 80 °C; unsuitable for optics' },
@@ -430,14 +430,14 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         { label: 'Service: Plastic Chrome Plating PVD', path: '/en/plastic-chrome-plating' },
         { label: 'Compare: PVD vs Spray Chrome', path: '/en/compare/vacuum-metallization-vs-spray-chrome' },
         { label: 'Substrate: ABS Plastic Coating', path: '/en/solutions/abs-plastic-coating-pvd' },
-        { label: 'Production Gallery (115+ Photos)', path: '/en/gallery' },
+        { label: 'Production Gallery (129 Photos)', path: '/en/gallery' },
       ],
       breadLabel: 'PVD vs Hydrographics',
     },
     de: {
       metaTitle: 'Vakuummetallisierung vs. Wassertransferdruck | STANIAX',
       metaDesc:
-        'PVD-Vakuummetallisierung vs. Wassertransferdruck (Hydrografik): >92 % echter Aluminiumspiegel statt PVA-Druckfolie, hohe Serienkonstanz & ISO 2409.',
+        'PVD-Vakuummetallisierung vs. Wassertransferdruck (Hydrografik): ~90-92 % echter Aluminiumspiegel statt PVA-Druckfolie, hohe Serienkonstanz & ISO 2409.',
       badge: 'Vergleich: PVD vs. Hydrografik',
       h1: 'PVD-Vakuummetallisierung vs. Wassertransferdruck (Hydrografik)',
       subtitle:
@@ -446,13 +446,13 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Wassertransferdruck (Hydrografik)',
       directAnswerQuestion: 'Kann Wassertransferdruck (Hydrografik) echten PVD-Chromspiegel auf Kunststoff ersetzen?',
       directAnswer:
-        'Nein. Beim Wassertransferdruck schwimmt eine bedruckte PVA-Folie (z. B. Carbon- oder Holzdekor) auf dem Wasserbad; Druckfarben erzeugen jedoch keinen metallischen Spiegel, sondern dehnen sich an Kanten und liefern maximal ~45 % grauen Glanz. STANIAX bedampft 99,99 % Reinaluminium im Hochvakuum für >92 % verzerrungsfreien Echtchrom.',
+        'Nein. Beim Wassertransferdruck schwimmt eine bedruckte PVA-Folie (z. B. Carbon- oder Holzdekor) auf dem Wasserbad; Druckfarben erzeugen jedoch keinen metallischen Spiegel, sondern dehnen sich an Kanten und liefern maximal ~45 % grauen Glanz. STANIAX bedampft 99,99 % Reinaluminium im Hochvakuum für einen verzerrungsfreien Spiegel in Chromoptik.',
       verdictTitle: 'Technisches Fazit',
       verdictSummary:
         'Wassertransferdruck eignet sich für Einzelstücke mit Carbon- oder Tarnmuster. Für echte Chrom-, Gold- und Titan-Spiegeloberflächen, Reflektoren sowie wirtschaftliche B2B-Serien ist die PVD-Vakuummetallisierung alternativlos.',
       comparisonRows: [
         { parameter: 'Schichtaufbau', optionA: '99,99 % Reinaluminium aus der Gasphase', optionB: 'Aufgelöste PVA-Trägerfolie mit Druckfarbe' },
-        { parameter: 'Spiegelbild & Reflexion', optionA: '>92 % scharfer Echtspiegel ohne Verzug', optionB: 'Kein echter Spiegel; Folienverzug an Radien' },
+        { parameter: 'Spiegelbild & Reflexion', optionA: '~90-92 % scharfer Echtspiegel ohne Verzug', optionB: 'Kein echter Spiegel; Folienverzug an Radien' },
         { parameter: 'Serienkapazität B2B', optionA: 'Hohe Packungsdichte je Hochvakuum-Kammerzyklus', optionB: 'Manuelles Einzeltauchen im Wasserbecken' },
         { parameter: 'Farbkonstanz (Charge zu Charge)', optionA: 'Hohe Farb- und Glanzgradkonstanz je Charge', optionB: 'Schwankt mit Eintauchwinkel & Wassertemperatur' },
         { parameter: 'Hitzefestigkeit im Scheinwerfer', optionA: 'Bis 220 °C mit Hitzeschutzprimer', optionB: 'Vergilbt und reißt oberhalb von 80 °C' },
@@ -511,7 +511,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         { label: 'Leistung: Kunststoff verchromen', path: '/de/kunststoff-verchromen' },
         { label: 'Vergleich: PVD vs. Spritzchrom', path: '/de/vergleich/vakuummetallisierung-vs-spritzchrom' },
         { label: 'Material: ABS-Beschichtung', path: '/de/loesungen/abs-kunststoff-beschichtung' },
-        { label: 'Referenzgalerie (115+ Bilder)', path: '/de/gallery' },
+        { label: 'Referenzgalerie (129 Bilder)', path: '/de/gallery' },
       ],
       breadLabel: 'PVD vs. Wassertransferdruck',
     },
@@ -530,12 +530,12 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Modernizacja na soczewki Bi-LED (warsztat)',
       directAnswerQuestion: 'Kiedy wybrać regenerację fabrycznego odbłyśnika PVD, a kiedy montaż soczewek Bi-LED?',
       directAnswer:
-        'Regeneracja oryginalnego odbłyśnika metodą PVD w STANIAX (od 150-250 zł/szt. dostarczonego odbłyśnika, realizacja 5-7 dni roboczych) przywraca fabryczne parametry odbicia światła przy 100% zachowaniu oryginalnej konstrukcji, homologacji ECE i systemów skrętnych AFS. Montaż soczewek Bi-LED (1500-3500 zł w wyspecjalizowanym warsztacie) to kierunek modernizacji starszych lamp halogenowych, wymagający prawidłowego ustawienia linii odcięcia i dopasowania do przepisów.',
+        'Regeneracja oryginalnego odbłyśnika metodą PVD w STANIAX (od 150-250 zł/szt. dostarczonego odbłyśnika, realizacja 5-7 dni roboczych) przywraca odbicie światła zbliżone do fabrycznego i zachowuje oryginalną konstrukcję reflektora, oznaczenia homologacji ECE oraz systemy skrętne AFS. Montaż soczewek Bi-LED (1500-3500 zł w wyspecjalizowanym warsztacie) to kierunek modernizacji starszych lamp halogenowych, wymagający prawidłowego ustawienia linii odcięcia i dopasowania do przepisów.',
       verdictTitle: 'Rekomendacja techniczna i budżetowa dla kierowców oraz warsztatów',
       verdictSummary:
-        'Jeśli reflektor posiada fabryczną soczewkę Xenon/Bi-Xenon/H7 lub zależy Ci na pełnej zgodności z fabryczną homologacją w ułamku ceny nowej lampy, metalizacja próżniowa odbłyśnika jest rozwiązaniem optymalnym. Przy kompleksowym tuningu starszych lamp w wyspecjalizowanym warsztacie STANIAX wspiera także lakierowanie dekoracyjne ramek i wnętrz reflektorów.',
+        'Jeśli reflektor posiada fabryczną soczewkę Xenon/Bi-Xenon/H7 lub zależy Ci na zachowaniu oryginalnego reflektora z oznaczeniami homologacji ECE w ułamku ceny nowej lampy, metalizacja próżniowa odbłyśnika jest rozwiązaniem optymalnym. Przy kompleksowym tuningu starszych lamp w wyspecjalizowanym warsztacie STANIAX wspiera także lakierowanie dekoracyjne ramek i wnętrz reflektorów.',
       comparisonRows: [
-        { parameter: 'Zgodność z fabryczną homologacją lampy', optionA: '100% zachowana oryginalna konstrukcja i oznaczenia ECE', optionB: 'Wymaga prawidłowego ustawienia linii odcięcia i dopasowania do przepisów' },
+        { parameter: 'Zgodność z fabryczną homologacją lampy', optionA: 'Oryginalna konstrukcja, źródło światła i oznaczenia ECE bez zmian', optionB: 'Wymaga prawidłowego ustawienia linii odcięcia i dopasowania do przepisów' },
         { parameter: 'Koszt usługi (komplet lewa + prawa strona)', optionA: 'od 300 - 600 zł za parę dostarczonych odbłyśników (700-1400 zł z usługą warsztatu)', optionB: '1 500 - 3 500 zł za kompleksową modernizację w warsztacie' },
         { parameter: 'Charakterystyka wiązki światła', optionA: 'Powrót do fabrycznego snopa światła i pełnego zasięgu OEM', optionB: 'Skupiony snop LED, równomierne pobocze i niższy pobór energii' },
         { parameter: 'Kompatybilność z CANBUS i skrętnym AFS', optionA: '100% Plug & Play z fabrycznymi przetwornicami i silniczkami', optionB: 'Wymaga adaptacji mocowań i elektroniki przez specjalistyczny serwis' },
@@ -557,13 +557,13 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         {
           heading: 'Współpraca STANIAX z warsztatami modernizującymi i regenerującymi oświetlenie',
           paragraphs: [
-            'Wyjęcie lampy z samochodu, rozklejenie obudowy czy montaż projektorów wykonuje wyspecjalizowany warsztat samochodowy, natomiast STANIAX realizuje przemysłową metalizację próżniową i natryskową odbłyśników oraz dekoracyjne lakierowanie maskownic i elementów wewnętrznych lamp.',
+            'Wyjęcie lampy z samochodu, rozklejenie obudowy czy montaż projektorów wykonuje wyspecjalizowany warsztat samochodowy, natomiast STANIAX realizuje przemysłową metalizację próżniową odbłyśników oraz metalizację natryskową ramek i maskownic oraz dekoracyjne lakierowanie maskownic i elementów wewnętrznych lamp.',
           ],
         },
       ],
       whenChooseATitle: 'Wybierz regenerację odbłyśnika PVD w STANIAX, gdy:',
       whenChooseA: [
-        'Chcesz zachować 100% oryginalną konstrukcję i fabryczną homologację reflektora ECE.',
+        'Chcesz zachować oryginalną konstrukcję reflektora i jego oznaczenia homologacji ECE.',
         'Szukasz ekonomicznej naprawy (od 150 zł/szt. dostarczonego odbłyśnika) o trwałości do 5 lat.',
         'Zależy Ci na bezbłędnym działaniu fabrycznych systemów skrętnych AFS i poziomowania.',
       ],
@@ -575,7 +575,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       faq: [
         {
           q: 'Na co zwrócić uwagę przy wyborze między regeneracją PVD a montażem Bi-LED?',
-          a: 'Regeneracja PVD odtwarza fabryczną warstwę odbijającą bez zmiany źródła światła, dzięki czemu zachowuje pełną homologację. Montaż soczewek Bi-LED poprawia skupienie światła w starszych autach, ale wymaga powierzenia prac wyspecjalizowanemu warsztatowi i dopasowania do przepisów, by nie oślepiać innych kierowców.',
+          a: 'Regeneracja PVD odtwarza fabryczną warstwę odbijającą bez zmiany źródła światła i konstrukcji reflektora. O dopuszczeniu pojazdu zawsze decyduje diagnosta na stacji kontroli pojazdów. Montaż soczewek Bi-LED poprawia skupienie światła w starszych autach, ale wymaga powierzenia prac wyspecjalizowanemu warsztatowi i dopasowania do przepisów, by nie oślepiać innych kierowców.',
         },
         {
           q: 'Czy zregenerowany w STANIAX odbłyśnik Bi-Xenon odzyskuje fabryczny blask?',
@@ -610,7 +610,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Workshop Bi-LED Lens Modernization',
       directAnswerQuestion: 'When should you restore OEM reflector bowls with PVD versus upgrading to Bi-LED lenses?',
       directAnswer:
-        'Restoring your original OEM reflector bowl via vacuum aluminum PVD at STANIAX (from ~€35/150 PLN per supplied bowl, 5-7 business days) recovers factory beam output while keeping 100% original ECE homologation and AFS electronics. Mounting Bi-LED lenses at a specialized workshop (€400-€900) is a popular modernization path for older halogen headlamps that requires accurate cutoff alignment and regulatory verification.',
+        'Restoring your original OEM reflector bowl via vacuum aluminum PVD at STANIAX (from ~€35/150 PLN per supplied bowl, 5-7 business days) brings beam output back close to factory level and keeps the original housing, ECE markings and AFS electronics. Mounting Bi-LED lenses at a specialized workshop (€400-€900) is a popular modernization path for older halogen headlamps that requires accurate cutoff alignment and regulatory verification.',
       verdictTitle: 'Technical & Financial Recommendation',
       verdictSummary:
         'When your vehicle already features quality Hella, Valeo, Bosch, or Koito optics, PVD reflector restoration delivers factory road visibility at a fraction of conversion cost. For custom headlamp tuning projects, STANIAX also supports workshops with industrial decorative painting of internal bezels and frames.',
@@ -629,7 +629,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
             'Conversely, owners of older halogen models seeking lighting modernization often entrust specialized workshops with Bi-LED or Bi-Xenon projector installation, while relying on STANIAX for industrial painting of internal trims and bezels.',
           ],
           bullets: [
-            'Crisp low-beam cutoff step on MOT/TÜV alignment testers',
+            'Crisp low-beam cutoff step on beam alignment testers',
             'Supports H7, Xenon, classic metal bowls, and factory OEM LED reflectors',
             '3-5 years (up to 5 years) of durable thermal and moisture resistance',
           ],
@@ -690,12 +690,12 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Bi-LED-Modernisierung (Fachwerkstatt)',
       directAnswerQuestion: 'Wann lohnt sich das PVD-Bedampfen des Originalreflektors und wann eine Bi-LED-Modernisierung?',
       directAnswer:
-        'Das PVD-Bedampfen des angelieferten Originalreflektors bei STANIAX (ab ca. 35-60 €/Stück, 5-7 Werktage im Werk) stellt die werkseitige Reflexionsleistung unter 100 % Erhalt der Original-Bauartgenehmigung und AFS-Kurvenlichttechnik wieder her. Die Montage von Bi-LED-Linsen in einer spezialisierten Fachwerkstatt (450-1.000 €) ist eine beliebte Modernisierung älterer Halogenscheinwerfer, die eine exakte Einstellung der Hell-Dunkel-Grenze und Beachtung der Zulassungsvorschriften erfordert.',
+        'Das PVD-Bedampfen des angelieferten Originalreflektors bei STANIAX (ab ca. 35-60 €/Stück, 5-7 Werktage im Werk) bringt die Reflexionsleistung nahezu auf Werksniveau zurück; Originalgehäuse, Prüfzeichen und AFS-Kurvenlichttechnik bleiben unverändert. Die Montage von Bi-LED-Linsen in einer spezialisierten Fachwerkstatt (450-1.000 €) ist eine beliebte Modernisierung älterer Halogenscheinwerfer, die eine exakte Einstellung der Hell-Dunkel-Grenze und Beachtung der Zulassungsvorschriften erfordert.',
       verdictTitle: 'Technisches & wirtschaftliches Fazit',
       verdictSummary:
         'Bei vorhandenen Hella-, Valeo- oder Bosch-Projektoren liefert die PVD-Neuverspiegelung des Originalreflektors volle Leuchtkraft zum Bruchteil eines Komplettumbaus. Für Scheinwerfer-Tuning-Projekte übernimmt STANIAX zudem die industrielle Dekorlackierung von Innenblenden und Rahmen.',
       comparisonRows: [
-        { parameter: 'Original-Bauartgenehmigung & Prüfzeichen', optionA: '100 % Erhalt der unveränderten Serienkonstruktion', optionB: 'Erfordert exakte Hell-Dunkel-Grenze und Prüfung der Vorschriften' },
+        { parameter: 'Serienkonstruktion & Prüfzeichen', optionA: 'Gehäuse, Lichtquelle und Prüfzeichen bleiben unverändert', optionB: 'Erfordert exakte Hell-Dunkel-Grenze und Prüfung der Vorschriften' },
         { parameter: 'Kosten für beide Fahrzeugseiten', optionA: 'Ca. 75 - 140 € für angelieferte Reflektoren (ca. 170-330 € inkl. Werkstatt)', optionB: '450 - 1.000 € für kompletten Fachwerkstatt-Umbau' },
         { parameter: 'Lichtcharakteristik', optionA: 'Werkstreue Lichtverteilung und volle Serienreichweite', optionB: 'Fokussierter LED-Lichtkegel und geringer Energieverbrauch' },
         { parameter: 'Kurvenlicht (AFS) & Bordelektronik', optionA: '100 % Plug-and-Play mit Original-Steuergeräten', optionB: 'Mechanische & elektronische Anpassung durch Fachbetrieb nötig' },
@@ -723,7 +723,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       ],
       whenChooseATitle: 'Originalreflektor bei STANIAX bedampfen lassen, wenn:',
       whenChooseA: [
-        'Die originale ECE-Bauartgenehmigung und Serienoptik zu 100 % erhalten bleiben sollen.',
+        'Originalgehäuse, ECE-Prüfzeichen und Serienoptik erhalten bleiben sollen.',
         'Dynamisches Kurvenlicht (AFS) und Original-Vorschaltgeräte unverändert weiterlaufen sollen.',
         'Maximale Lichtausbeute zum Bruchteil eines Umbaus oder Neukaufs gewünscht ist.',
       ],
@@ -735,7 +735,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       faq: [
         {
           q: 'Worin liegt der Hauptunterschied zwischen PVD-Aufbereitung und Bi-LED-Umbau?',
-          a: 'Die PVD-Regeneration erneuert lediglich die Spiegelschicht des Originalbauteils unter vollem Erhalt der Bauartgenehmigung. Ein Bi-LED-Einbau modernisiert ältere Scheinwerfer spürbar, gehört aber in die Hände spezialisierter Fachwerkstätten mit korrekter Einstellung der Hell-Dunkel-Grenze und Beachtung der Vorschriften.',
+          a: 'Die PVD-Regeneration erneuert lediglich die Spiegelschicht des Originalbauteils; Lichtquelle und Gehäuse bleiben unverändert. Ob die Instandsetzung in Deutschland die Bauartgenehmigung (§ 22a StVZO) berührt, klären Sie bitte vorab mit einer Prüforganisation (TÜV, DEKRA). Ein Bi-LED-Einbau modernisiert ältere Scheinwerfer spürbar, gehört aber in die Hände spezialisierter Fachwerkstätten mit korrekter Einstellung der Hell-Dunkel-Grenze und Beachtung der Vorschriften.',
         },
         {
           q: 'Wie hell leuchtet ein neu bedampfter Bi-Xenon-Reflektor?',
@@ -764,7 +764,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     pl: {
       metaTitle: 'Lakierowanie UV kloszy vs czajniczek acetonowy | STANIAX',
       metaDesc:
-        'Lakierowanie UV poliwęglanowych kloszy reflektorów w STANIAX vs „czajniczek” z oparami acetonu DIY: trwałość 5+ lat, brak mikropęknięć PC i pełna ochrona UV.',
+        'Lakierowanie UV poliwęglanowych kloszy reflektorów w STANIAX vs „czajniczek” z oparami acetonu DIY: trwałość 3-5 lat, brak mikropęknięć PC i ochrona UV.',
       badge: 'Porównanie renowacji kloszy PC',
       h1: 'Przemysłowe lakierowanie UV kloszy reflektorów vs „czajniczek” acetonowy',
       subtitle:
@@ -773,22 +773,22 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: '„Czajniczek” z oparami acetonu (DIY)',
       directAnswerQuestion: 'Dlaczego lakierowanie UV kloszy reflektorów jest trwalsze niż metoda „czajniczka” z acetonem?',
       directAnswer:
-        '„Czajniczek” rozpuszcza wierzchnią warstwę nagiego poliwęglanu (PC) gorącymi oparami acetonu lub chlorku metylenu - nie nakłada żadnego filtra UV i wywołuje naprężenia prowadzące do siatki mikropęknięć (crazing) już po 3-6 miesiącach. Przemysłowe lakierowanie UV w STANIAX odbudowuje usieciowaną powłokę ochronną o trwałości powyżej 5 lat.',
+        '„Czajniczek” rozpuszcza wierzchnią warstwę nagiego poliwęglanu (PC) gorącymi oparami acetonu lub chlorku metylenu - nie nakłada żadnego filtra UV i wywołuje naprężenia prowadzące do siatki mikropęknięć (crazing) już po 3-6 miesiącach. Przemysłowe lakierowanie UV w STANIAX odbudowuje usieciowaną powłokę ochronną o trwałości 3-5 lat.',
       verdictTitle: 'Werdykt inżynierii polimerów (PC)',
       verdictSummary:
         'Nigdy nie traktuj drogich kloszy Bi-Xenon ani Matrix LED oparami acetonu - wywołane mikropęknięcia skrośne są nieodwracalne i zmuszają do wymiany klosza. Wybierz szlif gradacyjny i bezpyłowy twardy lakier UV.',
       comparisonRows: [
-        { parameter: 'Ochrona przed promieniowaniem słonecznym UV', optionA: 'Pełny bloker UV w usieciowanej żywicy (5+ lat)', optionB: '0% ochrony UV - goły poliwęglan żółknie w pół roku' },
+        { parameter: 'Ochrona przed promieniowaniem słonecznym UV', optionA: 'Bloker UV w usieciowanej żywicy (3-5 lat)', optionB: '0% ochrony UV - goły poliwęglan żółknie w pół roku' },
         { parameter: 'Ryzyko pęknięć naprężeniowych (Solvent Crazing)', optionA: 'Zerowe - dedykowane systemy bezketonowe do PC', optionB: 'Bardzo wysokie - nieodwracalna pajęczynka pęknięć' },
         { parameter: 'Odporność na chemię myjni i piasek drogowy', optionA: 'Twarda powłoka odporna na ścieranie i zasady', optionB: 'Rozmiękczona warstwa łatwo matowieje pod szczotkami' },
         { parameter: 'Możliwość ponownej korekty w przyszłości', optionA: 'Pełna - szlifujesz wyłącznie warstwę lakieru', optionB: 'Często brak - pęknięcia wchodzą w głąb tworzywa' },
-        { parameter: 'Wpływ na jasność wypalonej soczewki wewnątrz', optionA: 'Łączymy z metalizacją PVD odbłyśnika (>92%)', optionB: 'Zerowy - naprawia wyłącznie zewnętrzny plastik' },
+        { parameter: 'Wpływ na jasność wypalonej soczewki wewnątrz', optionA: 'Łączymy z metalizacją PVD odbłyśnika (~90-92%)', optionB: 'Zerowy - naprawia wyłącznie zewnętrzny plastik' },
       ],
       sections: [
         {
           heading: 'Co opary acetonu robią z łańcuchami polimerowymi poliwęglanu?',
           paragraphs: [
-            'Poliwęglan optyczny (PC), z którego produkowane są wszystkie współczesne klosze lamp samochodowych, jest skrajnie wrażliwy na rozpuszczalniki ketonowe i chlorowane. Kontakt rozgrzanych oparów ze strefą naprężeń wtryskowych (szczególnie na zagięciach klosza) powoduje gwałtowne pękanie wiązań i powstawanie wewnętrznych srebrzystych rys.',
+            'Poliwęglan optyczny (PC), z którego produkowane są wszystkie współczesne klosze lamp samochodowych, jest skrajnie wrażliwy na rozpuszczalniki ketonowe i chlorowane. Kontakt rozgrzanych oparów ze strefą naprężeń wtryskowych (szczególnie na zagięciach klosza) powoduje pęcznienie polimeru i powstawanie wewnętrznych srebrzystych rys (pękanie naprężeniowe).',
             'W lakierni bezpyłowej STANIAX w Józefowie zniszczona fabryczna warstwa jest najpierw całkowicie odcinana gradacyjnym szlifowaniem wodnym, odtłuszczana antystatycznie bez agresywnych ketonów, a następnie pokrywana twardym lakierem UV (lub 2K HS z absorberami UV), który odtwarza fabryczną barierę producenta lampy.',
           ],
           bullets: [
@@ -800,7 +800,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         {
           heading: 'Kompleksowe podejście: zewnętrzny klosz UV + wewnętrzny odbłyśnik PVD',
           paragraphs: [
-            'Przy przebiegach powyżej 150 tys. km zmatowiały klosz niemal zawsze idzie w parze z wypalonym odbłyśnikiem wewnątrz lampy. Połączenie obu procesów w STANIAX przywraca 100% fabrycznego zasięgu reflektorów.',
+            'Przy przebiegach powyżej 150 tys. km zmatowiały klosz niemal zawsze idzie w parze z wypalonym odbłyśnikiem wewnątrz lampy. Dopiero połączenie obu procesów w STANIAX usuwa obie przyczyny słabego światła.',
           ],
         },
       ],
@@ -843,7 +843,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     en: {
       metaTitle: 'UV Headlamp Hardcoat vs Acetone Vapor Cup DIY | STANIAX',
       metaDesc:
-        'Polymer engineering comparison of industrial UV headlamp hardcoating vs DIY acetone vapor cups: 5+ year UV blocking vs polycarbonate solvent crazing & cracking.',
+        'Comparison of industrial UV headlamp hardcoating vs DIY acetone vapor cups: 3-5 year UV blocking vs polycarbonate solvent crazing & cracking.',
       badge: 'Polycarbonate Lens Comparison',
       h1: 'Industrial UV Headlamp Lens Hardcoat vs DIY Acetone Vapor Cup',
       subtitle:
@@ -852,32 +852,32 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Acetone / Solvent Vapor Cup (DIY)',
       directAnswerQuestion: 'Why is industrial UV hardcoating far superior to acetone vapor headlight restoration cups?',
       directAnswer:
-        'Acetone and methylene chloride vapor cups melt the outer skin of bare polycarbonate (PC) without adding any UV absorbers - triggering internal stress micro-cracks (solvent crazing) and rapid re-yellowing within 3-6 months. STANIAX applies a solvent-safe, crosslinked UV hardcoat that restores 5+ year solar and abrasion protection.',
+        'Acetone and methylene chloride vapor cups melt the outer skin of bare polycarbonate (PC) without adding any UV absorbers - triggering internal stress micro-cracks (solvent crazing) and rapid re-yellowing within 3-6 months. STANIAX applies a solvent-safe, crosslinked UV hardcoat that restores 3-5 year solar and abrasion protection.',
       verdictTitle: 'Polymer Engineering Verdict',
       verdictSummary:
         'Never expose expensive Bi-Xenon or Matrix LED polycarbonate lenses to ketone vapors - deep crazing cracks cannot be sanded out. Choose graded wet-sanding followed by booth-applied UV hardcoat.',
       comparisonRows: [
-        { parameter: 'Solar UV Radiation Blocking', optionA: 'High-density UV absorbers (5+ year clarity)', optionB: 'Zero UV blockers - yellows again within months' },
+        { parameter: 'Solar UV Radiation Blocking', optionA: 'High-density UV absorbers (3-5 year clarity)', optionB: 'Zero UV blockers - yellows again within months' },
         { parameter: 'Solvent Stress-Cracking Risk', optionA: 'Zero - PC-compatible primerless/barrier chemistry', optionB: 'Severe - irreversible internal spiderweb cracks' },
         { parameter: 'Car-Wash & Grit Abrasion Resistance', optionA: 'Crosslinked hard-shell scratch resistance', optionB: 'Softened polymer surface mars easily' },
         { parameter: 'Future Refinishability', optionA: 'Safe - only the clearcoat is sanded later', optionB: 'Often ruined by full-thickness crazing' },
-        { parameter: 'Internal Projector Output Recovery', optionA: 'Combined with >92% PVD bowl restoration', optionB: 'None - treats outer plastic skin only' },
+        { parameter: 'Internal Projector Output Recovery', optionA: 'Combined with ~90-92% PVD bowl restoration', optionB: 'None - treats outer plastic skin only' },
       ],
       sections: [
         {
           heading: 'How Ketone Vapors Attack Molded Polycarbonate Chains',
           paragraphs: [
             'Optical polycarbonate lenses retain frozen-in injection-molding stresses along sharp styling radii. When heated acetone vapor contacts sanded PC, solvent molecules penetrate polymer chains and release stress instantaneously as thousands of microscopic internal fractures.',
-            'In STANIAX dust-controlled spray booths in Józefów, oxidized factory hardcoat is fully removed by progressive wet abrasion, cleaned with anti-static non-ketonewash, and sealed under an optical UV-cured or 2K HS clearcoat engineered specifically for automotive polycarbonate.',
+            'In STANIAX dust-controlled spray booths in Józefów, oxidized factory hardcoat is fully removed by progressive wet abrasion, cleaned with anti-static non-ketone wash, and sealed under an optical UV-cured or 2K HS clearcoat engineered specifically for automotive polycarbonate.',
           ],
           bullets: [
-            'Distortion-free optical clarity meeting MOT / TÜV / ECE beam scatter standards',
+            'Clear, distortion-free outer lens that does not scatter the beam',
             'Option to combine exterior UV lens coating with internal PVD reflector resilvering',
             '3-5 year durability against peeling, hazing, and UV yellowing',
           ],
         },
         {
-          heading: 'Complete Headlamp Renewal Under One Roof',
+          heading: 'Reflector PVD & Lens UV Coating in One Plant',
           paragraphs: [
             'High-mileage headlamps usually suffer from both weathered outer lenses and burnt internal PVD bowls; addressing both simultaneously restores true factory night-driving range.',
           ],
@@ -922,7 +922,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
     de: {
       metaTitle: 'UV-Scheinwerferlack vs. Aceton-Bedampfung | STANIAX',
       metaDesc:
-        'Werkstoffvergleich industrieller UV-Scheinwerfer-Hartlack vs. Aceton-Bedampfungsbecher (DIY): 5+ Jahre UV-Schutz statt Spannungsrisse im Polycarbonat (PC).',
+        'Werkstoffvergleich industrieller UV-Scheinwerfer-Hartlack vs. Aceton-Bedampfungsbecher (DIY): 3-5 Jahre UV-Schutz statt Spannungsrisse im Polycarbonat (PC).',
       badge: 'Vergleich: Streuscheiben-Sanierung PC',
       h1: 'Industrieller UV-Scheinwerferlack vs. Aceton-Bedampfungsbecher („Teekanne“)',
       subtitle:
@@ -931,23 +931,23 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       sideBLabel: 'Aceton-Dampfbecher / „Teekanne“ (DIY)',
       directAnswerQuestion: 'Warum ist industrieller UV-Klarlack auf Scheinwerfern besser als der Aceton-Bedampfungsbecher?',
       directAnswer:
-        'Sogenannte Aceton-Bedampfungsbecher lösen lediglich die oberste Schicht des nackten Polycarbonats (PC) chemisch an - sie hinterlassen keinerlei UV-Schutzfilter und provozieren irreversible Spannungsrisse (Crazing) binnen 3-6 Monaten. Die industrielle UV-Hartlackierung bei STANIAX baut eine vernetzte Schutzschicht mit über 5 Jahren Witterungsbeständigkeit auf.',
+        'Sogenannte Aceton-Bedampfungsbecher lösen lediglich die oberste Schicht des nackten Polycarbonats (PC) chemisch an - sie hinterlassen keinerlei UV-Schutzfilter und provozieren irreversible Spannungsrisse (Crazing) binnen 3-6 Monaten. Die industrielle UV-Hartlackierung bei STANIAX baut eine vernetzte Schutzschicht mit 3-5 Jahren Witterungsbeständigkeit auf.',
       verdictTitle: 'Werkstofftechnisches Urteil für Polycarbonat',
       verdictSummary:
         'Setzen Sie hochwertige Bi-Xenon- oder Matrix-LED-Streuscheiben niemals heißen Keton- oder Acetondämpfen aus - durchgehende Spannungsrisse zerstören die Scheibe dauerhaft. Fachgerecht ist nur Stufenschliff plus UV-Hartlack.',
       comparisonRows: [
-        { parameter: 'UV-Strahlungsschutz gegen Vergilbung', optionA: 'Hochwirksame UV-Absorber für >5 Jahre Klarheit', optionB: '0 % UV-Schutz - vergilbt nach wenigen Monaten erneut' },
+        { parameter: 'UV-Strahlungsschutz gegen Vergilbung', optionA: 'Hochwirksame UV-Absorber für 3-5 Jahre Klarheit', optionB: '0 % UV-Schutz - vergilbt nach wenigen Monaten erneut' },
         { parameter: 'Spannungsriss-Risiko (Solvent Crazing)', optionA: 'Null - PC-verträgliche Industrielacksysteme', optionB: 'Extrem hoch - feines Rissnetz tief im Kunststoff' },
         { parameter: 'Waschstraßen- & Steinschlagfestigkeit', optionA: 'Hochvernetzte kratzfeste Hardcoat-Oberfläche', optionB: 'Angelöste Weichschicht verkratzt sehr schnell' },
         { parameter: 'Spätere Nachbearbeitbarkeit', optionA: 'Problemlos in der Lackschicht möglich', optionB: 'Bei Tiefenrissen meist Totalschaden der Scheibe' },
-        { parameter: 'Behebung dunkler Reflektoren innen', optionA: 'Kombinierbar mit >92 % PVD-Reflektorbedampfung', optionB: 'Keine Wirkung auf verbrannte Innenspiegel' },
+        { parameter: 'Behebung dunkler Reflektoren innen', optionA: 'Kombinierbar mit ~90-92 % PVD-Reflektorbedampfung', optionB: 'Keine Wirkung auf verbrannte Innenspiegel' },
       ],
       sections: [
         {
           heading: 'Wie heiße Acetondämpfe Polycarbonat-Molekülketten sprengen',
           paragraphs: [
             'Optisches Polycarbonat besitzt aus dem Spritzguss eingefrorene Eigenspannungen, besonders im Bereich starker Wölbungen. Treffen erhitzte Aceton- oder Methylenchlorid-Dämpfe auf das angeschliffene Material, dringen Lösemittelmoleküle schlagartig ein und lösen tausende silbrig glitzernde Mikrorisse aus.',
-            'In den staubfreien Kabinen von STANIAX in Józefów wird der verwitterte Altlack stufenweise nass ausgeschliffen, antistatisch ohne scharfe Ketone gereinigt und mit einem optisch klaren UV-Hartlack versiegelt. Dadurch erhält die Frontscheibe ihren werkseitigen UV- und Abriebschutz vollständig zurück.',
+            'In den staubfreien Kabinen von STANIAX in Józefów wird der verwitterte Altlack stufenweise nass ausgeschliffen, antistatisch ohne scharfe Ketone gereinigt und mit einem optisch klaren UV-Hartlack versiegelt. Dadurch erhält die Streuscheibe ihren werkseitigen UV- und Abriebschutz vollständig zurück.',
             'Für Kfz-Werkstätten und Aufbereiter bedeutet dieses Verfahren maximale Reklamationssicherheit sowie eine saubere Lichtbrechung ohne Schlieren am Scheinwerfereinstellgerät.',
           ],
           bullets: [
@@ -966,7 +966,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
       whenChooseATitle: 'UV-Hartlackierung bei STANIAX wählen, wenn:',
       whenChooseA: [
         'Teure Bi-Xenon-, Kurvenlicht- oder LED-Scheinwerfer langfristig gerettet werden sollen.',
-        'Dauerhafte UV- und Waschstraßenfestigkeit statt kurzzeitigem Verkaufoglanz zählt.',
+        'Dauerhafte UV- und Waschstraßenfestigkeit statt kurzzeitigem Verkaufsglanz zählt.',
         'Jedes Risiko von Spannungsrissen im Polycarbonat ausgeschlossen werden muss.',
       ],
       whenChooseBTitle: 'Warum Fachbetriebe Aceton-Becher meiden:',
@@ -980,7 +980,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         },
         {
           q: 'Was kostet die professionelle UV-Scheibenlackierung bei STANIAX?',
-          a: 'Richtpreis ca. 35-52 € je Frontscheibe laut unserer aktuellen Preistabelle.',
+          a: 'Richtpreis ca. 35-52 € je Streuscheibe laut unserer aktuellen Preistabelle.',
         },
         {
           q: 'Warum bleibt das Abblendlicht trotz klarer Scheibe schwach?',
@@ -988,7 +988,7 @@ export const COMPARISONS_WAVE2: Record<Wave2ComparisonId, Record<Lang, Compariso
         },
         {
           q: 'Wie lange hält der industrielle UV-Schutzlack im Alltag?',
-          a: 'Bei normaler Fahrzeugpflege schützt die vernetzte Hardcoat-Schicht über fünf Jahre zuverlässig vor UV-Vergilbung.',
+          a: 'Bei normaler Fahrzeugpflege schützt die vernetzte Hardcoat-Schicht 3 bis 5 Jahre vor UV-Vergilbung.',
         },
       ],
       relatedLinks: [

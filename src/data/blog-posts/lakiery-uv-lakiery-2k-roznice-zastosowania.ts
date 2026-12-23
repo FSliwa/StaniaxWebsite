@@ -336,7 +336,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Wynik sprawdza się testem siatki nacięć. STANIAX podaje na stronach usług przyczepność 5B wg ISO 2409 - zarówno dla tworzyw, jak i dla szkła po teście wodnym."
+      "text": "Wynik sprawdza się testem siatki nacięć. STANIAX podaje na stronach usług przyczepność klasy 0 wg ISO 2409 - zarówno dla tworzyw, jak i dla szkła po teście wodnym."
     },
     {
       "type": "table",
@@ -623,7 +623,7 @@ const article: BlogArticle = {
         ],
         [
           "Jak sprawdzana jest przyczepność?",
-          "STANIAX deklaruje badanie wg ISO 2409 z wynikiem 5B"
+          "STANIAX deklaruje badanie wg ISO 2409 z wynikiem klasy 0"
         ],
         [
           "Jak mierzony jest połysk i grubość powłoki?",

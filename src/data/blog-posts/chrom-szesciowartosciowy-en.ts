@@ -10,7 +10,7 @@ const article: BlogArticle = {
     de: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
   },
   heading: 'Hexavalent Chromium Cr(VI) Under EU REACH - Is Vacuum Metallization a Viable Alternative?',
-  metaTitle: 'Hexavalent Chromium REACH Ban & PVD Alternative | STANIAX',
+  metaTitle: 'Hexavalent Chromium REACH Ban? 2026 Status | STANIAX',
   metaDescription:
     'Hexavalent chromium Cr(VI) under EU REACH, RoHS & ELV: status of the ECHA restriction and when PVD vacuum metallization replaces plastic chrome plating.',
   lead: 'Hexavalent chromium Cr(VI) has been one of the most tightly regulated substances in European surface finishing for over a decade, and the upcoming EU REACH restriction is prompting procurement and R&D teams to qualify chrome-free alternatives ahead of schedule. For decorative polymer components, PVD vacuum metallization - evaporating pure 99.99% aluminum inside a dry vacuum chamber with zero Cr(VI) baths at any stage - offers a mature industrial substitute. Still, honest engineering requires looking at the entire process footprint, including UV/2K lacquers, chamber energy, and where decorative PVD cannot replace hard functional chrome.',
@@ -22,7 +22,7 @@ const article: BlogArticle = {
     'Current EU REACH Cr(VI) restriction status and a factual, greenwash-free comparison of vacuum metallization vs. electroplating.',
   ctaLabel: 'Read Cr(VI) REACH vs PVD analysis',
   datePublished: '2026-11-20',
-  dateModified: '2026-12-06',
+  dateModified: '2026-12-23',
   readTime: '17 min read',
   image: 'vacuumChamber',
   imageAlt: 'Chromium-free PVD high-vacuum metallization chamber at the STANIAX plant',
@@ -51,7 +51,7 @@ const article: BlogArticle = {
         ],
         [
           'ECHA REACH restriction dossier',
-          'Published in April 2025 following the CJEU C-144/21 ruling; RAC and SEAC opinions are concluding in late 2026, with Commission adoption industry-estimated around 2027-2028 plus an 18-month transition.',
+          'Published in April 2025 following the CJEU C-144/21 ruling; the final RAC and SEAC opinions were published on 8 December 2026 and the Commission decision is pending (industry estimate: 2027-2028). The dossier proposed an 18-month transition, SEAC recommends at least 36 months.',
         ],
         [
           'Workplace exposure limit (OEL)',
@@ -59,7 +59,7 @@ const article: BlogArticle = {
         ],
         [
           'Product directives (RoHS & ELV)',
-          'RoHS 2011/65/EU caps Cr(VI) at 0.1 wt% in homogeneous EEE materials; ELV 2000/53/EC bans Cr(VI) in automotive parts.',
+          'RoHS 2011/65/EU caps Cr(VI) at 0.1 wt% in homogeneous EEE materials; ELV 2000/53/EC restricts Cr(VI) in vehicles, with listed exemptions.',
         ],
         [
           'Trivalent chromium Cr(III)',
@@ -95,7 +95,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'ECHA published its proposal in April 2025 covering six use categories - explicitly listing **electroplating on plastic substrates** as Group 2 - and imposing strict worker exposure and environmental emission thresholds with an 18-month transition window once enacted. Following SEAC’s June 2026 draft opinion and late-2026 committee finalization, European Commission adoption is projected for late 2027 to late 2028. Simultaneously, [Directive 2004/37/EC](https://eur-lex.europa.eu/eli/dir/2004/37/oj) (0.005 mg/m3 OEL since Jan 2025), [RoHS 2011/65/EU](https://eur-lex.europa.eu/eli/dir/2011/65/oj), and [ELV 2000/53/EC](https://eur-lex.europa.eu/eli/dir/2000/53/oj) are already fully in force.',
+      text: 'ECHA published its proposal in April 2025 covering six use categories - explicitly listing **electroplating on plastic substrates** as Group 2 - and imposing strict worker exposure and environmental emission thresholds with a proposed 18-month transition window. RAC adopted its opinion on 1 June 2026 and SEAC on 19 November 2026; both were [published on 8 December 2026](https://www.cirs-group.com/en/chemicals/echa-publishes-opinions-on-restriction-proposal-for-chromium-vi), with SEAC recommending [at least 36 months](https://ecomundo.eu/en/blog/reach-restriction-crvi-rac-seac). European Commission adoption is projected for late 2027 to late 2028. Simultaneously, [Directive 2004/37/EC](https://eur-lex.europa.eu/eli/dir/2004/37/oj) (0.005 mg/m3 OEL since Jan 2025), [RoHS 2011/65/EU](https://eur-lex.europa.eu/eli/dir/2011/65/oj), and [ELV 2000/53/EC](https://eur-lex.europa.eu/eli/dir/2000/53/oj) are already fully in force.',
     },
     {
       type: 'h2',
@@ -162,7 +162,7 @@ const article: BlogArticle = {
     },
     {
       q: 'When will the EU REACH restriction on Cr(VI) take effect?',
-      a: 'As of late 2026, ECHA’s RAC and SEAC committees are finalizing their opinions; industry regulatory trackers estimate European Commission adoption between late 2027 and late 2028, followed by a proposed 18-month transition period. Meanwhile, REACH Annex XIV authorization and the strict 0.005 mg/m3 workplace exposure limit already apply.',
+      a: 'No ban is in force yet. ECHA’s RAC (June 2026) and SEAC (November 2026) adopted their final opinions, published on 8 December 2026; industry regulatory trackers estimate European Commission adoption between late 2027 and late 2028, followed by a transition period (18 months proposed, at least 36 months recommended by SEAC). Meanwhile, REACH Annex XIV authorization and the strict 0.005 mg/m3 workplace exposure limit already apply.',
     },
     {
       q: 'Is trivalent chromium Cr(III) plating completely environmentally neutral?',

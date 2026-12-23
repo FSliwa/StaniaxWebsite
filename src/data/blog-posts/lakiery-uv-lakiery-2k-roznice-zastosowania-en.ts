@@ -336,7 +336,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "The result is checked with a cross-cut test. On its service pages STANIAX states 5B adhesion to ISO 2409 - both for plastics and for glass after a water test."
+      "text": "The result is checked with a cross-cut test. On its service pages STANIAX states Class 0 adhesion to ISO 2409 - both for plastics and for glass after a water test."
     },
     {
       "type": "table",
@@ -623,7 +623,7 @@ const article: BlogArticle = {
         ],
         [
           "How is adhesion tested?",
-          "STANIAX states testing to ISO 2409 with a 5B result"
+          "STANIAX states testing to ISO 2409 with a Class 0 result"
         ],
         [
           "How are gloss and film thickness measured?",

@@ -124,7 +124,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Na stronie staniax.pl realizacje są prezentowane przede wszystkim w [galerii realizacji STANIAX](/gallery), która obejmuje ponad 115 zdjęć z produkcji oraz próbek powłok. Galeria pokazuje metalizację próżniową oraz lakierowanie tworzyw, szkła i metali, bez publikowania poufnych nazw klientów i referencji imiennych.',
+      text: 'Na stronie staniax.pl realizacje są prezentowane przede wszystkim w [galerii realizacji STANIAX](/gallery), która obejmuje 129 zdjęć z produkcji oraz próbek powłok. Galeria pokazuje metalizację próżniową oraz lakierowanie tworzyw, szkła i metali, bez publikowania poufnych nazw klientów i referencji imiennych.',
     },
     {
       type: 'h3',
@@ -334,7 +334,7 @@ const article: BlogArticle = {
   faq: [
     {
       q: 'Czy STANIAX publikuje nazwy klientów w swoich realizacjach?',
-      a: 'Nie. Chronimy poufność projektów B2B naszych zleceniodawców - na stronie staniax.pl prezentujemy ponad 115 zdjęć detali i próbek z linii produkcyjnej bez ujawniania nazw marek.',
+      a: 'Nie. Chronimy poufność projektów B2B naszych zleceniodawców - na stronie staniax.pl prezentujemy 129 zdjęć detali i próbek z linii produkcyjnej bez ujawniania nazw marek.',
     },
     {
       q: 'Jakie branże obsługuje zakład STANIAX w Józefowie?',
@@ -358,7 +358,7 @@ const article: BlogArticle = {
     },
     {
       q: 'Jak weryfikowana jest przyczepność powłoki i jaka dokumentacja towarzyszy dostawie?',
-      a: 'Przyczepność weryfikujemy metodą siatki nacięć wg normy PN-EN ISO 2409 (klasa 0 / 5B). Do zamówień produkcyjnych dołączamy zakładowy protokół kontroli jakości obejmujący grubość powłoki i wynik testu adhezji.',
+      a: 'Przyczepność weryfikujemy metodą siatki nacięć wg normy PN-EN ISO 2409 (klasa 0). Do zamówień produkcyjnych dołączamy zakładowy protokół kontroli jakości obejmujący grubość powłoki i wynik testu adhezji.',
     },
   ],
   sources: [
@@ -370,7 +370,7 @@ const article: BlogArticle = {
       label: 'Metalizacja opakowań kosmetycznych - STANIAX',
       url: '/rozwiazania/metalizacja-opakowan-kosmetycznych',
     },
-    { label: 'Galeria 115+ realizacji STANIAX', url: '/gallery' },
+    { label: 'Galeria 129 realizacji STANIAX', url: '/gallery' },
     { label: 'Norma ISO 2409 - metoda siatki nacięć (ISO)', url: 'https://www.iso.org/standard/76795.html' },
     {
       label: 'Rozporządzenie REACH - informacje ECHA',

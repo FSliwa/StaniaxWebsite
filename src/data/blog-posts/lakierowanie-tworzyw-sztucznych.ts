@@ -20,7 +20,7 @@ const article: BlogArticle = {
   "homeSummary": "Jak przygotować ABS, PC i PP pod trwały lakier UV lub 2K PU bez ryzyka łuszczenia powłoki.",
   "ctaLabel": "Czytaj poradnik lakierowania tworzyw",
   "datePublished": "2026-11-17",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-23",
   "readTime": "18 min czytania",
   "image": "plasticPainting",
   "imageAlt": "Lakierowanie natryskowe detali z tworzyw sztucznych w lakierni STANIAX",
@@ -499,7 +499,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Jeśli rozważasz to rozwiązanie, zajrzyj do artykułu [Metalizacja próżniowa - cena](/metalizacja-prozniowa), w którym wyjaśniamy, od czego zależy koszt takiego procesu."
+      "text": "Jeśli rozważasz to rozwiązanie, zajrzyj na stronę o [metalizacji próżniowej](/metalizacja-prozniowa). Metalizacja próżniowa - cena zależy m.in. od wielkości detalu, liczby sztuk i rodzaju lakieru nawierzchniowego."
     },
     {
       "type": "h3",
@@ -664,7 +664,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Określenie „lakierowanie ręczne lub natryskowe niezhermetyzowane” pojawia się w polskich regulacjach i dokumentach dotyczących emisji zanieczyszczeń do powietrza, zwłaszcza lotnych związków organicznych, czyli LZO. Opisuje procesy, w których lakier nakłada się pędzlem, wałkiem lub natryskiem w instalacji, która nie jest szczelnie zamknięta. Opary rozpuszczalników mogą więc wydostawać się do otoczenia i wymagają odciągu oraz kontroli."
+      "text": "Określenie „lakierowanie ręczne lub natryskowe niezhermetyzowane” pochodzi z wykazu A do rozporządzenia Rady Ministrów z 7 lutego 1983 r. w sprawie wieku emerytalnego pracowników zatrudnionych w szczególnych warunkach. Opisuje procesy, w których lakier nakłada się pędzlem, wałkiem lub natryskiem w instalacji, która nie jest szczelnie zamknięta. Opary rozpuszczalników mogą więc wydostawać się do otoczenia i wymagają odciągu oraz kontroli."
     },
     {
       "type": "h3",
@@ -769,7 +769,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "STANIAX świadczy usługi lakierowania tworzyw sztucznych, szkła i innych detali oraz metalizacji próżniowej. Szczegóły oferty znajdziesz w sekcji [lakierowanie tworzyw](/lakierowanie-tworzyw-sztucznych). Jeśli szukasz usługi określanej jako lakierowanie natryskowe Warszawa, klienci z Warszawy i całej Polski mogą wysłać detale do wyceny przez [formularz kontaktowy](/#contact)."
+      "text": "STANIAX świadczy usługi lakierowania tworzyw sztucznych, szkła i innych detali oraz metalizacji próżniowej. Szczegóły oferty znajdziesz w sekcji [lakierowanie tworzyw](/lakierowanie-tworzyw-sztucznych). Szukasz usługi lakierowanie natryskowe Warszawa? Klienci z Warszawy i całej Polski mogą wysłać detale do wyceny przez [formularz kontaktowy](/#contact)."
     },
     {
       "type": "h2",

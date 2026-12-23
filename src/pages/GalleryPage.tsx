@@ -1,3 +1,4 @@
+import { GALLERY_ALTS } from '@/data/gallery-alts'
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { X, CaretLeft, CaretRight, Sparkle } from "@phosphor-icons/react";
@@ -793,26 +794,8 @@ const CATEGORY_LABELS: Record<Lang, Record<string, string>> = {
   de: { Wszystkie: 'Alle', Złoto: 'Gold-PVD', Chrom: 'Spiegelchrom', Dekoracyjne: 'Dekorative Lackierung' },
 }
 
-const getLocalizedAlt = (item: { alt: string; category: string }, idx: number, lang: Lang): string => {
-  if (lang === 'pl') return item.alt
-  const lower = item.alt.toLowerCase()
-  if (lang === 'de') {
-    const subject =
-      lower.includes('reflektor') || lower.includes('odbłyśnik') || lower.includes('lamp')
-        ? 'Kfz-Scheinwerferreflektor nach PVD-Vakuumbedampfung'
-        : lower.includes('szkł') || lower.includes('flakon') || lower.includes('butel') || lower.includes('słoik')
-          ? 'Parfümflakon & Glasveredelung durch Industrielackierung'
-          : 'Kosmetik- & Industriebauteil nach Vakuummetallisierung'
-    return `${CATEGORY_LABELS.de[item.category] || item.category}: ${subject} - Referenz #${idx + 1}`
-  }
-  const subject =
-    lower.includes('reflektor') || lower.includes('odbłyśnik') || lower.includes('lamp')
-      ? 'automotive headlight reflector after PVD vacuum metallization'
-      : lower.includes('szkł') || lower.includes('flakon') || lower.includes('butel') || lower.includes('słoik')
-        ? 'perfume flacon & glass bottle after industrial coating'
-        : 'cosmetic packaging & industrial part after PVD vacuum coating'
-  return `${CATEGORY_LABELS.en[item.category] || item.category}: ${subject} - Project #${idx + 1}`
-}
+const getLocalizedAlt = (item: { alt: string }, lang: Lang): string =>
+  lang === 'pl' ? item.alt : GALLERY_ALTS[item.alt]?.[lang] ?? item.alt
 
 const getGridSpan = (index: number) => {
   const pattern = [
@@ -1040,7 +1023,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
           >
             <AnimatePresence mode="popLayout">
                             {filteredImages.map((image, index) => {
-                const localizedAlt = getLocalizedAlt(image, index, activeLang)
+                const localizedAlt = getLocalizedAlt(image, activeLang)
                 const localizedCat = CATEGORY_LABELS[activeLang][image.category] || image.category
                 return (
                 <motion.div
@@ -1126,7 +1109,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                         <div className="relative max-w-[90vw] max-h-[80vh]" onClick={(e) => e.stopPropagation()}>
               <img
                 src={filteredImages[selectedImage].src}
-                alt={getLocalizedAlt(filteredImages[selectedImage], selectedImage, activeLang)}
+                alt={getLocalizedAlt(filteredImages[selectedImage], activeLang)}
                 width={1200}
                 height={900}
                 className="max-w-full max-h-[78vh] object-contain rounded-2xl shadow-2xl"
@@ -1136,7 +1119,7 @@ function GalleryPage({ lang = "pl" as Lang }: { lang?: Lang }) {
                   {CATEGORY_LABELS[activeLang][filteredImages[selectedImage].category] || filteredImages[selectedImage].category}
                 </span>
                 <span className="text-white/80 text-sm">
-                  {getLocalizedAlt(filteredImages[selectedImage], selectedImage, activeLang)}
+                  {getLocalizedAlt(filteredImages[selectedImage], activeLang)}
                 </span>
               </div>
             </div>

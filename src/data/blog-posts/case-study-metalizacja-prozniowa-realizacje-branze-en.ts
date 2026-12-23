@@ -74,7 +74,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'On staniax.pl, visual production references are documented in the [STANIAX project gallery](/en/gallery) featuring 115+ shop-floor photographs of gold PVD, mirror chrome, ombre flacons, and restored headlamp bowls. Behind those finishes, our Józefów facility near Warsaw (continuing over 25 years of vacuum coating heritage established in 1993 alongside mentor Dariusz Staniak) integrates six core processes:',
+      text: 'On staniax.pl, visual production references are documented in the [STANIAX project gallery](/en/gallery) featuring 129 shop-floor photographs of gold PVD, mirror chrome, ombre flacons, and restored headlamp bowls. Behind those finishes, our Józefów facility near Warsaw (continuing over 25 years of vacuum coating heritage established in 1993 alongside mentor Dariusz Staniak) integrates six core processes:',
     },
     {
       type: 'ul',
@@ -150,7 +150,7 @@ const article: BlogArticle = {
     },
     {
       type: 'p',
-      text: 'Fragrance brands often pair an injection-molded polypropylene cap with a stock flint glass bottle and need both substrates to match in champagne gold or rose gold while surviving automated capping lines. Because STANIAX operates both polymer PVD and silane-promoted glass coating lines, we prepare physical master approval samples on both components simultaneously, mask FEA neck threads cleanly, validate 96% ethanol immersion and PN-EN ISO 2409 Class 0 (5B) adhesion, and tune surface tension for downstream hot-stamping or UV screen printing (read more in [vacuum metallization in the beauty industry](/en/news/vacuum-metallization-revolutionizes-beauty-industry)).',
+      text: 'Fragrance brands often pair an injection-molded polypropylene cap with a stock flint glass bottle and need both substrates to match in champagne gold or rose gold while surviving automated capping lines. Because STANIAX operates both polymer PVD and silane-promoted glass coating lines, we prepare physical master approval samples on both components simultaneously, mask FEA neck threads cleanly, validate 96% ethanol immersion and PN-EN ISO 2409 Class 0 adhesion, and tune surface tension for downstream hot-stamping or UV screen printing (read more in [vacuum metallization in the beauty industry](/en/news/vacuum-metallization-revolutionizes-beauty-industry)).',
     },
     {
       type: 'h2',
@@ -178,7 +178,7 @@ const article: BlogArticle = {
   faq: [
     {
       q: 'Does STANIAX publish client brand names in its project gallery?',
-      a: 'No. To protect B2B OEM and brand confidentiality, our 115+ production gallery photos and case scenarios showcase real parts and coating stacks without disclosing client trademarks.',
+      a: 'No. To protect B2B OEM and brand confidentiality, our 129 production gallery photos and case scenarios showcase real parts and coating stacks without disclosing client trademarks.',
     },
     {
       q: 'Which industries does the STANIAX Józefów plant serve?',
@@ -194,7 +194,7 @@ const article: BlogArticle = {
     },
     {
       q: 'What quality documentation accompanies serial B2B shipments?',
-      a: 'Every serial B2B order includes a STANIAX quality control protocol documenting dry film thickness and cross-cut adhesion per PN-EN ISO 2409 (Class 0 / 5B target) against your approved reference sample.',
+      a: 'Every serial B2B order includes a STANIAX quality control protocol documenting dry film thickness and cross-cut adhesion per PN-EN ISO 2409 (Class 0 target) against your approved reference sample.',
     },
   ],
   sources: [
@@ -202,7 +202,7 @@ const article: BlogArticle = {
     { label: 'Plastic Chrome Plating & Polymer Metallization - STANIAX', url: '/en/plastic-chrome-plating' },
     { label: 'Plastic Component & Parts Painting Services - STANIAX', url: '/en/plastic-parts-painting' },
     { label: 'Glass & Ceramic Bottle Painting - STANIAX', url: '/en/glass-and-ceramic-painting' },
-    { label: 'STANIAX Project Gallery (115+ Production Photos)', url: '/en/gallery' },
+    { label: 'STANIAX Project Gallery (129 Production Photos)', url: '/en/gallery' },
     { label: 'ISO 2409 Paints and Varnishes - Cross-Cut Test (ISO)', url: 'https://www.iso.org/standard/76795.html' },
     { label: 'EU REACH Regulation Overview (ECHA)', url: 'https://echa.europa.eu/regulations/reach/understanding-reach' },
   ],
@@ -216,7 +216,7 @@ const article: BlogArticle = {
       url: '/en/news/pvd-coating-sputtering-vs-thermal-vacuum-metallization',
     },
     {
-      label: 'Analysis: Hexavalent Chromium Cr(VI) REACH Ban & PVD Alternative',
+      label: 'Analysis: Hexavalent Chromium Cr(VI) REACH Ban Proposal & PVD Alternative',
       url: '/en/news/hexavalent-chromium-reach-ban-pvd-vacuum-metallization-alternative',
     },
     {

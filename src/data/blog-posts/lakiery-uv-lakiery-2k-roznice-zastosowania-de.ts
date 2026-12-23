@@ -336,7 +336,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Das Ergebnis wird mit der Gitterschnittprüfung kontrolliert. STANIAX gibt auf seinen Leistungsseiten eine Haftung von 5B nach ISO 2409 an - sowohl für Kunststoffe als auch für Glas nach dem Wassertest."
+      "text": "Das Ergebnis wird mit der Gitterschnittprüfung kontrolliert. STANIAX gibt auf seinen Leistungsseiten eine Haftung der Klasse Gt 0 nach ISO 2409 an - sowohl für Kunststoffe als auch für Glas nach dem Wassertest."
     },
     {
       "type": "table",
@@ -623,7 +623,7 @@ const article: BlogArticle = {
         ],
         [
           "Wie wird die Haftung geprüft?",
-          "STANIAX gibt eine Prüfung nach ISO 2409 mit Ergebnis 5B an"
+          "STANIAX gibt eine Prüfung nach ISO 2409 mit Ergebnis Gt 0 an"
         ],
         [
           "Wie werden Glanz und Schichtdicke gemessen?",

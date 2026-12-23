@@ -111,7 +111,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
             h3: 'PVD Vacuum Reflector Resilvering vs DIY Chrome Spray Paint',
             body: 'Aerosol "chrome sprays" and reflective adhesive foils cannot survive inside an automotive headlamp optical assembly for three engineering reasons:',
             bullets: [
-              'Directional specular reflectance of chrome paint is only 45-55%, whereas high-vacuum PVD aluminum achieves >92% optical mirror reflection.',
+              'Directional specular reflectance of chrome paint is only 45-55%, whereas high-vacuum PVD aluminum achieves ~90-92% optical mirror reflection.',
               'Aerosol resins outgas and soften at 80-90°C, filling the headlamp housing with solvent vapor that permanently fogs the inside of the lens.',
               'Only PVD vacuum deposition preserves nanometric surface smoothness (Ra < 0.02 µm) required for a razor-sharp ECE cut-off line.',
             ],
@@ -147,7 +147,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       afterLabel: 'AFTER - 99.99% Al PVD Mirror',
       beforeAlt: 'Burnt and matte automotive headlight reflector bowl before restoration',
       afterAlt: 'Automotive headlight reflector bowl after PVD vacuum aluminum restoration at STANIAX',
-      sliderSummary: 'Restoring the reflector mirror increases road illumination by 200-300% compared to a burnt bowl, restoring full low-beam and high-beam range.',
+      sliderSummary: 'Restoring the reflector mirror noticeably increases road illumination compared to a burnt bowl, restoring full low-beam and high-beam range.',
     },
     processSection: {
       h2: 'Our 4-Stage Headlight Reflector Restoration Process',
@@ -169,7 +169,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           num: '03',
           title: 'High-Vacuum 99.99% Aluminum PVD Deposition',
           desc: 'Inside our high-vacuum chamber (10⁻⁴ mbar), 99.99% pure aluminum is thermally evaporated onto planetary rotating reflectors to form a flawless mirror.',
-          param: '>92% specular light reflection',
+          param: '~90-92% specular light reflection',
         },
         {
           num: '04',
@@ -230,7 +230,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: 'BI-XENON PROJECTOR BOWLS',
           h3: 'Batch of Hella & Valeo Projector Reflectors After 99.99% Al PVD',
-          desc: 'Complete restoration of burnt magnesium and BMC composite bowls, restoring >92% specular reflection in the high-heat upper arc zone.',
+          desc: 'Complete restoration of burnt magnesium and BMC composite bowls, restoring ~90-92% specular reflection in the high-heat upper arc zone.',
           param: 'Restored 99.99% Al mirror (~90-92% VIS) without optical defects',
           imageKey: 'reflectors1',
           alt: 'Restored Bi-Xenon projector headlight reflectors after vacuum metallization at STANIAX',
@@ -259,7 +259,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       items: [
         {
           q: 'How much does headlight reflector restoration cost?',
-          a: 'Headlight resilvering cost for vacuum metallizing a single supplied (disassembled) reflector bowl at STANIAX is 150-300 PLN (approx. €35-€70) depending on size and substrate condition (whether car headlight reflector restoration involves a plastic BMC bowl or classic steel). Note that dry headlight reflector cleaning with cloths scratches the delicate 80 nm aluminum film, whereas PVD rechroming headlight reflectors restores full >90% reflectance. Removing the lamp from the car and unsealing the housing is performed by an external automotive workshop, bringing total market cost to roughly 350-700 PLN per lamp.',
+          a: 'Headlight resilvering cost for vacuum metallizing a single supplied (disassembled) reflector bowl at STANIAX is 150-300 PLN (approx. €35-€70) depending on size and substrate condition (whether car headlight reflector restoration involves a plastic BMC bowl or classic steel). Note that dry headlight reflector cleaning with cloths scratches the delicate 80 nm aluminum film, whereas PVD rechroming headlight reflectors restores ~90-92% reflectance. Removing the lamp from the car and unsealing the housing is performed by an external automotive workshop, bringing total market cost to roughly 350-700 PLN per lamp.',
         },
         {
           q: 'How long does the restoration take and can I ship parts by courier?',
@@ -267,7 +267,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: 'Is it better to restore original OEM headlights or buy cheap aftermarket replacements?',
-          a: 'Restoring your original OEM headlamps (Hella, Valeo, Bosch, AL, Koito) provides far superior road illumination and longevity compared to cheap aftermarket replacements (TYC, Depo), which often suffer from inaccurate focal geometry, thin reflectors that burn within a year, and beam alignment issues.',
+          a: 'Restoring your original OEM headlamps (Hella, Valeo, Bosch, AL, Koito) provides far superior road illumination and longevity compared to cheap aftermarket replacements, whose optical quality and durability vary widely.',
         },
         {
           q: 'How should I pack disassembled reflectors for shipping?',
@@ -275,7 +275,11 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: 'Will restored headlights pass technical roadworthiness inspection (MOT / TUV)?',
-          a: 'Yes. PVD vacuum metallization restores >92% of factory directional reflection and preserves the exact parabolic geometry, resulting in a crisp low-beam cut-off line that passes inspection without dazzling oncoming traffic.',
+          a: 'PVD vacuum metallization restores the mirror layer (about 90-92% reflectance) on the original parabolic geometry, so the low beam gets a crisp cut-off line again. We cannot guarantee an inspection result: rules for repaired headlights differ by country (in Germany, for example, sanding and sealing outer lenses is considered not permitted), so please check with your test station first.',
+        },
+        {
+          q: 'Can a plastic headlight reflector be resilvered?',
+          a: 'Yes. Headlight plastic reflector resilvering works on BMC, PC-HT and similar bowls as long as the plastic is not cracked or melted. We remove the burnt layer, apply a heat-resistant base coat and deposit a new aluminum mirror under vacuum.',
         },
         {
           q: 'How long does a vacuum-metallized reflector last?',
@@ -306,7 +310,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           path: '/en/plastic-chrome-plating',
-          anchorText: 'Plastic Chrome Plating, chrome plating on plastic, chroming plastic, and PVD coating plastic & Polymer Metallization (ABS, PC, PP)',
+          anchorText: 'Plastic Chrome Plating & PVD Coating Plastic Parts (ABS, PC, PP)',
           badge: 'RELATED SERVICE',
           desc: 'Mirror chrome, gold, and satin finishes on headlight bezels, grilles, emblems, and trims.',
         },
@@ -365,7 +369,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'Complete 3-coat system: Leveling Base Coat + PVD Metallic Layer (50-120 nm) + Protective Top Coat (UV-cured or 2K polyurethane/acrylic).',
         'Custom Top Coat tinting for any metallic finish: mirror chrome, 14K/18K/24K gold, rose gold, copper, brass, titanium, brushed inox, and dark chrome.',
         'In-house engineering and fabrication of custom planetary jigs, satellites, and precision masks tailored to complex client geometries.',
-        'Functional vacuum coatings: >92% reflective optical mirrors, IR heat shields, and conductive EMI/RFI shielding on electronics enclosures.',
+        'Functional vacuum coatings: ~90-92% reflective optical mirrors, IR heat shields, and conductive EMI/RFI shielding on electronics enclosures.',
         'Batch quality assurance: ISO 2409 cross-cut adhesion testing, 60° glossmeter verification (GU), and chemical/abrasion resistance checks.',
       ],
       table: {
@@ -392,7 +396,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           ],
           [
             'Multi-layer adhesion class',
-            'Class 0 / 5B (maximum adhesion)',
+            'Class 0 per ISO 2409 (maximum adhesion)',
             'No delamination under thermal shock, flexing, or mechanical impact',
             'Cross-cut tape test per EN ISO 2409',
           ],
@@ -412,9 +416,9 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
             h3: 'Role of the Base Coat and Top Coat in Vacuum Metallising',
             body: 'Every STANIAX vacuum metallisation system is engineered as four synergistic layers:',
             bullets: [
-              'Layer 1 - Chemically cleaned & deionized substrate: degreased and blown with ionized air to neutralize static charges that attract dust.',
+              'Layer 1 - Chemically cleaned & static-neutralized substrate: degreased and blown with ionized air to neutralize static charges that attract dust.',
               'Layer 2 - Leveling Base Coat: fills polymer flow lines and mold micro-scratches, forming a glass-smooth film with surface energy tuned for aluminum bonding.',
-              'Layer 3 - 99.99% Aluminum PVD Film: delivers 100% metallic luster, optical reflection (>92%), or electromagnetic shielding.',
+              'Layer 3 - 99.99% Aluminum PVD Film: delivers 100% metallic luster, optical reflection (~90-92%), or electromagnetic shielding.',
               'Layer 4 - Protective Top Coat: seals the aluminum against abrasion, hand sweat, cosmetics, alcohols, and UV rays, while allowing transparent dye tinting.',
             ],
           },
@@ -432,7 +436,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         subSections: [
           {
             h3: 'Lighting, Optical Reflectors & Automotive Trim',
-            body: 'We manufacture and restore headlamp reflectors, industrial LED louvers, surgical lamp mirrors, and exterior/interior automotive emblems and bezels.',
+            body: 'We metallize new and restore supplied headlamp reflectors, industrial LED louvers, surgical lamp mirrors, and exterior/interior automotive emblems and bezels.',
           },
           {
             h3: 'Cosmetic Packaging (Beauty), Perfumery, Appliances & Electronics',
@@ -481,7 +485,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           specs: [
             { label: 'Metal film thickness', value: '50 - 120 nm (0.05 - 0.12 µm)' },
             { label: 'Metal purity', value: '99.99% vacuum-grade aluminum' },
-            { label: 'Visible reflectance', value: '>92% across visible spectrum' },
+            { label: 'Visible reflectance', value: '~90-92% across visible spectrum' },
           ],
           previewStyle: 'linear-gradient(135deg, #e2e8f0 0%, #ffffff 45%, #94a3b8 100%)',
         },
@@ -514,7 +518,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           num: '02',
           title: 'Base Coat Spraying & Curing',
           desc: 'We apply a substrate-matched leveling Base Coat and polymerize it in a thermal oven or UV tunnel to create a flawless optical foundation.',
-          param: '5B cross-cut intercoat adhesion',
+          param: 'ISO 2409 Class 0 intercoat adhesion',
         },
         {
           num: '03',
@@ -568,7 +572,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           badge: 'OPTICS & TECHNICAL LIGHTING',
-          h3: 'High-Reflectance 98% Technical Mirrors',
+          h3: 'High-Reflectance Technical Mirrors (~90-92%)',
           body: 'We coat industrial high-bay reflectors, medical luminaires, and optical mirrors using high-temperature primers rated up to 220°C.',
           spec: 'Zero outgassing under thermal load',
         },
@@ -582,7 +586,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'PVD CHAMBER TECHNOLOGY',
           h3: 'Production Batch Inside the STANIAX High-Vacuum Chamber',
           desc: 'Uniform 3D aluminum deposition on complex technical geometries mounted on custom-built planetary satellites.',
-          param: 'First-pass yield: >99.2% compliant parts',
+          param: 'Batch consistency checked against the approved sample',
           imageKey: 'vacuumChamber',
           alt: 'Interior of PVD vacuum metallization chamber at STANIAX facility in Józefów',
         },
@@ -590,7 +594,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'BEAUTY & LUXURY PACKAGING',
           h3: 'High-Volume Gold & Chrome Metallization of Cosmetic Caps',
           desc: 'Mass vacuum metalizing of PP and ABS closures with fragrance- and ethanol-resistant UV Top Coats.',
-          param: '100% resistance to perfume & abrasion tests',
+          param: 'Tested for perfume & abrasion resistance',
           imageKey: 'packagingAfter',
           alt: 'Vacuum metallized gold and silver cosmetic caps and packaging at STANIAX',
         },
@@ -598,7 +602,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'INDUSTRIAL & LIGHTING PARTS',
           h3: 'Reflective & Decorative PVD Coatings on Technical Components',
           desc: 'High-adhesion primer paired with mirror aluminum and a 2K polyurethane clear coat for harsh operating environments.',
-          param: 'Adhesion rating: 5B (ISO 2409)',
+          param: 'Adhesion rating: Class 0 (ISO 2409)',
           imageKey: 'vacuumPart',
           alt: 'Industrial and lighting components after PVD vacuum metallization at STANIAX',
         },
@@ -619,6 +623,10 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           q: 'Does vacuum metallisation alter part dimensions or clog threads?',
           a: 'The PVD aluminum layer itself is only 50-120 nanometers (0.05-0.12 µm) thick, which is dimensionally negligible. The complete lacquer system (Base Coat + Top Coat) adds 15-35 µm. Where tight mechanical fits or threads exist, we mask critical mating surfaces on our custom fixtures.',
+        },
+        {
+          q: 'What should I send to a vacuum metalizing company to get a quote?',
+          a: 'For vacuum metalizing plastic, glass or metal parts, send photos or a drawing, the material, dimensions, quantity and the finish you need (mirror chrome, gold shade, satin). Our plastic metalizing services cover surface preparation, base coat, aluminum PVD and a clear or tinted top coat.',
         },
         {
           q: 'What is your minimum order quantity (MOQ) and lead time?',
@@ -678,7 +686,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     metaTitle: 'Plastic Chrome Plating & Polymer Metallization | STANIAX',
     metaDesc: 'Professional plastic chrome plating and vacuum metallization of plastics at STANIAX. Mirror chrome, gold, rose gold & satin on ABS, PC, PP, PMMA & 3D prints.',
     breadcrumbLabel: 'Plastic chrome plating & metallization',
-    heroBadge: 'Eco-Friendly Alternative to Galvanic ABS Plating · 0% Cr6+ · All Polymers',
+    heroBadge: 'Eco-Friendly Alternative to Galvanic ABS Plating · 0% Cr6+ · Most Polymers',
     h1: 'Plastic Chrome Plating & Vacuum Metallization of Plastics',
     lead: 'Plastic chrome plating (industrial plastic chroming service, chrome painting plastic via PVD, and vacuum metallization of plastics) gives lightweight injection-molded components and 3D-printed parts the exact look and feel of solid polished metal. At STANIAX near Warsaw, we apply mirror chrome, gold-effect, rose gold, copper, and brushed satin inox coatings over 99.99% aluminum PVD and tinted UV/2K Top Coats onto ABS, PC, PC/ABS, PMMA, PS, PA, and polyolefins (PP/PE) without the toxic baths or material restrictions of traditional electroplating.',
     ctaPrimaryLabel: 'Get a plastic chrome plating quote →',
@@ -707,7 +715,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     ],
     scopeSection: {
       h2: 'Which Plastics Can Be Chrome Plated & How Do We Prepare Them?',
-      intro: 'Conventional wet electroplating can only plate expensive galvanic-grade ABS etched in chromic acid. STANIAX vacuum plastic chrome plating removes this barrier: by combining physicochemical surface activation with tailored adhesion primers, we achieve Class 5B metallic bond strength across virtually all commercial thermoplastics and thermosets.',
+      intro: 'Conventional wet electroplating can only plate expensive galvanic-grade ABS etched in chromic acid. STANIAX vacuum plastic chrome plating removes this barrier: by combining physicochemical surface activation with tailored adhesion primers, we achieve ISO 2409 Class 0 adhesion across virtually all commercial thermoplastics and thermosets.',
       cardTitle: 'Scope of Plastic Chrome Plating & Metallization Services',
       cardSubtitle: 'From flame-activated polyolefins (PP/PE) to luxury UV Top Coat tinting',
       highlights: [
@@ -716,7 +724,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         'Gold, rose gold, copper, and brass plating on plastics via precision metal-complex dye tinting in the protective Top Coat.',
         'Designer finishes: brushed satin aluminum / matte nickel, smoked Dark Chrome (Gunmetal), and semi-transparent coatings for LED backlighting.',
         'Chrome plating of 3D prints (SLA, DLP, SLS, MJF) and polyurethane vacuum castings after primer surfacer smoothing.',
-        'Certified resistance to cosmetics, ethanol, hand perspiration, detergents, and UV exposure.',
+        'Resistance to cosmetics, ethanol, hand perspiration, detergents, and UV exposure.',
       ],
       table: {
         caption: 'Polymer Compatibility Matrix for PVD Plastic Chrome Plating at STANIAX',
@@ -796,7 +804,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           label: 'Mirror Chrome PVD',
           badge: 'MOST POPULAR FINISH',
           title: 'High-Gloss Mirror Chrome on ABS, PC & PP',
-          description: 'Flawless silver mirror coating (>92% reflection) replacing galvanic chrome on automotive emblems, lighting bezels, flush buttons, and packaging closures.',
+          description: 'Flawless silver mirror coating (~90-92% reflection) replacing galvanic chrome on automotive emblems, lighting bezels, flush buttons, and packaging closures.',
           specs: [
             { label: '60° Gloss level', value: '92 - 98 GU (full optical mirror)' },
             { label: 'Color tone', value: 'Cool silver chrome / pure aluminum' },
@@ -806,7 +814,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           id: 'luxury-gold',
-          label: '24K Gold & Rose Gold',
+          label: '24K Gold Shade & Rose Gold',
           badge: 'BEAUTY & LUXURY PACKAGING',
           title: 'Champagne Gold, 24K Yellow Gold, Rose Gold & Copper',
           description: 'Achieved by applying a precision-tinted Top Coat over the PVD aluminum mirror. Delivers precious-metal aesthetics with featherlight plastic ergonomics.',
@@ -858,7 +866,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           num: '04',
           title: 'Top Coat Tinting & UV / Low-Temp Cure',
           desc: 'We seal the metallized plastic with a clear or tinted Top Coat (gold, copper, gunmetal) and perform ISO 2409 cross-cut adhesion testing.',
-          param: '3M tape & ISO 2409 5B verified',
+          param: '3M tape & ISO 2409 cross-cut test (Class 0)',
         },
       ],
     },
@@ -889,7 +897,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: 'BEAUTY & COSMETIC PACKAGING',
           h3: 'High-Volume Closure & Cap Metallization',
-          body: 'We guarantee tight color repeatability across millions of caps, collar rings, and jars in yellow gold, rose gold, and mirror silver for European beauty brands.',
+          body: 'We keep color tightly repeatable across large series of caps, collar rings, and jars in yellow gold, rose gold, and mirror silver for European beauty brands.',
           spec: 'Resistant to fragrance oils, ethanol & transit rub',
         },
         {
@@ -921,7 +929,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: 'CAPS & ATOMIZER COLLARS',
           h3: 'Serial Vacuum Metallization of Polypropylene (PP) Caps',
-          desc: 'Surface flame activation enabled Class 5B adhesion of gold and silver PVD coatings on non-polar PP without flaking on thread edges.',
+          desc: 'Surface flame activation enabled Class 0 adhesion of gold-tinted and silver-look aluminum PVD coatings on non-polar PP without flaking on thread edges.',
           param: 'Batch volume: 50,000+ pcs with full repeatability',
           imageKey: 'packagingAfter',
           alt: 'Gold and silver vacuum metallized polypropylene cosmetic caps at STANIAX',
@@ -950,7 +958,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         },
         {
           q: 'Will chrome plating on plastic peel or rub off during daily use?',
-          a: 'No. Properly executed vacuum metallization sealed with a cured 2K polyurethane or UV Top Coat achieves the highest adhesion rating (Class 0 / 5B per ISO 2409). It will not flake, tarnish from hand sweat, or rub off during normal handling and washing.',
+          a: 'No. Properly executed vacuum metallization sealed with a cured 2K polyurethane or UV Top Coat achieves the highest adhesion rating (Class 0 per ISO 2409, equivalent to 5B in ASTM D3359). It will not flake, tarnish from hand sweat, or rub off during normal handling and washing.',
         },
         {
           q: 'Can you chrome plate 3D-printed parts (SLA, SLS, FDM)?',
@@ -1007,12 +1015,12 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
   'plastic-painting': {
     navLabel: 'Plastic parts painting',
     shortSummary: 'Industrial plastic component & parts painting services (ABS, PC, PP, PA, PMMA) - Piano Black high gloss, Soft-Touch, deep matte, textured, and RAL/NCS.',
-    metaTitle: 'Plastic Component & Parts Painting Services B2B | STANIAX',
-    metaDesc: 'Industrial plastic component & parts painting services in Poland (EU shipping, 5-10 days). UV & 2K PU industrial plastic paint, Soft-Touch, RAL/NCS & ISO 2409.',
+    metaTitle: 'Plastic Component Painting & Parts Painting B2B | STANIAX',
+    metaDesc: 'Plastic component painting & plastic parts painting services in Poland: UV & 2K PU, Soft-Touch, RAL/NCS, ISO 2409 checks. Prototypes to series, EU shipping.',
     breadcrumbLabel: 'Industrial plastic parts painting',
-    heroBadge: '2K Polyurethane, Acrylic, Soft-Touch & UV Systems · ISO 2409 5B Adhesion',
-    h1: 'Plastic Component & Parts Painting Services - Industrial Polymer Coating',
-    lead: 'Professional plastic parts painting transforms raw injection-molded components with uniform color, refined tactile haptics, and robust resistance to scratches, UV radiation, and chemicals. At the STANIAX industrial paint shop in Józefów near Warsaw, we coat ABS, PC, PP, PA, PS, and PMMA housings in finishes ranging from mirror-deep Piano Black and velvety Soft-Touch to fine industrial textures and metallic shades.',
+    heroBadge: '2K Polyurethane, Acrylic, Soft-Touch & UV Systems · ISO 2409 Class 0 Adhesion',
+    h1: 'Plastic Component Painting & Plastic Parts Painting Services',
+    lead: 'Plastic component painting (industrial plastic spraying with 2K, UV or waterborne paint and a clear coat for plastic) transforms raw injection-molded components with uniform color, refined tactile haptics, and robust resistance to scratches, UV radiation, and chemicals. At the STANIAX industrial paint shop in Józefów near Warsaw, we coat ABS, PC, PP, PA, PS, and PMMA housings in finishes ranging from mirror-deep Piano Black and velvety Soft-Touch to fine industrial textures and metallic shades.',
     ctaPrimaryLabel: 'Get a plastic painting quote →',
     ctaSecondaryLabel: 'Compare 5 plastic finish systems ↓',
     heroImageKey: 'plasticPaintHero',
@@ -1033,7 +1041,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       {
         value: 5,
         suffix: 'B',
-        label: 'ISO 2409 adhesion rating',
+        label: 'ASTM D3359 adhesion (ISO 2409 Class 0)',
         detail: 'Highest cross-cut adhesion class on engineering polymers and primed polyolefins',
       },
     ],
@@ -1092,7 +1100,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         subSections: [
           {
             h3: 'Color Harmony Across Multi-Material Assemblies (ABS + PP + Aluminum)',
-            body: 'Complex products such as household appliances, luminaires, or medical devices combine parts made from different plastics and metals. Coloring resins in the mold inevitably causes visible shade mismatches (metamerism). Spray-painting all external parts with a unified top coat system at STANIAX ensures 100% identical color, gloss, and texture across the entire product.',
+            body: 'Complex products such as household appliances, luminaires, or medical devices combine parts made from different plastics and metals. Coloring resins in the mold inevitably causes visible shade mismatches. Spray-painting all external parts with a unified top coat system at STANIAX gives closely matched color, gloss, and texture across the entire product.',
             bullets: [
               'Color control against RAL, NCS, Pantone, and physical master standards.',
               '1-coat, 2-coat, and 3-coat architectures (adhesion primer + solid/metallic base + 2K/UV clear coat).',
@@ -1198,7 +1206,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           num: '02',
           title: 'Adhesion Promoter / Polymer Primer Application',
           desc: 'For PP, PE, PA, and complex blends we apply a dedicated adhesion promoter ensuring chemical bonding with the polymer.',
-          param: 'ISO 2409 Class 5B adhesion',
+          param: 'ISO 2409 Class 0 adhesion',
         },
         {
           num: '03',
@@ -1266,7 +1274,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'CUSTOM COLOR & HIGH GLOSS',
           h3: 'Batch of Complex ABS/PC Parts in High-Gloss Finish',
           desc: 'Defect-free leveling over intricate 3D injection-molded geometries with zero runs or dust nibs.',
-          param: 'Surface gloss: 94 GU · Adhesion 5B',
+          param: 'Surface gloss: 94 GU · Adhesion: Class 0',
           imageKey: 'plasticPaint1',
           alt: 'High-gloss spray painted plastic components at STANIAX facility',
         },
@@ -1282,7 +1290,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'PROTECTIVE UV COATINGS',
           h3: 'UV-Stabilized Top Coat on Polycarbonate & ABS Parts',
           desc: 'Long-term protection against yellowing and weathering for polymer components exposed to sunlight.',
-          param: 'UV-stabilized & ISO 2409 5B adhesion verified',
+          param: 'UV-stabilized & ISO 2409 Class 0 adhesion',
           imageKey: 'plasticPaint3',
           alt: 'Finished plastic components coated with UV protective lacquer at STANIAX',
         },
@@ -1363,11 +1371,11 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
   'glass-painting': {
     navLabel: 'Glass & ceramic painting',
     shortSummary: 'Decorative and industrial glass bottle coating & ceramic painting: perfume flacons, spirits bottles, cosmetic jars, ombre gradients, frost, and metallization.',
-    metaTitle: 'Glass Bottle Coating, Flacon & Ceramic Painting | STANIAX',
-    metaDesc: 'Industrial glass bottle coating and ceramic painting at STANIAX Poland. Perfume flacons, cosmetic jars & spirits bottles: ombre gradient, frost, Pantone & PVD.',
+    metaTitle: 'Glass Bottle Coatings & Ceramic Painting B2B | STANIAX',
+    metaDesc: 'Glass bottle coatings in Pantone and RAL colours: ombre, frost and PVD metallic for perfume flacons, jars, spirits bottles and ceramics. From a few hundred pcs.',
     breadcrumbLabel: 'Glass & ceramic painting',
     heroBadge: 'Thermal Curing up to 180°C + UV · Alcohol & Bottling-Line Resistant',
-    h1: 'Glass Bottle Coating, Perfume Flacon & Ceramic Painting',
+    h1: 'Glass Bottle Coatings, Perfume Flacon & Ceramic Painting',
     lead: 'Specialized glass and ceramic painting at STANIAX transforms standard clear glassware - perfume flacons, premium spirits bottles, cosmetic jars, lighting globes, and candle vessels - into bespoke luxury packaging. We execute full opaque Pantone/RAL coatings, translucent tints, smooth ombre gradients, acid-free frosted glass (frost), haptic Soft-Touch, and vacuum metallized gold/chrome finishes.',
     ctaPrimaryLabel: 'Get a glass & ceramic painting quote →',
     ctaSecondaryLabel: 'Explore decorative glass effects ↓',
@@ -1442,17 +1450,17 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
       {
         h2: 'Why Cosmetics & Spirits Brands Choose Glass Coating Over Furnace-Tinted Glass',
         paragraphs: [
-          'Ordering mass-tinted glass directly from a glassworks requires massive minimum production runs (often 200,000+ bottles per furnace campaign) and limits brands to a handful of standard feeder colors (amber, flint green, cobalt). Industrial glass bottle coating at STANIAX lets you source standard, stock clear flacons or jars and customize them in any signature Pantone or RAL shade starting from just a few hundred or thousand units.',
+          'Ordering mass-tinted glass directly from a glassworks requires massive minimum production runs (often 200,000+ bottles per furnace campaign) and limits brands to a handful of standard feeder colors (amber, green, cobalt). Industrial glass bottle coating at STANIAX lets you source standard, stock clear flacons or jars and customize them in any signature Pantone or RAL shade starting from just a few hundred or thousand units.',
           'Furthermore, surface spray coating unlocks visual effects that molten glass furnaces cannot produce: multi-color ombre gradients, pearlescent shimmers, warm Soft-Touch haptics on glass, and mirror PVD metallization.',
         ],
         subSections: [
           {
             h3: 'Ethanol Resistance & Bottling Line Durability',
-            body: 'Perfume flacons and spirits bottles face extreme chemical and mechanical stress: splashes of 80-96% ethyl alcohol and essential oils during filling, ice-bucket immersion, and bottle-to-bottle abrasion on conveyor lines. STANIAX guarantees durability through:',
+            body: 'Perfume flacons and spirits bottles face extreme chemical and mechanical stress: splashes of 80-96% ethyl alcohol and essential oils during filling, ice-bucket immersion, and bottle-to-bottle abrasion on conveyor lines. Durability comes from:',
             bullets: [
               'Silane adhesion promoters creating covalent Si-O-Si chemical bonds with the silicate glass surface.',
               'High-temperature thermal baking (150-180°C) or UV crosslinking for maximum pencil hardness and chemical resistance.',
-              'Precision neck finish masking (FEA 15/18/20 and screw threads) ensuring leak-free crimping of parfum atomizers.',
+              'Precision neck finish masking (FEA 15/18/20 and screw threads) ensuring leak-free crimping of perfume atomizers.',
             ],
           },
           {
@@ -1533,7 +1541,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           num: '03',
           title: 'Rotational Spindle Spraying (Opaque / Ombre / Frost)',
-          desc: 'On rotating spindles we apply opaque, ombre gradient, frosted, or PVD metallized coatings with automated thickness control.',
+          desc: 'On rotating spindles we spray opaque, ombre gradient or frosted coatings; metallic finishes are deposited in the vacuum chamber.',
           param: 'Seamless 360° gradient',
         },
         {
@@ -1577,13 +1585,13 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           badge: 'SPIRITS & BEVERAGE PRODUCERS',
           h3: 'Collector & Limited-Edition Bottle Decoration',
-          body: 'We coat and metallize craft vodka, gin, liqueur, and wine bottles with guaranteed resistance to ice-bucket immersion and conveyor line scuffing.',
+          body: 'We coat and metallize craft vodka, gin, liqueur, and wine bottles designed to resist ice-bucket immersion and conveyor line scuffing.',
           spec: 'Optional clear viewing windows and masked label panels',
         },
         {
           badge: 'CANDLES, LIGHTING & CERAMICS',
           h3: 'Heat-Resistant Coatings for Candle Jars & Luminaires',
-          body: 'Our thermally baked coatings withstand up to 180°C without yellowing or emitting odors when exposed to candle flames or high-output LEDs.',
+          body: 'Our thermally baked coatings withstand up to 180°C without yellowing or emitting odors when exposed to heat from candles or high-output LEDs (no direct flame contact).',
           spec: 'Inner/outer reflective & semi-transparent mirror options',
         },
       ],
@@ -1604,7 +1612,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'OMBRE GRADIENTS & TRANSLUCENT TINTS',
           h3: 'Smooth Tonal Transitions on Contoured Glass Packaging',
           desc: 'Thermally cured organic glass coatings delivering crystal-clear color depth without haze or orange peel.',
-          param: 'Post-water-soak adhesion: 5B (ISO 2409)',
+          param: 'Post-water-soak adhesion: Class 0 (ISO 2409)',
           imageKey: 'glassPaint2',
           alt: 'Glass packaging with ombre gradient and translucent color coating at STANIAX',
         },
@@ -1633,6 +1641,10 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
         {
           q: 'Why do brand-new bottles from a glassworks require special pre-washing before painting?',
           a: 'Glass factories apply invisible slip coatings (cold-end coatings such as polyethylene wax or oleic acid) so bottles slide smoothly along glassworks conveyors. Those waxes prevent paint adhesion. At STANIAX we strip cold-end coatings thermo-chemically and flame-activate the glass before spraying.',
+        },
+        {
+          q: 'What does glass bottle colour coating include?',
+          a: 'Glass bottle colour coating at STANIAX covers washing and pre-treatment, an adhesion primer, a Pantone, RAL or translucent colour coat, and a protective top coat, followed by curing and an ISO 2409 cross-cut check. Ombre, frosted and metallic effects are available on the same bottle.',
         },
         {
           q: 'What is the minimum order quantity (MOQ) for glass bottle coating?',
@@ -1692,7 +1704,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     metaTitle: 'Industrial Spray Painting & Liquid Coating RAL | STANIAX',
     metaDesc: 'Industrial spray painting and liquid coating service at STANIAX (Warsaw, Poland). 2K polyurethane & epoxy painting of metals, castings, plastics & composites.',
     breadcrumbLabel: 'Industrial spray painting (RAL / NCS)',
-    heroBadge: 'Industrial Wet Paint Shop · 213 RAL Classic Colors + NCS · Metals & Polymers',
+    heroBadge: 'Industrial Wet Paint Shop · 216 RAL Classic Colors + NCS · Metals & Polymers',
     h1: 'Industrial Spray Painting & Liquid Coating Services (RAL / NCS)',
     lead: 'The STANIAX industrial spray painting facility in Józefów near Warsaw provides precision wet liquid coating and spray painting clear coat finishes for metal fabrications, aluminum and ZnAl die-castings, composite laminates, engineering plastics, and MDF. Unlike high-heat powder coating, our pneumatic and airmix spray technology coats heat-sensitive assemblies, delivers A-Class automotive smoothness without orange peel, and matches identical RAL, NCS, or Pantone shades across metal and plastic parts.',
     ctaPrimaryLabel: 'Get an industrial spray painting quote →',
@@ -1701,7 +1713,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
     heroImageAlt: 'Industrial wet spray painting of technical components inside STANIAX spray booth',
     metrics: [
       {
-        value: 213,
+        value: 216,
         label: 'RAL Classic standard shades',
         detail: 'Plus 1,950 NCS architectural colors, Pantone matching, and custom sample formulation',
       },
@@ -1757,7 +1769,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
             'Color flexibility & multi-material match',
             'Any RAL, NCS, Pantone or custom match mixed from 1 liter',
             'Restricted to stocked powder boxes',
-            '100% identical shade across steel, aluminum, and plastic parts on the same machine',
+            'Closely matched shade across steel, aluminum, and plastic parts on the same machine',
           ],
         ],
         footnote: 'We support both one-off subcontracting batches and long-term kanban coating contracts for OEM machinery, lighting, and electronics manufacturers.',
@@ -1776,7 +1788,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
             body: 'Non-ferrous alloys and stainless steel form passive oxide layers that reject standard paints. Our pre-treatment protocol includes:',
             bullets: [
               'Multi-stage chemical degreasing and mechanical scuffing/abrasive conditioning to increase surface area.',
-              'Two-component epoxy primers (2K EP) and reactive etch primers (Wash Primer) delivering C2-C4 corrosion protection and 5B adhesion.',
+              'Two-component epoxy primers (2K EP) and reactive etch primers (Wash Primer) for better corrosion protection and adhesion (checked to ISO 2409).',
               'Spray surfacer filling of casting pores and weld seams on aluminum castings and fiberglass laminates prior to topcoating.',
             ],
           },
@@ -1839,7 +1851,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           num: '02',
           title: 'Anti-Corrosion / Adhesion Primer (2K EP / Etch Primer)',
           desc: 'We spray a two-component epoxy, reactive wash primer, or high-build surfacer matched to steel, aluminum, ZnAl, composite, or plastic.',
-          param: 'Corrosion barrier & 5B adhesion',
+          param: 'Corrosion barrier & ISO 2409 adhesion',
         },
         {
           num: '03',
@@ -1907,7 +1919,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'INDUSTRIAL ENCLOSURES',
           h3: '2K Polyurethane Spray Painting of Die-Cast Technical Housings',
           desc: 'Multi-layer epoxy-polyurethane system on metal castings with precision masking of threaded bosses and mating flanges.',
-          param: 'Total system DFT: 55 µm · Adhesion 5B',
+          param: 'Total system DFT: 55 µm · Adhesion: Class 0',
           imageKey: 'sprayPaint1',
           alt: 'Industrial spray painting of technical housings and castings at STANIAX',
         },
@@ -1923,7 +1935,7 @@ export const SERVICES_EN: Record<ServiceId, ServiceLocaleContent> = {
           badge: 'SERIAL RACK PRODUCTION',
           h3: 'Batch Spray Coating of Complex 3D Geometries',
           desc: 'Uniform coverage of recessed ribs and edges on custom rotary hanging fixtures.',
-          param: '100% RAL/NCS shade repeatability across batch',
+          param: 'Consistent RAL/NCS shade across the batch',
           imageKey: 'sprayPaint3',
           alt: 'Serial industrial spray painting of components at STANIAX Józefów plant',
         },

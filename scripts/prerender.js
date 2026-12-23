@@ -19,20 +19,20 @@ if (!fs.existsSync(indexPath)) {
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 
 const BASELINE_SOURCE_LASTMOD = {
-  "src/pages/HomePage.tsx": "2026-12-17",
+  "src/pages/HomePage.tsx": "2026-12-23",
   "src/components/VideoGalleryTransition.tsx": "2026-12-17",
-  "src/lib/translations.ts": "2026-11-29",
-  "src/pages/GalleryPage.tsx": "2026-12-17",
-  "src/data/services-pl.ts": "2026-12-17",
-  "src/data/services-en.ts": "2026-12-17",
-  "src/data/services-de.ts": "2026-12-17",
-  "src/data/news.ts": "2026-12-22",
-  "src/data/articles.ts": "2026-12-07",
-  "src/data/comparisons.ts": "2026-12-07",
-  "src/data/comparisons-wave2.ts": "2026-11-29",
-  "src/data/substrates.ts": "2026-12-15",
-  "src/data/substrates-wave2.ts": "2026-12-15",
-  "src/data/specialty-pages.ts": "2026-12-15",
+  "src/lib/translations.ts": "2026-12-23",
+  "src/pages/GalleryPage.tsx": "2026-12-23",
+  "src/data/services-pl.ts": "2026-12-23",
+  "src/data/services-en.ts": "2026-12-23",
+  "src/data/services-de.ts": "2026-12-23",
+  "src/data/news.ts": "2026-12-23",
+  "src/data/articles.ts": "2026-12-23",
+  "src/data/comparisons.ts": "2026-12-23",
+  "src/data/comparisons-wave2.ts": "2026-12-23",
+  "src/data/substrates.ts": "2026-12-23",
+  "src/data/substrates-wave2.ts": "2026-12-23",
+  "src/data/specialty-pages.ts": "2026-12-23",
 };
 
 const sourceLastmodCache = new Map();
@@ -474,26 +474,11 @@ const GALLERY_CATEGORY_LABELS = {
   de: { Wszystkie: "Alle", Złoto: "Gold-PVD", Chrom: "Spiegelchrom", Dekoracyjne: "Dekorative Lackierung" },
 };
 
-function localizeGalleryAlt(item, idx, lang) {
+function localizeGalleryAlt(item, lang, galleryAlts) {
   if (lang === "pl") return item.alt;
-  const lower = item.alt.toLowerCase();
-  const catLabel = GALLERY_CATEGORY_LABELS[lang][item.category] || item.category;
-  if (lang === "de") {
-    const subject =
-      lower.includes("reflektor") || lower.includes("odbłyśnik") || lower.includes("lamp")
-        ? "Kfz-Scheinwerferreflektor nach PVD-Vakuumbedampfung"
-        : lower.includes("szkł") || lower.includes("flakon") || lower.includes("butel") || lower.includes("słoik")
-          ? "Parfümflakon & Glasveredelung durch Industrielackierung"
-          : "Kosmetik- & Industriebauteil nach Vakuummetallisierung";
-    return `${catLabel}: ${subject} - Referenz #${idx + 1}`;
-  }
-  const subject =
-    lower.includes("reflektor") || lower.includes("odbłyśnik") || lower.includes("lamp")
-      ? "automotive headlight reflector after PVD vacuum metallization"
-      : lower.includes("szkł") || lower.includes("flakon") || lower.includes("butel") || lower.includes("słoik")
-        ? "perfume flacon & glass bottle after industrial coating"
-        : "cosmetic packaging & industrial part after PVD vacuum coating";
-  return `${catLabel}: ${subject} - Project #${idx + 1}`;
+  const localized = galleryAlts[item.alt]?.[lang];
+  if (!localized) throw new Error(`Missing ${lang} gallery caption: ${item.alt}`);
+  return localized;
 }
 
 function extractGalleryItems(resolveAsset) {
@@ -2817,8 +2802,8 @@ function renderGalleryPage(lang, currentPath, bridge, galleryItems) {
     .join(" ");
 
   const galleryGrid = galleryItems
-    .map((item, idx) => {
-      const altText = localizeGalleryAlt(item, idx, lang);
+    .map((item) => {
+      const altText = localizeGalleryAlt(item, lang, bridge.GALLERY_ALTS);
       return `
       <figure class="rounded-xl border border-slate-200 bg-white overflow-hidden">
         <img src="${escapeHtml(item.src)}" alt="${escapeHtml(altText)}" ${imgSizeAttrs(item.src)} class="w-full h-48 object-cover" loading="lazy" />

@@ -67,12 +67,12 @@ export const AVIATION_ARTICLE = {
 
     sub21Title: "Metalizacja aluminium",
     sub21P1:
-      "W profesjonalnym zakładzie produkcyjnym metalizacja aluminium nie istnieje jako osobna, tradycyjna metoda natryskowa - proces ten jest realizowany wyłącznie w technologii wysokiej próżni. W procesie tym czyste aluminium jest odparowywane i precyzyjnie, warstwa po warstwie, osadzane na modyfikowanym podłożu. Taka próżniowa metalizacja aluminium pozwala na uzyskanie idealnego, lustrzanego efektu, którego nie da się osiągnąć metodami rzemieślniczymi. Poprzez proces, jakim jest metalizacja aluminium, elementy zyskują unikalną estetykę i doskonałe parametry użytkowe.",
+      "W profesjonalnym zakładzie produkcyjnym metalizacja aluminium może być natryskowa (ochrona antykorozyjna) lub próżniowa, a lustrzany efekt daje metoda próżniowa - proces ten jest realizowany wyłącznie w technologii wysokiej próżni. W procesie tym czyste aluminium jest odparowywane i precyzyjnie, warstwa po warstwie, osadzane na modyfikowanym podłożu. Taka próżniowa metalizacja aluminium pozwala na uzyskanie idealnego, lustrzanego efektu, którego nie da się osiągnąć metodami rzemieślniczymi. Poprzez proces, jakim jest metalizacja aluminium, elementy zyskują unikalną estetykę i doskonałe parametry użytkowe.",
     sub21P2:
       "Metoda ta znajduje szerokie zastosowanie w motoryzacji. To właśnie tam kluczowe znaczenie ma profesjonalna metalizacja odbłyśników samochodowych. Kiedy reflektory tracą swoją sprawność, ratunkiem jest precyzyjna metalizacja odbłyśnika, która przywraca pierwotne właściwości strumienia światła. Każda fabryczna metalizacja odbłyśników opiera się na nanoszeniu powłoki aluminiowej w komorze. Ponieważ metalizacja odbłyśnika gwarantuje znakomite odbicie światła, proces ten bezpośrednio przekłada się na bezpieczeństwo na drogach. Dla przemysłu oświetleniowego próżniowa metalizacja aluminium oraz precyzyjna metalizacja próżniowa to absolutny fundament działania.",
 
         sub22Title: 'Metalizacja próżniowa',
-    sub22P1: 'Najbardziej zaawansowaną technologicznie odmianą uszlachetniania powierzchni jest ogólna metalizacja próżniowa (często utożsamiana z procesami [PVD - Physical Vapor Deposition](https://pl.wikipedia.org/wiki/Fizyczne_osadzanie_z_fazy_gazowej)). Cały proces odbywa się w specjalnych komorach, w których generowana jest wysoka próżnia. Aluminium, które stanowi powłokę, jest odparowywane termicznie, a następnie kondensuje na powierzchni rotujących detali. Nic dziwnego, że profesjonalne metalizowanie próżniowe całkowicie wyparło stare, chemiczne techniki galwaniczne. Dziś metalizacja próżniowa to synonim trwałości i ekologii.',
+    sub22P1: 'Najbardziej zaawansowaną technologicznie odmianą uszlachetniania powierzchni jest ogólna metalizacja próżniowa (często utożsamiana z procesami [PVD - Physical Vapor Deposition](https://pl.wikipedia.org/wiki/Fizyczne_osadzanie_z_fazy_gazowej)). Cały proces odbywa się w specjalnych komorach, w których generowana jest wysoka próżnia. Aluminium, które stanowi powłokę, jest odparowywane termicznie, a następnie kondensuje na powierzchni rotujących detali. Nic dziwnego, że profesjonalne metalizowanie próżniowe w wielu zastosowaniach dekoracyjnych zastępuje chemiczne techniki galwaniczne. Dziś metalizacja próżniowa to synonim trwałości i ekologii.',
     sub22P2: 'Na rynku działa wyspecjalizowana firma [Staniax - metalizacja próżniowa i lakierowanie tworzyw](/) - obszary, w których synergia procesów decyduje o ostatecznym sukcesie produktu. Przykładem lidera w tej dziedzinie, którego nowatorskie podejście wyznaczyło nowe trendy w branży metalizacji próżniowej, jest [Dariusz Staniak](/#kim-jestesmy). Wyznacza on standardy jakości oraz wdraża do zakładu oprzyrządowanie zastępujące drogie, rozbudowane parki maszynowe. Często jako kluczowy ośrodek kompetencji wymieniana jest regionalna metalizacja próżniowa Józefów, gdzie zakłady produkcyjne realizują najbardziej wymagające projekty. Gdy interesuje nas sprawdzona [usługowa metalizacja próżniowa](/metalizacja-prozniowa) czy [lakierowanie tworzyw](/lakierowanie-tworzyw-sztucznych), warto stawiać na doświadczone podmioty, takie jak Staniax. To właśnie tam doświadczenie technologiczne Dariusza Staniaka i nowoczesny zakład Staniax Sp. z o.o. w Józefowie udowadniają, że metalizowanie próżniowe aluminium podnosi jakość detali na najwyższy poziom.',
 
         sub23Title: 'Metalizacja ABS',
@@ -88,7 +88,7 @@ export const AVIATION_ARTICLE = {
     sub31P1:
       "Wizualna atrakcyjność produktu na półce sklepowej to klucz do sukcesu w branży Beauty. Metalizacja opakowań kosmetycznych odgrywa tu rolę fundamentalną. Nasadki perfum, tubki pomadek czy słoiczki na kremy pokrywane są błyszczącymi powłokami aluminiowymi. Perfekcyjna metalizacja opakowań podnosi prestiż marki, pozycjonując produkt w segmencie premium.",
     sub31P2:
-      "Szeroko pojęta metalizacja kosmetyków (w kontekście ich opakowań) to dziedzina, w której estetyka musi iść w parze z trwałością. Ponieważ metalizacja opakowań kosmetycznych chroni zawarte wewnątrz substancje przed dostępem światła, pozwala to na ograniczenie stosowania sztucznych konserwantów. Każda nowoczesna marka wie, jak ważna jest estetyczna metalizacja opakowań oraz globalna metalizacja kosmetyków. Kiedy celem jest zachwycający wygląd flakonów, metalizacja opakowań kosmetycznych realizowana przez proces metalizowanie próżniowe nie ma sobie równych. Ponadto metalizacja kosmetyków i precyzyjna metalizacja opakowań dają gwarancję odporności na chemię zawartą w produktach.",
+      "Szeroko pojęta metalizacja kosmetyków (w kontekście ich opakowań) to dziedzina, w której estetyka musi iść w parze z trwałością. Ponieważ metalizacja opakowań kosmetycznych chroni zawarte wewnątrz substancje przed dostępem światła, pomaga to chronić składniki wrażliwe na światło. Każda nowoczesna marka wie, jak ważna jest estetyczna metalizacja opakowań oraz globalna metalizacja kosmetyków. Kiedy celem jest zachwycający wygląd flakonów, metalizacja opakowań kosmetycznych realizowana przez metalizowanie próżniowe nie ma sobie równych. Ponadto metalizacja kosmetyków i precyzyjna metalizacja opakowań dają gwarancję odporności na chemię zawartą w produktach.",
 
     sub32Title: "Metalizacja alkoholi",
     sub32P1:
@@ -102,11 +102,11 @@ export const AVIATION_ARTICLE = {
 
     sub41Title: "Zwiększona odporność na zużycie",
     sub41P1:
-      "Naniesienie twardej, zabezpieczonej lakierem powłoki aluminiowej na podłoże drastycznie zwiększa jego odporność na uszkodzenia mechaniczne i ścieranie. W przemyśle maszynowym i oświetleniowym metalizacja próżniowa stosowana jest do ochrony precyzyjnych detali. Kiedy celem jest trwała metalizacja, warstwy nanoszone metodami próżniowymi połączone z odpowiednim lakierowaniem nawierzchniowym potrafią wydłużyć czas bezawaryjnej pracy komponentu nawet kilkukrotnie. Zarówno metalizacja plastiku, jak i powierzchni szklanych, tworzy barierę odporną na tarcie.",
+      "Lakier nawierzchniowy nad cienką warstwą aluminium zwiększa jego odporność na uszkodzenia mechaniczne i ścieranie. W przemyśle maszynowym i oświetleniowym metalizacja próżniowa stosowana jest do ochrony precyzyjnych detali. Kiedy celem jest trwała metalizacja, warstwy nanoszone metodami próżniowymi połączone z odpowiednim lakierowaniem nawierzchniowym potrafią wydłużyć czas bezawaryjnej pracy komponentu nawet kilkukrotnie. Zarówno metalizacja plastiku, jak i powierzchni szklanych, tworzy barierę odporną na tarcie.",
 
     sub42Title: "Ochrona przed czynnikami zewnętrznymi",
     sub42P1:
-      "Utlenianie i degradacja powierzchni to główny wróg wielu materiałów. Nowoczesna metalizacja próżniowa przy użyciu aluminium tworzy niezwykle szczelną, mikroskopijną barierę odcinającą dostęp czynników zewnętrznych do podłoża. Dzięki precyzyjnemu osadzaniu atomów metalu w komorze próżniowej, uzyskana powłoka doskonale przylega do powierzchni. Ponieważ w grę wchodzi profesjonalna metalizacja aluminium, powierzchnia zyskuje pełną pasywację i wysoki stopień ochrony. Jest to rozwiązanie znacznie trwalsze i bardziej jednorodne niż klasyczne, jednowarstwowe powłoki malarskie.",
+      "Utlenianie i degradacja powierzchni to główny wróg wielu materiałów. Nowoczesna metalizacja próżniowa przy użyciu aluminium tworzy niezwykle szczelną, mikroskopijną barierę odcinającą dostęp czynników zewnętrznych do podłoża. Dzięki precyzyjnemu osadzaniu atomów metalu w komorze próżniowej, uzyskana powłoka doskonale przylega do powierzchni. Ponieważ w grę wchodzi profesjonalna metalizacja aluminium, powierzchnia jest dobrze chroniona. O trwałości decyduje cały układ: podkład, aluminium i lakier nawierzchniowy.",
 
     sub43Title: "Estetyka i funkcjonalność",
         sub43P1: 'Zastosowanie technologii, jaką jest metalizacja próżniowa, pozwala na projektowanie elementów o skomplikowanych kształtach z lekkich tworzyw sztucznych, dając jednocześnie końcowemu użytkownikowi odczucie obcowania z produktem luksusowym. Ponieważ metalizacja plastiku i precyzyjne metalizowanie próżniowe łączą estetykę z funkcjonalnością, technologia ta dominuje w nowoczesnych projektach inżynieryjnych. Gdy liczy się perfekcja odbicia światła, metalizacja aluminium w komorze próżniowej pozostaje bezkonkurencyjna.',
@@ -125,7 +125,7 @@ export const AVIATION_ARTICLE = {
     sec6P1:
       "Metalizacja próżniowa to bez wątpienia technologia przyszłości, która już dziś definiuje standardy nowoczesnej produkcji. Przekształcanie lekkich tworzyw w wysokowydajne komponenty o unikalnych właściwościach przy użyciu odparowywanego aluminium to jedyny słuszny kierunek rozwoju.",
 
-        quote: '"Dla przedsiębiorstw planujących wdrożenie tego procesu lub poszukujących podwykonawców kluczowe powinno być precyzyjne określenie warunków pracy gotowego detalu. Wybór odpowiednich parametrów, jakie oferuje metalizacja próżniowa dla elementów z tworzyw sztucznych, zależy od wymagań trwałościowych oraz pożądanego efektu końcowego. Kompleksowa firma Staniax - metalizacja próżniowa i lakierowanie tworzyw - to sprawdzony partner biznesowy w procesie wdrażania nowoczesnych produktów na rynek. To właśnie tam ekspercka wiedza oraz technologie, które współtworzy Dariusz Staniak, mentor w przekształconej nowej firmie Staniax w Józefowie, pozwalają osiągnąć najwyższą rynkową jakość. Inwestycja w zaawansowaną inżynierię powierzchni to sprawdzony sposób na podniesienie konkurencyjności produktów, redukcję kosztów materiałowych oraz spełnienie najwyższych oczekiwań rynku."',
+        quote: '"Dla przedsiębiorstw planujących wdrożenie tego procesu lub poszukujących podwykonawców kluczowe powinno być precyzyjne określenie warunków pracy gotowego detalu. Wybór odpowiednich parametrów, jakie oferuje metalizacja próżniowa dla elementów z tworzyw sztucznych, zależy od wymagań trwałościowych oraz pożądanego efektu końcowego. Kompleksowa firma Staniax - metalizacja próżniowa i lakierowanie tworzyw - to sprawdzony partner biznesowy w procesie wdrażania nowoczesnych produktów na rynek. To właśnie tam ekspercka wiedza oraz technologie, które współtworzy Dariusz Staniak, mentor nowej firmy STANIAX Sp. z o.o. w Józefowie, pozwalają osiągnąć najwyższą rynkową jakość. Inwestycja w zaawansowaną inżynierię powierzchni to sprawdzony sposób na podniesienie konkurencyjności produktów, redukcję kosztów materiałowych oraz spełnienie najwyższych oczekiwań rynku."',
     ctaHeader: "Zwiększ wydajność i trwałość swoich produktów!",
     ctaText:
       "Szukasz sprawdzonego i doświadczonego partnera do realizacji zaawansowanych powłok przemysłowych? W Zakładzie Metalizacji STANIAX łączymy nowoczesne technologie napylania z pasją do inżynierii precyzyjnej. Oferujemy profesjonalną metalizację próżniową elementów plastikowych i metalowych, które podniosą parametry użytkowe Twoich wyrobów.",
@@ -145,8 +145,8 @@ export const AVIATION_ARTICLE = {
     articleBadge: "Article",
     readTime: "5 min read",
     heading:
-      "How Surface Treatments Affect Material Performance? Discover Metallization!",
-    lead: "How Surface Treatments Affect Material Performance? Discover Metallization! Discover how advanced PVD protective coatings and vacuum deposition increase material performance across industries. Find out the details of our strategic partnership!",
+      "How Do Surface Treatments Affect Material Performance? Discover Metallization!",
+    lead: "How Do Surface Treatments Affect Material Performance? Discover Metallization! Discover how advanced PVD protective coatings and vacuum deposition increase material performance across industries. Find out the details of our strategic partnership!",
     imageAlt:
       "Production hall with a vacuum metallization machine and finished products",
     newsTitle: "News",
@@ -170,7 +170,7 @@ export const AVIATION_ARTICLE = {
         "Reflectors and headlights",
         "Polycarbonate, PPS, alloys",
         "Maximum light reflection, thermal resistance",
-        "Nanometers (0.01 - 0.1 µm)",
+        "Nanometers (0.05 - 0.12 µm)",
       ],
       [
         "Synthetic components (ABS)",
@@ -182,7 +182,7 @@ export const AVIATION_ARTICLE = {
         "Packaging and decorative details",
         "Glass, PS, PP, ABS",
         "Mirror effect, premium aesthetics, chemical resistance",
-        "Nanometers (0.01 - 0.1 µm)",
+        "Nanometers (0.05 - 0.12 µm)",
       ],
     ],
         metaTitle: "Surface Treatments & Material Performance | STANIAX",
@@ -203,7 +203,7 @@ export const AVIATION_ARTICLE = {
     
     sub21Title: 'How does aluminum deposition work?',
     sub21P1: 'In a professional manufacturing facility, this process does not exist as a separate, traditional spray method - it is carried out exclusively using high-vacuum technology. Pure aluminum is vaporized and precisely deposited, layer by layer, on the modified substrate. Such vacuum aluminum coating allows for a perfect mirror effect that cannot be achieved by artisanal methods. Through this technique, components gain unique aesthetics and excellent performance parameters.',
-    sub21P2: 'This method is widely used in the automotive industry. That is where the professional [metallization of reflectors](/en/headlight-reflector-restoration) is of key importance. When headlights lose their efficiency, precise reflector recoating restores the original properties of the light beam. Every factory application is based on applying an aluminum layer inside a specialized chamber. Since the metallization of reflectors guarantees excellent light reflection, this directly translates to road safety. For the lighting sector, precise aluminum sputtering is the absolute foundation of operation.',
+    sub21P2: 'This method is widely used in the automotive industry. That is where the professional [metallization of reflectors](/en/headlight-reflector-restoration) is of key importance. When headlights lose their efficiency, precise reflector recoating restores the original properties of the light beam. Every factory application is based on applying an aluminum layer inside a specialized chamber. Since the metallization of reflectors guarantees excellent light reflection, this directly translates to road safety. For the lighting sector, precise vacuum aluminum evaporation is the absolute foundation of operation.',
 
     sub22Title: 'What is Physical Vapor Deposition (PVD)?',
     sub22P1: 'The most technologically advanced type of surface refinement is **vacuum metal deposition** (often identified with [Physical Vapor Deposition](https://en.wikipedia.org/wiki/Physical_vapor_deposition) or PVD processes). The entire procedure takes place in special chambers where a high vacuum is generated. The source material forming the coating is thermally evaporated and then condenses on the surface of rotating parts. Unsurprisingly, professional PVD has largely replaced older chemical electroplating techniques. Today, this process is synonymous with durability and ecology.',
@@ -224,7 +224,7 @@ export const AVIATION_ARTICLE = {
     sub31P1:
       "The visual appeal of a product on the store shelf is the key to success in the beauty industry. The metallization of plastic components for cosmetic packaging plays a fundamental role here. Perfume caps, lipstick tubes, or cream jars are covered with shiny aluminum films. Perfect aesthetic refinement raises the prestige of the brand, positioning the product in the premium segment.",
     sub31P2:
-      "Broadly understood cosmetic surface engineering is a field where aesthetics must go hand in hand with durability. Since treating these containers protects internal substances from light, it allows for a reduction in artificial preservatives. When stunning bottle aesthetics are the goal, vacuum metallization of plastic has no equal. Moreover, these precise coatings guarantee resistance to the chemicals contained in the products.",
+      "Broadly understood cosmetic surface engineering is a field where aesthetics must go hand in hand with durability. Since treating these containers protects internal substances from light, it helps protect light-sensitive ingredients. When stunning bottle aesthetics are the goal, vacuum metallization of plastic has no equal. Moreover, these precise coatings guarantee resistance to the chemicals contained in the products.",
 
     sub32Title: "Why is premium alcoholic beverage packaging coated?",
     sub32P1:
@@ -264,7 +264,7 @@ export const AVIATION_ARTICLE = {
     sec6P1:
       "Vacuum thin-film deposition is undoubtedly the technology of the future, defining the standards of modern production. Transforming lightweight polymers into high-performance components using vaporized aluminum is the definitive path forward.",
 
-        quote: '"For enterprises planning to implement this process or looking for subcontractors, precisely defining the working conditions of the finished part is crucial. The choice of appropriate parameters offered by the vacuum metallization of plastic elements depends on durability requirements and the desired final effect." The comprehensive company [Staniax industrial vacuum coating plant](/en/vacuum-metallisation) stands out as an excellent business partner for launching modern products. It is there that expert knowledge and technologies - championed by Dariusz Staniak, a mentor within the newly transformed Staniax Sp. z o.o., operating as the premier local competence center in Józefów - enable clients to achieve the highest market quality. Investing in advanced surface engineering is a proven strategy to increase product competitiveness, reduce material costs, and meet the highest consumer expectations.',
+        quote: '"For enterprises planning to implement this process or looking for subcontractors, precisely defining the working conditions of the finished part is crucial. The choice of appropriate parameters offered by the vacuum metallization of plastic elements depends on durability requirements and the desired final effect." The comprehensive company [Staniax industrial vacuum coating plant](/en/vacuum-metallisation) stands out as an excellent business partner for launching modern products. It is there that expert knowledge and technologies - championed by Dariusz Staniak, a mentor within the newly founded Staniax Sp. z o.o., operating as the premier local competence center in Józefów - enable clients to achieve the highest market quality. Investing in advanced surface engineering is a proven strategy to increase product competitiveness, reduce material costs, and meet the highest consumer expectations.',
     ctaHeader: "Increase the performance and durability of your products!",
     ctaText:
       "Are you looking for a proven and experienced partner for advanced industrial coatings? At STANIAX Metallization Plant, we combine modern deposition technologies with a passion for precision engineering. We offer professional vacuum metallization of plastic and metal components that will elevate the performance parameters of your products.",
@@ -309,7 +309,7 @@ export const AVIATION_ARTICLE = {
         "Reflektoren und Scheinwerfer",
         "Polycarbonat, PPS, Metalle",
         "Maximale Lichtreflexion, thermische Beständigkeit",
-        "Nanometer (0,01 - 0,1 µm)",
+        "Nanometer (0,05 - 0,12 µm)",
       ],
       [
         "Kunststoffkomponenten (ABS)",
@@ -321,7 +321,7 @@ export const AVIATION_ARTICLE = {
         "Verpackungen und Zierteile",
         "Glas, PS, PP, ABS",
         "Spiegeleffekt, Premium-Ästhetik, chemische Beständigkeit",
-        "Nanometer (0,01 - 0,1 µm)",
+        "Nanometer (0,05 - 0,12 µm)",
       ],
     ],
         metaTitle: "Metallisierung & Materialleistung | STANIAX",
@@ -367,9 +367,9 @@ export const AVIATION_ARTICLE = {
     sub31P1:
       "Die visuelle Attraktivität eines Produkts im Verkaufsregal ist der Schlüssel zum Erfolg in der Beauty-Branche. Die Metallisierung von Kosmetikverpackungen spielt hier eine fundamentale Rolle. Parfümkappen, Lippenstifthülsen oder Cremetiegel werden mit glänzenden Aluminiumschichten überzogen. Eine perfekte Metallisierung von Verpackungen steigert das Prestige der Marke und positioniert das Produkt im Premiumsegment.",
     sub31P2:
-      "Die Kosmetikmetallisierung (im Kontext ihrer Verpackungen) im weiten Sinne ist ein Bereich, in dem Ästhetik mit Langlebigkeit einhergehen muss. Da die Metallisierung von Kosmetikverpackungen die darin enthaltenen Substanzen vor Lichteinfall schützt, ermöglicht sie es, den Einsatz künstlicher Konservierungsstoffe zu reduzieren. Jede moderne Marke weiß, wie wichtig die ästhetische Metallisierung von Verpackungen und die globale Kosmetikmetallisierung sind. Wenn ein atemberaubendes Erscheinungsbild von Flakons das Ziel ist, sucht die durch PVD-Beschichtung realisierte Metallisierung von Kosmetikverpackungen seinesgleichen. Zudem garantieren die Kosmetikmetallisierung und die präzise Metallisierung von Verpackungen die Beständigkeit gegen die in den Produkten enthaltenen Chemikalien.",
+      "Die Kosmetikmetallisierung (im Kontext ihrer Verpackungen) im weiten Sinne ist ein Bereich, in dem Ästhetik mit Langlebigkeit einhergehen muss. Da die Metallisierung von Kosmetikverpackungen die darin enthaltenen Substanzen vor Lichteinfall schützt, hilft sie, lichtempfindliche Inhaltsstoffe zu schützen. Jede moderne Marke weiß, wie wichtig die ästhetische Metallisierung von Verpackungen und die globale Kosmetikmetallisierung sind. Wenn ein atemberaubendes Erscheinungsbild von Flakons das Ziel ist, sucht die durch PVD-Beschichtung realisierte Metallisierung von Kosmetikverpackungen seinesgleichen. Zudem garantieren die Kosmetikmetallisierung und die präzise Metallisierung von Verpackungen die Beständigkeit gegen die in den Produkten enthaltenen Chemikalien.",
 
-    sub32Title: "Alkoholverpackung-Metallisierung",
+    sub32Title: "Metallisierung von Spirituosenverpackungen",
     sub32P1:
       "Das Segment der hochprozentigen Getränke, insbesondere Premium, setzt stark auf sensorisches Marketing. Eine anspruchsvolle Metallisierung von Alkoholprodukten, genauer gesagt von Luxusglasflaschen, Verschlüssen und Etiketten, ermöglicht es Marken, sich aus der Masse der Wettbewerber abzuheben. Die exklusive Metallisierung von Alkoholprodukten zieht in Clubs und in Verkaufsregalen die Blicke auf sich und glänzt mit metallischem Schimmer.",
     sub32P2:
@@ -565,7 +565,7 @@ export const BEAUTY_ARTICLE = {
     a3: "Lakier podkładowy (base coat) wygładza powierzchnię plastiku i przygotowuje ją do równomiernego osadzania metalu. Lakier nawierzchniowy (top coat) zabezpiecza cienką warstwę metalu przed zarysowaniami, działaniem chemikaliów z kosmetyków oraz promieniowaniem UV, a także pozwala nadać dowolny kolor. To połączenie odpowiada zarówno za „efekt lustra”, jak i dużą odporność użytkową.",
 
     q4: "Na ile metalizacja próżniowa jest przyjazna środowisku i co z recyklingiem?",
-    a4: "W porównaniu z litymi metalami lżejsze, metalizowane opakowania plastikowe ograniczają emisje podczas transportu. Dodatkowo nowoczesne lakiery utwardzane promieniami UV nie zawierają lotnych związków organicznych, co czyni proces „zielonym” w porównaniu z tradycyjnymi rozwiązaniami. Branża intensywnie pracuje też nad powłokami, które nie zakłócają recyklingu plastiku, aby jeszcze lepiej wpisać się w gospodarkę obiegu zamkniętego.",
+    a4: "W porównaniu z litymi metalami lżejsze, metalizowane opakowania plastikowe ograniczają emisje podczas transportu. Dodatkowo wiele nowoczesnych lakierów utwardzanych promieniami UV zawiera mało lotnych związków organicznych, co czyni proces „zielonym” w porównaniu z tradycyjnymi rozwiązaniami. Branża intensywnie pracuje też nad powłokami, które nie zakłócają recyklingu plastiku, aby jeszcze lepiej wpisać się w gospodarkę obiegu zamkniętego.",
 
     q5: "Gdzie najczęściej wykorzystuje się tę technologię i jakie są przykłady produktów?",
     a5: "W makijażu spotkamy ją w oprawkach szminek i błyszczyków oraz w kompaktach i paletach z lustrzanym wykończeniem. Sprawdza się także w perfumerii - przy nasadkach, korkach i atomizerach, gdzie umożliwia tworzenie efektownych, a zarazem lekkich form. Nawet elastyczne opakowania (np. tubki) mogą korzystać z elastycznych, metalizowanych folii. Polska jest istotnym zapleczem produkcyjnym w Europie, o czym świadczy rosnące zainteresowanie usługami metalizacji w lokalnych ośrodkach.",
@@ -720,7 +720,7 @@ export const BEAUTY_ARTICLE = {
     a3: 'The base coat smoothes the plastic surface and prepares it for uniform metal deposition. The top coat protects the thin metal layer from scratches, chemicals in cosmetics, and UV radiation, and allows for any color to be applied. This combination is responsible for both the "mirror effect" and high operational durability.',
 
     q4: "How environmentally friendly is vacuum metallization and what about recycling?",
-    a4: 'Compared to solid metals, lighter metallized plastic packaging limits emissions during transport. In addition, modern UV-cured lacquers do not contain volatile organic compounds, making the process "green" compared to traditional solutions. The industry is also working intensively on coatings that do not disrupt plastic recycling to fit better into the circular economy.',
+    a4: 'Compared to solid metals, lighter metallized plastic packaging limits emissions during transport. In addition, many modern UV-cured lacquers are low in volatile organic compounds, making the process "green" compared to traditional solutions. The industry is also working intensively on coatings that do not disrupt plastic recycling to fit better into the circular economy.',
 
     q5: "Where is this technology most commonly used and what are examples of products?",
     a5: "In makeup, you will find it in lipstick and lip gloss cases, as well as compacts and palettes with a mirror finish. It is also used in perfumery - for caps, stoppers, and atomizers, where it enables the creation of striking yet lightweight shapes. Even flexible packaging (such as tubes) can utilize flexible, metallized films. Poland is an important production hub in Europe, as evidenced by growing interest in metallization services in local centers.",
@@ -877,7 +877,7 @@ export const BEAUTY_ARTICLE = {
     a3: "Die Grundierung (base coat) glättet die Kunststoffoberfläche und bereitet sie auf eine gleichmäßige Metallabscheidung vor. Der Decklack (top coat) schützt die dünne Metallschicht vor Kratzern, Kosmetikchemikalien und UV-Strahlung und ermöglicht das Auftragen jeder beliebigen Farbe. Diese Kombination sorgt sowohl für den „Spiegeleffekt“ als auch für eine hohe Strapazierfähigkeit im Gebrauch.",
 
     q4: "Wie umweltfreundlich ist die Vakuummetallisierung und wie steht es um das Recycling?",
-    a4: "Im Vergleich zu massiven Metallen reduzieren leichtere metallisierte Kunststoffverpackungen die Emissionen beim Transport. Zudem enthalten moderne UV-härtende Lacke keine flüchtigen organischen Verbindungen, was das Verfahren im Vergleich zu herkömmlichen Lösungen umweltschonend macht. Die Industrie arbeitet zudem intensiv an Beschichtungen, die das Kunststoff-Recycling nicht beeinträchtigen, um sich besser in die Kreislaufwirtschaft einzufügen.",
+    a4: "Im Vergleich zu massiven Metallen reduzieren leichtere metallisierte Kunststoffverpackungen die Emissionen beim Transport. Zudem sind viele moderne UV-härtende Lacke arm an flüchtigen organischen Verbindungen, was das Verfahren im Vergleich zu herkömmlichen Lösungen umweltschonend macht. Die Industrie arbeitet zudem intensiv an Beschichtungen, die das Kunststoff-Recycling nicht beeinträchtigen, um sich besser in die Kreislaufwirtschaft einzufügen.",
 
     q5: "Wo wird diese Technologie am häufigsten eingesetzt und was sind Produktbeispiele?",
     a5: "Im Make-up-Bereich findet man sie in Lippenstift- und Lipgloss-Gehäusen sowie in Kompaktpudern und Paletten mit Spiegelfinish. Sie wird auch in der Parfümerie eingesetzt - für Kappen, Verschlüsse und Zerstäuber, wo sie die Gestaltung auffälliger und zugleich leichter Formen ermöglicht. Sogar flexible Verpackungen (wie Tuben) können flexible metallisierte Folien nutzen. Polen ist ein wichtiges Produktionszentrum in Europa, wie das wachsende Interesse an Metallisierungsdienstleistungen in lokalen Zentren belegt.",
@@ -1060,7 +1060,7 @@ export const REFLECTORS_ARTICLE = {
       },
       {
         q: "Czy zmatowione reflektory przejdą przegląd techniczny?",
-        a: "Mocno zdegradowane klosze przepuszczają tylko 20-30% światła, co grozi negatywnym wynikiem badania technicznego, a nawet odmową dopuszczenia pojazdu do ruchu. Regeneracja przywraca parametry świecenia i pozwala uniknąć problemów na przeglądzie.",
+        a: "Mocno zdegradowane klosze przepuszczają tylko 20-30% światła, co grozi negatywnym wynikiem badania technicznego, a nawet odmową dopuszczenia pojazdu do ruchu. Regeneracja przywraca parametry świecenia i zmniejsza ryzyko problemów na przeglądzie.",
       },
     ],
   },
@@ -1137,7 +1137,7 @@ export const REFLECTORS_ARTICLE = {
       "Reflector regeneration can mean just lens polishing or a comprehensive renewal of the lamp's interior - it is worth distinguishing between these two approaches because their effectiveness and price are completely different.",
     sub21Title: "Headlight polishing",
     sub21P1:
-      "The basic service is headlight polishing: an external lens restoration consisting of removing cloudiness, micro-scratches, and applying a protective UV layer. Cloudy lenses are perfect candidates for such reno - as long as the lamp interior is in good condition.",
+      "The basic service is headlight polishing: an external lens restoration consisting of removing cloudiness, micro-scratches, and applying a protective UV layer. Cloudy lenses are perfect candidates for this kind of restoration - as long as the lamp interior is in good condition.",
     sub22Title: "Comprehensive repair",
     sub22P1:
       "Comprehensive car headlight repair includes: dismantling the lamp from the car, unsealing the housing, cleaning the interior, reflector regeneration (vacuum metallization), optional gasket replacement, and resealing. Reflector regeneration improves the quality of the light beam, restoring parameters close to factory specifications. The headlight regeneration time is 5 to 7 business days - depending on the scope of work and technology.",
@@ -1180,7 +1180,7 @@ export const REFLECTORS_ARTICLE = {
     sec6P3:
       "Xenon and bi-xenon solutions remain a popular alternative, although the market is gradually shifting to LED technology. It is worth knowing that adapting UK lamps requires changing the light beam direction - this is important when importing a car from the UK. Installing lenses requires correct alignment of the cutoff line and adaptation to regulations so as not to blind other drivers and other road users. Therefore, mounting bi-led lenses should be entrusted to specialized workshops.",
     sec6P4:
-      "Other forms of lamp tuning - painting the interior of the reflector, mounting LED rings, DRL additions - can give the car a modern look. STANIAX as an industrial paint shop provides high-quality decorative painting of internal and external elements, similar to window and lamp frame painting.",
+      "Other forms of lamp tuning - painting the decorative inner bezels of the headlight, mounting LED rings, DRL additions - can give the car a modern look. STANIAX as an industrial paint shop provides high-quality decorative painting of internal and external elements, similar to window and lamp frame painting.",
 
     sec7Title:
       "Protecting lamps after regeneration - PPF film, UV coatings and painting",
@@ -1296,7 +1296,7 @@ export const REFLECTORS_ARTICLE = {
     introP1:
       "Wenn Sie bemerken, dass die Scheinwerfer und Nebelscheinwerfer-Reflektoren in Ihrem Auto schwächer als gewöhnlich leuchten, einen gelblichen Ton haben oder Sie beim TÜV eine Anmerkung erhalten haben - dann ist es Zeit für eine Regeneration. Ein Erblinden der Scheinwerfer kann dazu führen, dass das Fahrzeug nicht mehr zugelassen wird, weshalb man nicht zögern sollte. Das Polieren der Scheinwerfer verbessert deren Aussehen und Funktion, und die Regeneration der Scheinwerferreflektoren kann deren Leistung um bis zu 100 % steigern.",
     introP2:
-      "Die Regeneration von Scheinwerfern umfasst mehrere Bereiche: das Polieren der Streuscheibe - die Entfernung von Trübungen und Mikrokratzern von der äußeren Oberfläche; die Reflektoren Regeneration - das Erneuern der reflektierenden Schicht im Inneren der Lampe; sowie das Abdichten und der UV-Schutz - zum Schutz vor erneutem Erblinden.",
+      "Die Regeneration von Scheinwerfern umfasst mehrere Bereiche: das Polieren der Streuscheibe - die Entfernung von Trübungen und Mikrokratzern von der äußeren Oberfläche; die Reflektoren-Regeneration - das Erneuern der reflektierenden Schicht im Inneren der Lampe; sowie das Abdichten und der UV-Schutz - zum Schutz vor erneutem Erblinden.",
         introP3: 'Die Verbesserung der Sicht ist sofort spürbar und die Kosten beginnen bei ca. 150-300 PLN für das Polieren der Streuscheibe (bzw. ab ca. 35 € / 150 PLN je ausgebautem Reflektor); eine vollständige Regeneration mit Reflektormetallisierung kostet 350-700 PLN - immer noch ein Vielfaches weniger als der Kauf neuer Lampen, bei denen Bi-Xenon-Scheinwerfer mehrere tausend PLN pro Stück kosten können. Die Scheinwerfer-Regeneration stellt die volle Leistung zu einem Bruchteil des Preises wieder her. Bei STANIAX spezialisieren wir uns auf die Reflektoren-Regeneration mit industriellen Methoden - [Vakuummetallisierung PVD](/de/scheinwerfer-reflektor-aufbereitung) und Spritzmetallisierung -, was dauerhafter wirkt als Amateurpolieren in der Garage.',
     sec1Title: "Warum erblinden Scheinwerfer und verlieren ihren alten Glanz?",
     sec1P1:
@@ -1312,10 +1312,10 @@ export const REFLECTORS_ARTICLE = {
       "Die Scheinwerfer-Regeneration kann nur das Polieren der Streuscheibe oder eine umfassende Erneuerung des Lampeninneren bedeuten - es lohnt sich, zwischen diesen beiden Ansätzen klar zu unterscheiden, da sich Wirksamkeit und Preis stark unterscheiden.",
     sub21Title: "Scheinwerfer polieren",
     sub21P1:
-      "Der Basisservice is das Polieren der Scheinwerfer: Eine äußere Erneuerung der Streuscheibe, die die Entfernung von Trübungen, Mikrokratzern und das Auftragen einer UV-Schutzschicht umfasst. Matte Streuscheiben sind ideale Kandidaten für eine solche Renovierung - sofern das Lampeninnere in gutem Zustand ist.",
+      "Die Basisleistung ist das Polieren der Scheinwerfer: Eine äußere Erneuerung der Streuscheibe, die die Entfernung von Trübungen, Mikrokratzern und das Auftragen einer UV-Schutzschicht umfasst. Matte Streuscheiben sind ideale Kandidaten für eine solche Renovierung - sofern das Lampeninnere in gutem Zustand ist.",
     sub22Title: "Umfassende Reparatur",
     sub22P1:
-      "Die umfassende Scheinwerferreparatur umfasst: Demontage der Lampe aus dem Auto, Öffnen des Gehäuses, Reinigung des Innenraums, Reflektoren Regeneration (Vakuummetallisierung), eventuellen Dichtungsaustausch und erneutes Verkleben. Die Reflektoren Regeneration erhöht die Qualität des Lichtstrahls und stellt dem Werkzustand nahekommende Parameter wieder her. Die Dauer der Scheinwerfer-Regeneration beträgt 5 bis 7 Werktage - je nach Leistungsumfang und Technologie.",
+      "Die umfassende Scheinwerferreparatur umfasst: Demontage der Lampe aus dem Auto, Öffnen des Gehäuses, Reinigung des Innenraums, Reflektoren-Regeneration (Vakuummetallisierung), eventuellen Dichtungsaustausch und erneutes Verkleben. Die Reflektoren-Regeneration erhöht die Qualität des Lichtstrahls und stellt dem Werkzustand nahekommende Parameter wieder her. Die Dauer der Scheinwerfer-Regeneration beträgt 5 bis 7 Werktage - je nach Leistungsumfang und Technologie.",
     sub22P2:
       "Bei STANIAX arbeiten wir meist an Reflektoren, die von Werkstätten oder Herstellern geliefert werden. Wir verwenden die Vakuum-PVD-Metallisierung für einen Spiegeleffekt und eine lange Haltbarkeit der Beschichtung. Der Umfang der Regeneration hängt vom Zustand der Lampen ab - flache Kratzer erfordern einen anderen Ansatz als verbrannte Reflektoren oder mit Wasser überflutete Lampen. Daher sollte die Regeneration immer mit einer fachmännischen Bewertung beginnen.",
 
@@ -1326,13 +1326,13 @@ export const REFLECTORS_ARTICLE = {
     sec3P2:
       "**Benötigte Werkzeuge und Materialien:**\n- Malerband zum Schutz des Lacks um die Lampen herum,\n- Nassschleifpapier (Körnung 800, 1200, 2000, 3000) oder Schleifscheiben,\n- Exzenterpolierer oder Akkuschrauber mit Aufsatz, Polierschwämme,\n- Polierpaste für Kunststoffe (Renovierungssets enthalten Schleifpapier und Polierpaste),\n- Entfettungsmittel, Klarlack mit UV-Filter.",
     sec3P3:
-      "**Schritte zum Polieren:**\n1. **Vorbereitung der Lampen** - gründliche Reinigung der Streuscheibe, Entfetten der Oberfläche, Schutz des Lacks um den Scheinwerfer herum mit Klebeband.\n2. **Nassschleifen** - verwenden Sie Schleifpapier mit der Körnung 800 bis 3000, beginnend mit dem gröbsten. Horizontale und vertikale Bewegungen, um Richtungskratzer zu vermeiden. Kontrollieren Sie die Temperatur - Polycarbonat nicht überhitzen.\n3. **Eigentliches Polieren** - niedrige Polierergeschwindigkeit, mäßiger Druck, arbeiten in Abschnitten. Das Scheinwerferpolieren erhöht die Transparenz und Helligkeit bereits in dieser Phase.\n4. **UV-Schutz** - Scheinwerferpolieren erfordert das Auftragen einer neuen Schutzbeschichtung. Das Lackieren von Scheinwerfern erzeugt eine neue, harte Schutzschicht, die ein erneutes Erblinden verhindert. Schützen Sie die Scheinwerfer nach dem Polieren mit einer UV-Beschichtung - ohne diese verschwindet der Effekt innerhalb weniger Monate.",
+      "**Schritte zum Polieren:**\n1. **Vorbereitung der Lampen** - gründliche Reinigung der Streuscheibe, Entfetten der Oberfläche, Schutz des Lacks um den Scheinwerfer herum mit Klebeband.\n2. **Nassschleifen** - verwenden Sie Schleifpapier mit der Körnung 800 bis 3000, beginnend mit dem gröbsten. Horizontale und vertikale Bewegungen, um Richtungskratzer zu vermeiden. Kontrollieren Sie die Temperatur - Polycarbonat nicht überhitzen.\n3. **Eigentliches Polieren** - niedrige Polierergeschwindigkeit, mäßiger Druck, arbeiten in Abschnitten. Das Scheinwerferpolieren erhöht die Transparenz und Helligkeit bereits in dieser Phase.\n4. **UV-Schutz** - Scheinwerferpolieren erfordert das Auftragen einer neuen Schutzbeschichtung. Das Lackieren von Scheinwerfern erzeugt eine neue, harte Schutzschicht, die ein erneutes Erblinden verzögert. Wichtig für Deutschland: Das Schleifen, Polieren und Versiegeln von Streuscheiben gilt laut [ADAC](https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/licht-und-beleuchtung/scheinwerfer-polieren/) als unzulässig - klären Sie die Rechtslage bitte vorab mit TÜV oder DEKRA. Schützen Sie die Scheinwerfer nach dem Polieren mit einer UV-Beschichtung - ohne diese verschwindet der Effekt innerhalb weniger Monate.",
     sec3P4:
       "Das reine Polieren mit einem UV-Filter kostet 150 bis 300 PLN pro Lampe. Das Polieren verbessert die Sichtbarkeit auf der Straße um einige Meter - der Unterschied macht sich besonders nachts bemerkbar. Denken Sie jedoch daran, dass das Polieren der Streuscheibe ohne Demontage der Lampe eine schnelle Lösung, aber nicht immer ausreichend ist - wenn der Reflektor im Inneren verbrannt oder korrodiert ist, hilft eine einfache Außenreinigung nicht.",
 
-    sec4Title: "Lampenvorbereitung für die umfassende Reflektoren Regeneration",
+    sec4Title: "Lampenvorbereitung für die umfassende Reflektoren-Regeneration",
     sec4P1:
-      "Die Reflektoren Regeneration erfordert den Ausbau der Lampe aus dem Fahrzeug und das Lösen des Gehäuses - dies wird normalerweise von einer Fachwerkstatt durchgeführt, während STANIAX den Oberflächenteil des Reflektors übernimmt: Metallisierung und Beschichtungen.",
+      "Die Reflektoren-Regeneration erfordert den Ausbau der Lampe aus dem Fahrzeug und das Lösen des Gehäuses - dies wird normalerweise von einer Fachwerkstatt durchgeführt, während STANIAX den Oberflächenteil des Reflektors übernimmt: Metallisierung und Beschichtungen.",
     sec4P2:
       "**Versandvorbereitung für Werkstätten und B2B-Partner:**\n- Demontage der Scheinwerfer aus dem Auto - die Lampenvorbereitung beginnt mit dem vorsichtigen Ausbau der kompletten Scheinwerfer,\n- Öffnen des Gehäuses und Entnehmen der Reflektoren aus dem Inneren,\n- Entfernen von Resten des alten Klebers und Schmutz,\n- Schutz empfindlicher Stellen vor mechanischer Beschädigung (Kontakt mit scharfen Gegenständen vermeiden).",
     sec4P3:
@@ -1341,7 +1341,7 @@ export const REFLECTORS_ARTICLE = {
     sec5Title:
       "Professionelle Reflektoren-Regeneration bei STANIAX - Vakuum- und Spritzmetallisierung",
     sec5P1:
-      "Der Reflektor ist das Herzstück des Scheinwerfers - er formt den Lichtkegel und entscheidet über die Lichtqualität. Sein Ausbrennen führt zu einem drastischen Leistungsabfall, selbst bei neuen Glühbirnen oder LED-Modulen. Die Reflektoren Regeneration erhöht deren Lebensdauer und verbessert die Sicherheit, indem sie die richtige Menge an reflektiertem Licht wiederherstellt.",
+      "Der Reflektor ist das Herzstück des Scheinwerfers - er formt den Lichtkegel und entscheidet über die Lichtqualität. Sein Ausbrennen führt zu einem drastischen Leistungsabfall, selbst bei neuen Glühbirnen oder LED-Modulen. Die Reflektoren-Regeneration erhöht deren Lebensdauer und verbessert die Sicherheit, indem sie die richtige Menge an reflektiertem Licht wiederherstellt.",
     sec5P2:
       "Die Vakuummetallisierung (PVD) besteht darin, Aluminium in einer Vakuumkammer zu verdampfen und eine ultradünne, gleichmäßige Schicht auf die Reflektoroberfläche aufzutragen. Der Spiegeleffekt ist mit der Werksausführung vergleichbar, und der Reflexionsgrad liegt bei über 85 %. Ausgebaute Einzelreflektoren starten ab ca. 35 € (150 PLN), eine Komplettinstandsetzung liegt bei ca. 350-700 PLN pro Stück - immer noch um ein Vielfaches günstiger als ein Neuteil.",
     sec5P3:
@@ -1361,9 +1361,9 @@ export const REFLECTORS_ARTICLE = {
     sec7Title:
       "Schutz der Lampen nach der Regeneration - PPF-Folie, UV-Beschichtungen und Lackieren",
     sec7P1:
-      "Die reinen Renovierungskosten sind nur der halbe Erfolg - die Haltbarkeit des Effekts hängt vom Schutz für die kommenden Jahre ab.",
+      "Die Aufbereitung allein ist nur die halbe Miete - die Haltbarkeit des Effekts hängt vom Schutz für die kommenden Jahre ab.",
     sec7P2:
-      "PPF-Folie ist einer der wirksamsten Schutze für Scheinwerferstreuscheiben. Sie schützt die Scheinwerfer vor äußeren Schäden - Steinen, Kratzern und UV-Strahlung. Professionelles Folieren ist praktisch unsichtbar, und die Haltbarkeit beträgt 5-10 Jahre.",
+      "PPF-Folie ist eine der wirksamsten Schutzmaßnahmen für Scheinwerferstreuscheiben. Sie schützt die Scheinwerfer vor äußeren Schäden - Steinen, Kratzern und UV-Strahlung. Professionelles Folieren ist praktisch unsichtbar, und die Haltbarkeit beträgt 5-10 Jahre.",
     sec7P3:
       "Eine Alternative sind professionelle Klarlacke mit UV-Filtern, die in Lackierereien und von STANIAX auf dekorativen Elementen verwendet werden. Erneuerte Scheinwerfer bedeuten eine bessere Sicht auf der Straße, und ein entsprechender Schutz erhält diesen Effekt. Für industrielle Anwendungen und Scheinwerferhersteller bietet STANIAX im Spritzverfahren aufgetragene UV-Schutzlacke an, die eine hohe chemische und mechanische Beständigkeit bei gleichzeitiger Transparenz bieten.",
     sec7P4:
@@ -1373,17 +1373,17 @@ export const REFLECTORS_ARTICLE = {
     sec8P1:
       "Funktionstüchtige Scheinwerfer bedeuten eine größere Sichtweite vor dem Fahrzeug, eine bessere Ausleuchtung des Fahrbahnrandes und mehr Zeit zum Reagieren in Notsituationen. Das Polieren verbessert die Sicht auf der Straße, und eine umfassende Regeneration mit Metallisierung stellt Parameter nahe am Werkzustand wieder her - was sich direkt auf die Fahrsicherheit aller Verkehrsteilnehmer auswirkt.",
     sec8P2:
-      "Der wirtschaftliche Aspekt ist ebenso wichtig: Die Scheinwerfer-Regeneration (insbesondere mit Reflektoren Regeneration) ist um ein Vielfaches günstiger als der Kauf neuer Scheinwerfer und verlängert gleichzeitig deren Lebensdauer für die kommenden Jahre. Eine Reparatur statt eines Austauschs bedeutet auch weniger Abfall - ein verantwortungsvollerer Umgang mit dem Fahrzeugbetrieb.",
+      "Der wirtschaftliche Aspekt ist ebenso wichtig: Die Scheinwerfer-Regeneration (insbesondere mit Reflektoren-Regeneration) ist um ein Vielfaches günstiger als der Kauf neuer Scheinwerfer und verlängert gleichzeitig deren Lebensdauer für die kommenden Jahre. Eine Reparatur statt eines Austauschs bedeutet auch weniger Abfall - ein verantwortungsvollerer Umgang mit dem Fahrzeugbetrieb.",
     sec8P3:
       "Bei Firmenflotten - Liefer- und Dienstwagen - senkt eine regelmäßige Scheinwerferrenovierung die Wartungskosten erheblich. Bevor Sie sich für einen teuren Austausch eines kompletten Scheinwerfers entscheiden, wenden Sie sich an die mit STANIAX kooperierenden Fachleute.",
 
     sec9Title:
-      "STANIAX - B2B-Partner bei der Reflektoren Regeneration und Scheinwerfer-Oberflächenbehandlung",
+      "STANIAX - B2B-Partner bei der Reflektoren-Regeneration und Scheinwerfer-Oberflächenbehandlung",
     sec9P1:
       "STANIAX ist ein Spezialist für Geschäftskunden: Scheinwerferhersteller, Kfz-Werkstätten, Lackierereien und Automotive-Unternehmen. Zu unseren Kernkompetenzen gehören die Vakuum-PVD-Metallisierung von Reflektoren und Dekorelementen, die Spritzmetallisierung, das Lackieren von Kunststoffen, Metallen und Glas sowie das Auftragen von Grundierungen und langlebigen UV-Schutzlacken.",
     sec9P2:
       "Wir legen Wert auf Spiegeleffekte, hohe Oberflächenästhetik, Serienwiederholbarkeit und Haltbarkeit der Beschichtung - besonders wichtig für Hersteller von Scheinwerfern, Spiegeln und Autoinnenraumteilen. Unsere Erfahrung umfasst Projekte für die Automotive-Branche: Reflektoren für Halogen- und Bi-Xenon-Scheinwerfer, dekorative Cockpitelemente, Abdeckungen und Scheinwerferrahmen - immer in Übereinstimmung mit Qualitätsanforderungen auf OEM-Niveau.",
-        sec9P3: 'Wenn Sie eine Werkstatt, eine Lackiererei oder einen Hersteller von Beleuchtungskomponenten betreiben und einen Partner für die Reflektoren Regeneration, die Veredelung von Serien-Autoscheinwerfern oder Spezialprojekte im Bereich Metallisierung und dekorativer Lackierung suchen - [kontaktieren Sie uns](/de#contact). Gemeinsam finden wir eine auf Ihre Produktionsbedürfnisse zugeschnittene Lösung.',
+        sec9P3: 'Wenn Sie eine Werkstatt, eine Lackiererei oder einen Hersteller von Beleuchtungskomponenten betreiben und einen Partner für die Reflektoren-Regeneration, die Veredelung von Serien-Autoscheinwerfern oder Spezialprojekte im Bereich Metallisierung und dekorativer Lackierung suchen - [kontaktieren Sie uns](/de#contact). Gemeinsam finden wir eine auf Ihre Produktionsbedürfnisse zugeschnittene Lösung.',
 
     faqTitle: "Häufig gestellte Fragen (FAQ)",
     faqItems: [
@@ -1397,7 +1397,7 @@ export const REFLECTORS_ARTICLE = {
       },
       {
         q: "Bestehen erblindete Scheinwerfer die Hauptuntersuchung?",
-        a: "Stark degradierte Streuscheiben lassen nur 20-30 % des Lichts durch, was zu einer nicht bestandenen Hauptuntersuchung oder sogar zum Entzug der Straßenzulassung führen kann. Die Regeneration stellt die Lichtwerte wieder her und vermeidet Probleme bei der HU.",
+        a: "Stark degradierte Streuscheiben lassen nur 20-30 % des Lichts durch, was zu einer nicht bestandenen Hauptuntersuchung oder sogar zum Entzug der Straßenzulassung führen kann. Die Regeneration des Reflektors verbessert die Lichtwerte wieder. Klären Sie in Deutschland vorab mit TÜV oder DEKRA, welche Arbeiten am Scheinwerfer zulässig sind: Das Schleifen, Polieren und Versiegeln der Streuscheibe gilt laut ADAC als unzulässig.",
       },
     ],
   },

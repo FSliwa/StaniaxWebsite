@@ -152,7 +152,7 @@ const article: BlogArticle = {
     },
     {
       type: 'h3',
-      text: 'ABS, Polycarbonat (PC) und Spannungsrisskorrosion vermeiden',
+      text: 'ABS, Polycarbonat (PC) und Spannungsrissbildung (ESC) vermeiden',
     },
     {
       type: 'p',
@@ -230,7 +230,7 @@ const article: BlogArticle = {
     {
       type: 'ul',
       items: [
-        '**Gitterschnittprüfung nach PN-EN ISO 2409:** Ein definierter Kreuzschnitt bis zum Substrat inklusive Klebebandabriss bewertet die Haftfestigkeit von Gt 0 (5B, keinerlei Abplatzung) bis Gt 5.',
+        '**Gitterschnittprüfung nach PN-EN ISO 2409:** Ein definierter Gitterschnitt bis zum Substrat inklusive Klebebandabriss bewertet die Haftfestigkeit von Gt 0 (keinerlei Abplatzung) bis Gt 5.',
         '**Schichtdicken- und Glanzgradmessung (GU):** Zerstörungsfreie Ultraschall- bzw. Querschliffkontrolle sowie Glanzgradmessung unter definiertem Winkel.',
         '**Farbabgleich:** Prüfung unter normiertem Tageslicht (D65) gegen verbindliche RAL-, NCS-, Pantone- oder freigegebene Grenzmuster.',
         '**Chemikalien- und Abriebtests:** Kontaktprüfungen mit 96 %igem Parfümethanol, Handcremes, Handschweiß und Reinigungsmitteln.',
@@ -312,7 +312,7 @@ const article: BlogArticle = {
       url: '/de/news/pvd-beschichtung-sputtern-vs-thermische-vakuummetallisierung',
     },
     {
-      label: 'Analyse: Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
+      label: 'Analyse: geplantes Chrom(VI)-Verbot unter REACH & Vakuummetallisierung',
       url: '/de/news/chrom-vi-verbot-reach-vakuummetallisierung-alternative',
     },
     {

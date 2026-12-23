@@ -20,7 +20,7 @@ const article: BlogArticle = {
   "homeSummary": "Status ograniczenia Cr(VI) w REACH i uczciwe porównanie metalizacji próżniowej z chromowaniem pod kątem środowiska.",
   "ctaLabel": "Sprawdź analizę Cr(VI) REACH a PVD",
   "datePublished": "2026-11-20",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-23",
   "readTime": "17 min czytania",
   "image": "vacuumChamber",
   "imageAlt": "Komora próżniowa do metalizacji detali bez chromu sześciowartościowego w zakładzie STANIAX",
@@ -56,7 +56,7 @@ const article: BlogArticle = {
         ],
         [
           "Planowane ograniczenie",
-          "ECHA przedstawiła propozycję ograniczenia w 2025 roku, a komitety RAC i SEAC kończą prace nad opiniami."
+          "ECHA przedstawiła propozycję ograniczenia w 2025 roku, a komitety RAC i SEAC przyjęły ostateczne opinie, opublikowane 8 grudnia 2026 roku. Decyzja należy teraz do Komisji Europejskiej."
         ],
         [
           "Ochrona pracowników",
@@ -184,11 +184,11 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Prace komitetów naukowych ECHA przedłużyły się z powodu dużej liczby uwag od stron trzecich. Termin opinii Komitetu ds. Oceny Ryzyka (RAC) przesunięto z marca na czerwiec 2026 roku. Komitet ds. Analiz Społeczno-Ekonomicznych (SEAC) przyjął projekt opinii 11 czerwca 2026 roku, a konsultacje tego projektu trwały od 17 czerwca do 17 sierpnia 2026 roku."
+      "text": "Prace komitetów naukowych ECHA przedłużyły się z powodu dużej liczby uwag od stron trzecich. Termin opinii Komitetu ds. Oceny Ryzyka (RAC) przesunięto z marca na czerwiec 2026 roku. Komitet ds. Analiz Społeczno-Ekonomicznych (SEAC) przyjął projekt opinii 11 czerwca 2026 roku, a konsultacje tego projektu trwały od 17 czerwca do 17 sierpnia 2026 roku. RAC przyjął opinię 1 czerwca, a SEAC ostateczną opinię 19 listopada 2026 roku."
     },
     {
       "type": "p",
-      "text": "Według dostępnych publicznie informacji ostateczna opinia SEAC ma zostać przyjęta na posiedzeniu SEAC-73, a opinie komitetów oczekiwane są do końca 2026 roku. Następnie dossier trafi do Komisji Europejskiej, która przygotuje projekt rozporządzenia. Szacunki branżowe wskazują na przyjęcie przepisów w okresie od końca 2027 do końca 2028 roku."
+      "text": "ECHA opublikowała połączone opinie obu komitetów [8 grudnia 2026 roku](https://www.cirs-group.com/en/chemicals/echa-publishes-opinions-on-restriction-proposal-for-chromium-vi). Dossier zakładało 18 miesięcy okresu przejściowego, natomiast SEAC zaleca [co najmniej 36 miesięcy](https://ecomundo.eu/en/blog/reach-restriction-crvi-rac-seac). Teraz Komisja Europejska przygotuje projekt rozporządzenia. Szacunki branżowe wskazują na przyjęcie przepisów w okresie od końca 2027 do końca 2028 roku."
     },
     {
       "type": "h3",
@@ -196,7 +196,7 @@ const article: BlogArticle = {
     },
     {
       "type": "p",
-      "text": "Na listopad 2026 roku ograniczenie nie zostało jeszcze przyjęte i nadal obowiązuje system autoryzacji. Ostateczne wartości graniczne dla pracowników i emisji nie są przesądzone, a SEAC analizował warianty mieszczące się mniej więcej w przedziale od 0,1 do 5 µg Cr(VI)/m³. Firmy, które dziś projektują detale na kilka lat produkcji, powinny brać pod uwagę zarówno zaostrzenie wymagań wobec galwanizerni, jak i możliwy wzrost kosztów oraz zmiany w łańcuchu dostaw."
+      "text": "Na koniec grudnia 2026 roku ograniczenie nie zostało jeszcze przyjęte i nadal obowiązuje system autoryzacji. Ostateczne wartości graniczne dla pracowników i emisji nie są przesądzone, a SEAC analizował warianty mieszczące się mniej więcej w przedziale od 0,1 do 5 µg Cr(VI)/m³. Firmy, które dziś projektują detale na kilka lat produkcji, powinny brać pod uwagę zarówno zaostrzenie wymagań wobec galwanizerni, jak i możliwy wzrost kosztów oraz zmiany w łańcuchu dostaw."
     },
     {
       "type": "h2",
@@ -247,7 +247,7 @@ const article: BlogArticle = {
         [
           "REACH, propozycja ograniczenia",
           "Zakaz stosowania poza półproduktami lub przy narażeniu i emisjach poniżej progów",
-          "W toku; projekt opinii SEAC z czerwca 2026, decyzja Komisji później (ADCR, Ekotox)"
+          "W toku; ostateczne opinie RAC i SEAC opublikowane 8 grudnia 2026, decyzja Komisji później"
         ],
         [
           "Dyrektywa 2004/37/WE ze zm. 2017/2398",
@@ -608,7 +608,7 @@ const article: BlogArticle = {
     },
     {
       "q": "Kiedy zacznie obowiązywać ograniczenie Cr(VI) w REACH?",
-      "a": "Na listopad 2026 roku ograniczenie nie zostało przyjęte. Komitety ECHA kończą opinie, a szacunki branżowe wskazują na przyjęcie rozporządzenia przez Komisję między końcem 2027 a końcem 2028 roku, z proponowanym 18-miesięcznym okresem przejściowym."
+      "a": "Na koniec grudnia 2026 roku ograniczenie nie zostało przyjęte. Komitety ECHA kończą opinie, a szacunki branżowe wskazują na przyjęcie rozporządzenia przez Komisję między końcem 2027 a końcem 2028 roku, z proponowanym 18-miesięcznym okresem przejściowym."
     },
     {
       "q": "Czy chromowanie z Cr(III) jest neutralne dla środowiska?",

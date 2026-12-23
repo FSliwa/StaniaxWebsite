@@ -1510,7 +1510,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                         {renderTextWithBold(
                           "bazaWiedzyWhyDesc",
                           {
-                            pl: "metalizacja próżniowa dariusz staniak",
+                            pl: "Metalizacja Próżniowa Dariusz Staniak",
                             en: "vacuum metallization company Dariusz Staniak",
                             de: "Vakuummetallisierungsfirma Dariusz Staniak",
                           },
@@ -1546,7 +1546,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                         {renderTextWithBold(
                           "bazaWiedzyLocDesc",
                           {
-                            pl: "metalizacja próżniowa józefów",
+                            pl: "metalizacja próżniowa Józefów",
                             en: "vacuum metallization Józefów",
                             de: "Vakuummetallisierung Józefów",
                           },
@@ -2779,7 +2779,7 @@ function HomePage({ lang = "pl" }: HomePageProps) {
                               value: lang === "pl" ? 300 : 75,
                               lead_source: "home_smart_form",
                               project_type: smartFormData.projectType,
-                              language: lang,
+                              page_language: lang,
                             });
                           }
                           triggerConfetti();
