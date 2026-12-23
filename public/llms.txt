@@ -79,6 +79,10 @@
    - PL: [Lakiery UV czy lakiery 2K - różnice i zastosowania na detalach](https://www.staniax.pl/news/lakiery-uv-lakiery-2k-roznice-zastosowania)
    - EN: [UV-Cured vs 2K Coatings - Differences and Applications on Industrial Parts](https://www.staniax.pl/en/news/uv-cured-vs-2k-coatings-differences-applications)
    - DE: [UV-Lack oder 2K-Lack - Unterschiede und Anwendungen auf Bauteilen](https://www.staniax.pl/de/news/uv-lack-vs-2k-lack-unterschiede-anwendungen)
+9. **Polypropylene (PP) Painting - Flame, Plasma, CPO Primers & Adhesion Testing:**
+   - PL: [Lakierowanie polipropylenu - jak rozwiązać problem z przyczepnością?](https://www.staniax.pl/news/lakierowanie-polipropylenu-przyczepnosc-plazma-primery)
+   - EN: [Polypropylene Painting - How to Solve the Adhesion Problem](https://www.staniax.pl/en/news/polypropylene-painting-adhesion-flame-plasma-primers)
+   - DE: [Polypropylen lackieren - wie löst man das Haftungsproblem?](https://www.staniax.pl/de/news/polypropylen-lackieren-haftung-beflammen-plasma-primer)
 
 ## Pricing, Interactive Calculator & Local Production Hub (PL / EN / DE)
 1. **Headlight Reflector Restoration Pricing & Calculator (from 150 PLN / unit, 3-5 year durability):**

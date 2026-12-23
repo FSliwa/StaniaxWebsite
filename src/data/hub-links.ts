@@ -270,6 +270,7 @@ export function getServiceClusterLinks(
       cmp('uv-hardcoat-vs-acetone-vapor'),
       blogGuide(2),
       blogGuide(4),
+      blogGuide(5),
     ],
     'glass-painting': [
       sub('glass'),

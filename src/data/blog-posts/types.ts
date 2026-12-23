@@ -15,6 +15,7 @@ export type BlogImageKey =
   | 'plasticPainting'
   | 'vacuumPart'
   | 'sprayPainting'
+  | 'paintedCaps'
 
 export type ArticleBlock =
   | { type: 'h2'; id: string; text: string }

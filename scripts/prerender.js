@@ -26,7 +26,7 @@ const BASELINE_SOURCE_LASTMOD = {
   "src/data/services-pl.ts": "2026-12-17",
   "src/data/services-en.ts": "2026-12-17",
   "src/data/services-de.ts": "2026-12-17",
-  "src/data/news.ts": "2026-12-17",
+  "src/data/news.ts": "2026-12-22",
   "src/data/articles.ts": "2026-12-07",
   "src/data/comparisons.ts": "2026-12-07",
   "src/data/comparisons-wave2.ts": "2026-11-29",
@@ -112,6 +112,7 @@ const NEWS_IMAGE_PREFIXES = {
   plasticPainting: "lakierowanie-tworzyw-1",
   vacuumPart: "vacuum-metalization",
   sprayPainting: "lakierowanie-natryskowe-4",
+  paintedCaps: "lakierowanie-tworzyw-4",
 };
 
 async function loadBridgeData() {

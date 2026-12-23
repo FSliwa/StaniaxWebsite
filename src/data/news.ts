@@ -8,6 +8,7 @@ export type NewsImageKey =
   | 'plasticPainting'
   | 'vacuumPart'
   | 'sprayPainting'
+  | 'paintedCaps'
 
 export interface NewsItemData {
   title: string
